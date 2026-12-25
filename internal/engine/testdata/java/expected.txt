@@ -1,0 +1,26 @@
+token T4 V3
+watermark 1700000640000
+committedAt 1700003609000
+asset 4a kind=junction zone=- head=0 pressure=missing temperature=missing demand=missing status=missing
+asset 4e kind=equipment zone=7a6f6e655f43 head=0 pressure=missing+late temperature=good:c044000000000000 demand=good+late:1500 status=missing
+asset 50 kind=equipment zone=- head=0 pressure=good+late:4058fe55b35c0e79 temperature=good:3fd3333333333334 demand=good:1 status=missing
+asset 53 kind=supply zone=- head=3e7ad7f29abcaf48 pressure=missing temperature=missing demand=missing status=missing
+asset 5332 kind=supply zone=- head=8000000000000000 pressure=missing temperature=missing demand=missing status=missing
+asset 58 kind=junction zone=7a6f6e655f41 head=0 pressure=missing temperature=missing demand=good+late:5000 status=missing
+asset 59 kind=equipment zone=7a6f6e655f41 head=0 pressure=good:3ee4f8b588e368f1 temperature=good:4034000000000000 demand=uncertain:7250 status=missing
+asset 5a kind=equipment zone=7a6f6e655f43 head=0 pressure=uncertain+late:419d6f3454800000 temperature=good:8000000000000000 demand=missing status=bad
+asset 70756d702df09f9a80 kind=equipment zone=7a6f6e655f41 head=0 pressure=missing temperature=missing demand=good:1000000000 status=missing
+link 6a72 4a 70756d702df09f9a80 directed=false open=true g=401c000000000000
+link 6a78 58 4a directed=false open=true g=4008000000000000
+link 6a79 4a 59 directed=false open=true g=4004000000000000
+link 6a7a 4a 5a directed=false open=true g=444b1ae4d6e2ef50
+link 736a 53 4a directed=false open=true g=4132d68700000000
+link 7370 5332 50 directed=false open=true g=3fd3333333333334
+link 786e 58 4e directed=true open=false g=3fe0000000000000
+zone 7a6f6e655f41 sum=1000012250 usable=3 unclean=2 members=3
+zone 7a6f6e655f43 sum=1500 usable=1 unclean=1 members=2
+correction 6c61746531 50 pressure 1700000001000 V2
+correction 7831 58 demand 1700000000005 V3
+correction 6c61746532 5a pressure 1700000600005 V3
+correction 6c61746533 4e demand 1700000002000 V3
+correction 6d32 4e pressure 1700000002000 V3

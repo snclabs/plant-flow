@@ -1,0 +1,6 @@
+/dist/
+/data/
+*.test
+*.prof
+# Local records of the development tooling; not part of the project.
+/docs/reviews/

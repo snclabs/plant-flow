@@ -1,0 +1,3570 @@
+round 2 zone_blocks 125
+now 1700000000000
+topo 115
+{"op":"add_asset","id":"a0","kind":"supply","zone":"z1","head":313}
+{"op":"add_asset","id":"a1","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t1","from":"a0","to":"a1","directed":false,"open":true,"conductance":37}
+{"op":"add_asset","id":"a2","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t2","from":"a0","to":"a2","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a3","kind":"junction","head":0}
+{"op":"add_link","id":"t3","from":"a1","to":"a3","directed":false,"open":true,"conductance":31}
+{"op":"add_asset","id":"a4","kind":"junction","head":0}
+{"op":"add_link","id":"t4","from":"a4","to":"a0","directed":false,"open":true,"conductance":10}
+{"op":"add_asset","id":"a5","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t5","from":"a0","to":"a5","directed":false,"open":true,"conductance":43}
+{"op":"add_asset","id":"a6","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t6","from":"a6","to":"a3","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a7","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t7","from":"a7","to":"a3","directed":false,"open":true,"conductance":9}
+{"op":"add_asset","id":"a8","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t8","from":"a8","to":"a3","directed":false,"open":true,"conductance":10}
+{"op":"add_asset","id":"a9","kind":"supply","zone":"z3","head":463}
+{"op":"add_asset","id":"a10","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t10","from":"a3","to":"a10","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a11","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t11","from":"a11","to":"a1","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a12","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t12","from":"a7","to":"a12","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a13","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t13","from":"a13","to":"a4","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a14","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a15","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t15","from":"a12","to":"a15","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a16","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t16","from":"a6","to":"a16","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a17","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t17","from":"a17","to":"a13","directed":false,"open":true,"conductance":24}
+{"op":"add_asset","id":"a18","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t18","from":"a18","to":"a16","directed":false,"open":true,"conductance":28}
+{"op":"add_asset","id":"a19","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t19","from":"a13","to":"a19","directed":false,"open":true,"conductance":17}
+{"op":"add_asset","id":"a20","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t20","from":"a20","to":"a1","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a21","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t21","from":"a14","to":"a21","directed":false,"open":true,"conductance":14}
+{"op":"add_asset","id":"a22","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t22","from":"a3","to":"a22","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a23","kind":"equipment","head":0}
+{"op":"add_link","id":"t23","from":"a5","to":"a23","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a24","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t24","from":"a0","to":"a24","directed":false,"open":true,"conductance":6}
+{"op":"add_asset","id":"a25","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t25","from":"a25","to":"a22","directed":false,"open":true,"conductance":36}
+{"op":"add_asset","id":"a26","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t26","from":"a23","to":"a26","directed":false,"open":true,"conductance":15}
+{"op":"add_asset","id":"a27","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t27","from":"a15","to":"a27","directed":false,"open":true,"conductance":8}
+{"op":"add_asset","id":"a28","kind":"junction","head":0}
+{"op":"add_link","id":"t28","from":"a13","to":"a28","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a29","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a30","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t30","from":"a27","to":"a30","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a31","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t31","from":"a31","to":"a15","directed":false,"open":true,"conductance":41}
+{"op":"add_asset","id":"a32","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t32","from":"a6","to":"a32","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a33","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t33","from":"a0","to":"a33","directed":false,"open":true,"conductance":2}
+{"op":"add_asset","id":"a34","kind":"equipment","zone":"z1","head":0}
+{"op":"add_asset","id":"a35","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t35","from":"a28","to":"a35","directed":false,"open":true,"conductance":14}
+{"op":"add_asset","id":"a36","kind":"equipment","head":0}
+{"op":"add_link","id":"t36","from":"a36","to":"a16","directed":false,"open":true,"conductance":5}
+{"op":"add_asset","id":"a37","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t37","from":"a32","to":"a37","directed":false,"open":true,"conductance":33}
+{"op":"add_asset","id":"a38","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t38","from":"a38","to":"a4","directed":false,"open":true,"conductance":29}
+{"op":"add_asset","id":"a39","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t39","from":"a7","to":"a39","directed":false,"open":true,"conductance":38}
+{"op":"add_asset","id":"a40","kind":"equipment","head":0}
+{"op":"add_link","id":"t40","from":"a14","to":"a40","directed":false,"open":true,"conductance":17}
+{"op":"add_asset","id":"a41","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t41","from":"a41","to":"a33","directed":false,"open":true,"conductance":37}
+{"op":"add_asset","id":"a42","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t42","from":"a33","to":"a42","directed":false,"open":true,"conductance":35}
+{"op":"add_asset","id":"a43","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t43","from":"a21","to":"a43","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a44","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t44","from":"a44","to":"a30","directed":false,"open":true,"conductance":29}
+{"op":"add_asset","id":"a45","kind":"junction","zone":"z0","head":0}
+{"op":"add_asset","id":"a46","kind":"equipment","head":0}
+{"op":"add_link","id":"t46","from":"a19","to":"a46","directed":false,"open":true,"conductance":7}
+{"op":"add_asset","id":"a47","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t47","from":"a47","to":"a8","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a48","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a49","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a50","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t50","from":"a30","to":"a50","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a51","kind":"junction","zone":"z3","head":0}
+{"op":"add_asset","id":"a52","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t52","from":"a48","to":"a52","directed":false,"open":true,"conductance":43}
+{"op":"add_asset","id":"a53","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t53","from":"a53","to":"a37","directed":false,"open":true,"conductance":40}
+{"op":"add_asset","id":"a54","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t54","from":"a4","to":"a54","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a55","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t55","from":"a19","to":"a55","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a56","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t56","from":"a25","to":"a56","directed":false,"open":true,"conductance":24}
+{"op":"add_asset","id":"a57","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t57","from":"a33","to":"a57","directed":false,"open":true,"conductance":27}
+{"op":"add_asset","id":"a58","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t58","from":"a58","to":"a3","directed":false,"open":true,"conductance":16}
+{"op":"add_asset","id":"a59","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t59","from":"a59","to":"a45","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a60","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t60","from":"a47","to":"a60","directed":false,"open":true,"conductance":33}
+{"op":"add_asset","id":"a61","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t61","from":"a29","to":"a61","directed":false,"open":true,"conductance":27}
+= changed T1 V0
+checkpoint
+= ok
+now 1700000023536
+ingest 8
+ev1_8 a41 temperature 1699999984920 ~ degC missing
+ev1_7 a56 temperature 1700000003210 735.24 degC good
+ev1_6 a46 demand 1700000130578 ~ m3/h missing
+ev1_5 a18 bogus 1700000008801 ~ L/min missing
+ev1_4 a37 cooling_demand 1700000004074 393.4 L/min ~
+ev1_8 a6 cooling_demand 1700000016936 979.38 L/min ~
+ev1_2 a55 demand 1700000003280 199.78 L/min bad
+ev1_1 a4 pressure 1700000005454 946.27 kPa bad
+= applied,applied,rejected:event_time_in_future,rejected:unknown_field,applied,duplicate,applied,applied V1 1699999975454
+now 1700000024007
+topo 1
+{"op":"set_link_open","id":"t55","open":false}
+= changed T2 V1
+now 1700000024342
+topo 1
+{"op":"set_link_open","id":"t60","open":false}
+= changed T3 V1
+switch zone_blocks
+= published true
+now 1700000043883
+ingest 10
+ev5_10 a51 bogus 1700000002584 5000000.0 m3/h ~
+ev5_9 a49 temperature 1700000011171 668.26 degC good
+ev5_8 a18 bogus 1700000098828 ~ L/min missing
+ev5_7 a31 demand 1700000015791 103.06 L/min good
+ev5_6 a51 demand 1700000028234 307.82 L/min ~
+ev1_5 a49 demand 1700000016126 ~ L/min missing
+ev5_4 a61 cooling_demand 1700000029583 899.18 L/min uncertain
+ev5_3 a7 demand 1700000018619 ~ L/min missing
+ev5_2 a34 temperature 1700000027725 162.37 degC uncertain
+ev5_1 a0 demand 1700000042320 456.18 L/min bad
+= rejected:unknown_field,applied,rejected:unknown_field,applied,applied,applied,applied,applied,applied,applied V2 1700000012320
+now 1700000051234
+ingest 6
+ev6_6 a17 demand 1700000031798 50.4 L/min good
+ev6_5 a18 demand 1700000033493 ~ L/min missing
+ev6_4 a11 demand 1700000031495 467.15 L/min good
+ev6_3 a14 demand 1700000038267 251.01 L/min good
+ev6_2 a11 cooling_demand 1699999685415 218.46 L/min uncertain
+ev6_1 a45 bogus 1700000041075 648.76 L/min uncertain
+= applied,applied,applied,applied,rejected:too_old,rejected:unknown_field V3 1700000012320
+now 1700000065277
+ingest 8
+ev1_1 a14 demand 1700000039426 713.47 L/min good
+ev7_7 a40 pressure 1700000036647 35.02 psi good
+ev7_6 a10 cooling_demand 1700000040778 655.29 ~ good
+ev7_5 a47 demand 1699999880738 ~ L/min missing
+ev7_4 a16 demand 1699999725806 ~ L/s missing
+ev7_3 a12 demand 1700000045896 511.13 L/min good
+ev7_2 a39 bogus 1700000054242 172.53 L/min good
+ev7_1 a0 temperature 1700000045984 209.53 degC good
+= duplicate,applied,rejected:missing_unit,correction,rejected:too_old,applied,rejected:unknown_field,applied V4 1700000015984
+now 1700000065424
+topo 3
+{"op":"remove_link","id":"t21"}
+{"op":"remove_link","id":"t43"}
+{"op":"remove_asset","id":"a21"}
+= changed T4 V4
+now 1700000068649
+ingest 1
+ev9_1 a5 bogus 1700000049222 348.68 L/min uncertain
+= rejected:unknown_field V4 1700000015984
+restart 2 dfs
+= ok
+dump
+= 1e7c9a1e4e68e0f3ef06977926e5e04b1f608811a94645ccf692578bd0bc4222
+now 1700000089219
+ingest 9
+ev12_9 a18 pressure 1700000048763 674.79 kPa good
+ev12_8 a8 bogus 1700000026417 717.25 m3/h bad
+ev12_7 a33 pressure 1700000063285 69.53 ~ good
+ev12_6 a3 pressure 1700000057635 26.92 kPa uncertain
+ev12_5 a5 demand 1700000075783 424.72 L/min good
+ev12_4 a44 temperature 1700000064464 73.21 degF good
+ev12_3 a56 pressure 1700000222448 ~ kPa missing
+ev12_2 a40 demand 1700000105238 682.99 L/min uncertain
+ev12_1 a52 demand 1700000180588 926.07 L/min ~
+= applied,rejected:unknown_field,rejected:missing_unit,applied,applied,applied,rejected:event_time_in_future,applied,rejected:event_time_in_future V5 1700000059219
+now 1700000089459
+topo 2
+{"op":"add_asset","id":"n13","kind":"equipment","head":0}
+{"op":"add_link","id":"nl13","from":"a37","to":"n13","directed":false,"open":true,"conductance":9}
+= changed T5 V5
+now 1700000089740
+topo 1
+{"op":"set_link_open","id":"t17","open":false}
+= changed T6 V5
+checkpoint
+= ok
+now 1700000115527
+ingest 10
+ev16_10 a53 temperature 1699999872756 907.52 ~ good
+ev16_9 a6 demand 1700000079706 909.33 L/min good
+ev16_8 a52 demand 1700000085819 ~ m3/h missing
+ev16_7 a19 temperature 1699999832122 ~ degC missing
+ev16_6 a61 bogus 1700000093244 ~ L/min uncertain
+ev16_5 a6 demand 1700000093669 669.34 m3/h good
+ev16_4 a7 cooling_demand 1699999867607 411.66 m3/h good
+ev16_3 a42 cooling_demand 1700000103085 923.66 L/min uncertain
+ev12_4 a13 demand 1700000096182 128.46 m3/h ~
+ev16_1 a22 status 1700000102515 114.0 code good
+= rejected:missing_unit,applied,applied,correction,rejected:unknown_field,applied,superseded,applied,duplicate,applied V6 1700000073085
+now 1700000120698
+ingest 2
+ev17_2 ghost temperature 1699999948522 8.005E9 degC uncertain
+ev17_1 a19 demand 1700000106579 136.42 L/min bad
+= rejected:unknown_asset,applied V7 1700000076579
+switch dfs
+= published true
+now 1700000138772
+ingest 7
+ev19_7 a3 demand 1700000105795 7.53 L/min good
+ev19_6 a58 temperature 1700000181758 40.67 degC good
+ev19_5 a33 pressure 1700000117455 246.24 kPa good
+ev19_4 a39 demand 1700000117130 283.55 L/min missing
+ev19_3 a53 demand 1700000115269 991.36 ~ bad
+ev19_2 a33 demand 1700000134181 473.5 m3/h good
+ev19_1 a1 cooling_demand 1700000122180 773.86 L/min bad
+= applied,applied,applied,rejected:value_with_missing_quality,rejected:missing_unit,applied,applied V8 1700000108772
+now 1700000141614
+ingest 2
+ev6_5 a50 temperature 1700000125840 726.61 degC good
+ev20_1 a45 temperature 1700000178095 34.53 degC bad
+= duplicate,applied V9 1700000111614
+now 1700000163727
+ingest 8
+ev21_8 a28 demand 1700000142552 198.48 L/min uncertain
+ev21_7 a61 demand 1700000133056 568.65 m3/h good
+ev21_6 a1 bogus 1700000145538 789.81 L/min good
+ev21_5 a5 demand 1700000135037 762.81 L/min uncertain
+ev21_4 a27 cooling_demand 1700000140772 723.54 L/min uncertain
+ev21_3 a51 demand 1700000107973 726.43 L/min good
+ev21_2 a13 demand 1700000149145 937.45 L/min good
+ev21_1 a4 demand 1700000142421 198.43 L/min ~
+= applied,applied,rejected:unknown_field,applied,applied,correction,applied,applied V10 1700000119145
+now 1700000171059
+ingest 5
+ev22_5 a5 pressure 1700000143700 225.47 kPa uncertain
+ev6_4 a5 demand 1700000167587 527.83 L/min good
+ev22_3 a49 status 1700000151902 214.0 code bad
+ev22_2 a52 pressure 1700000158964 ~ kPa missing
+ev6_6 a12 cooling_demand 1700000156498 239.7 L/min ~
+= applied,duplicate,applied,applied,duplicate V11 1700000128964
+now 1700000182267
+ingest 5
+ev23_5 a46 demand 1700000165696 305.35 L/min good
+ev12_3 a38 bogus 1700000161364 ~ L/min missing
+ev23_3 a5 temperature 1700000172724 326.3 degF uncertain
+ev23_2 a4 cooling_demand 1700000167426 515.4 L/min good
+ev23_1 a47 cooling_demand 1700000180481 963.8 L/s good
+= applied,rejected:unknown_field,applied,applied,applied V12 1700000150481
+now 1700000192389
+ingest 6
+ev24_6 a24 cooling_demand 1700000168513 ~ m3/h good
+ev24_5 a14 status 1700000176063 165.0 ~ good
+ev24_4 a5 pressure 1700000176306 977.81 ~ bad
+ev24_3 a2 cooling_demand 1700000173440 342.2 L/min uncertain
+ev24_2 a30 demand 1700000185985 ~ L/min missing
+ev23_1 a60 demand 1700000185478 785.87 L/min bad
+= rejected:missing_value,applied,rejected:missing_unit,applied,applied,duplicate V13 1700000155985
+now 1700000192783
+topo 1
+{"op":"set_link_open","id":"t56","open":false}
+= changed T7 V13
+checkpoint
+= ok
+now 1700000201096
+ingest 7
+ev24_4 a47 demand 1700000191699 535.81 L/min good
+ev27_6 a11 demand 1700000189640 775.75 L/min good
+ev27_5 a57 cooling_demand 1700000184395 833.27 m3/h ~
+ev27_4 a55 temperature 1700000193292 879.32 degC uncertain
+ev27_3 a42 temperature 1699999985791 214.49 degC good
+ev27_2 a18 pressure 1700000195100 129.66 kPa ~
+ev27_1 a24 demand 1700000180621 955.73 m3/h good
+= applied,applied,applied,applied,correction,applied,applied V14 1700000165100
+checkpoint
+= ok
+now 1700000208774
+ingest 3
+ev29_3 a40 demand 1700000197114 108.99 L/min bad
+ev29_2 a15 bogus 1700000196206 ~ L/min missing
+ev29_1 a10 demand 1700000174438 905.88 L/min good
+= applied,rejected:unknown_field,applied V15 1700000167114
+now 1700000213214
+ingest 3
+ev30_3 a14 temperature 1700000046937 784.28 degC good
+ev30_2 a36 demand 1700000199708 ~ L/min missing
+ev30_1 a41 demand 1700000199337 627.78 L/min good
+= correction,applied,applied V16 1700000169708
+now 1700000226940
+ingest 10
+ev31_10 a54 bogus 1700000038114 356.14 L/min ~
+ev21_1 a10 demand 1700000197968 ~ L/min missing
+ev31_8 a4 pressure 1700000203637 12.3 bar bad
+ev31_7 a50 bogus 1700000216673 771.71 L/min good
+ev31_6 a26 bogus 1700000206366 248.0 L/min ~
+ev31_5 a23 bogus 1700000214944 725.24 L/min good
+ev31_4 a15 pressure 1700000204954 490.08 kPa bad
+ev31_3 a1 demand 1700000214992 484.56 L/s ~
+ev31_2 a52 temperature 1700000221616 625.53 degC good
+ev31_1 a2 bogus 1700000211099 293.04 L/min good
+= rejected:unknown_field,duplicate,applied,rejected:unknown_field,rejected:unknown_field,rejected:unknown_field,applied,applied,applied,rejected:unknown_field V17 1700000191616
+now 1700000227290
+topo 1
+{"op":"remove_asset","id":"a4"}
+= error ASSET_IN_USE
+now 1700000231319
+ingest 5
+ev33_5 a56 pressure 1700000220135 ~ kPa missing
+ev33_4 a3 demand 1700000226378 901.69 L/min good
+ev33_3 a16 bogus 1700000227487 716.41 L/min ~
+ev33_2 a38 demand 1700000216291 ~ L/min uncertain
+ev33_1 a16 temperature 1700000211435 299.62 degC bad
+= applied,applied,rejected:unknown_field,rejected:missing_value,applied V18 1700000196378
+now 1700000244156
+ingest 5
+ev34_5 a45 temperature 1700000218312 362.73 ~ bad
+ev34_4 a52 temperature 1700000228378 887.61 degC good
+ev34_3 a23 temperature 1700000225793 ~ degC bad
+ev34_2 a45 pressure 1700000236025 5.005E9 kPa good
+ev34_1 a27 temperature 1700000242753 451.56 K good
+= rejected:missing_unit,applied,applied,rejected:out_of_range,applied V19 1700000212753
+now 1700000263825
+ingest 7
+ev35_7 a2 demand 1700000243599 853.81 L/min good
+ev35_6 a14 temperature 1699999999506 330.06 degC good
+ev35_5 a12 cooling_demand 1700000248306 968.73 m3/h uncertain
+ev35_4 a15 status 1700000241416 163.0 code uncertain
+ev35_3 a40 demand 1700000249420 ~ L/min ~
+ev35_2 a39 bogus 1700000257352 ~ L/min missing
+ev35_1 a20 demand 1700000251179 ~ L/min missing
+= applied,superseded,applied,applied,applied,rejected:unknown_field,applied V20 1700000221179
+now 1700000271367
+ingest 3
+ev24_3 a20 demand 1700000250001 317.83 L/min good
+ev36_2 a34 demand 1699999935479 449.17 L/min good
+ev36_1 a14 pressure 1700000267886 27.39 bar uncertain
+= duplicate,rejected:too_old,applied V21 1700000237886
+now 1700000282303
+ingest 6
+ev37_6 a40 temperature 1700000259013 239.23 degC bad
+ev37_5 a44 demand 1700000271940 433.99 m3/h uncertain
+ev37_4 a47 demand 1700000267403 405.97 m3/h uncertain
+ev37_3 a19 pressure 1700000265632 146.57 kPa uncertain
+ev37_2 a30 pressure 1700000271407 792.39 kPa uncertain
+ev37_1 a4 temperature 1700000275197 454.42 degC good
+= applied,applied,applied,applied,applied,applied V22 1700000245197
+now 1700000286730
+ingest 1
+ev38_1 a17 bogus 1700000272067 ~ L/min missing
+= rejected:unknown_field V22 1700000245197
+checkpoint
+= ok
+now 1700000291038
+ingest 2
+ev40_2 a24 demand 1700000270630 ~ m3/h missing
+ev40_1 a46 temperature 1700000282947 313.89 degC uncertain
+= applied,applied V23 1700000252947
+now 1700000295680
+ingest 4
+ev41_4 a29 demand 1700000276682 67.95 L/min bad
+ev37_6 a28 bogus 1700000277714 858.94 L/min ~
+ev41_2 a52 status 1700000289389 108.0 code good
+ev41_1 a55 temperature 1700000280815 ~ degC uncertain
+= applied,rejected:unknown_field,applied,rejected:missing_value V24 1700000259389
+restart 1 bfs
+= ok
+now 1700000295963
+topo 2
+{"op":"add_asset","id":"n43","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"nl43","from":"a56","to":"n43","directed":false,"open":true,"conductance":2}
+= changed T8 V24
+now 1700000316972
+ingest 10
+ev44_10 a7 temperature 1700000295510 ~ degC uncertain
+ev44_9 a37 demand 1700000289708 23.05 L/min ~
+ev44_8 a35 demand 1700000296887 635.54 L/min ~
+ev44_7 ghost demand 1700000286926 621.2 L/min uncertain
+ev44_6 a39 cooling_demand 1700000141573 531.16 L/min good
+ev44_5 a61 demand 1700000302600 946.18 L/min good
+ev44_4 a24 demand 1700000295466 320.15 m3/h ~
+ev44_3 a6 status 1700000312169 ~ code missing
+ev44_2 a40 temperature 1700000311090 29.34 degC uncertain
+ev44_1 a36 demand 1700000303830 59.57 L/min good
+= rejected:missing_value,applied,applied,rejected:unknown_asset,correction,applied,applied,applied,applied,applied V25 1700000282169
+now 1700000332089
+ingest 9
+ev45_9 a41 demand 1700000390206 ~ m3/h missing
+ev45_8 a14 demand 1700000303139 219.68 furlongs good
+ev45_7 a33 demand 1700000304413 417.26 L/min good
+ev45_6 a40 pressure 1700000315372 573.65 kPa ~
+ev45_5 a46 status 1700000304828 52.0 ~ good
+ev45_4 a61 bogus 1700000320997 423.93 ~ good
+ev45_3 a6 demand 1700000258880 997.71 L/min bad
+ev45_2 a6 demand 1700000324372 478.24 L/s uncertain
+ev45_1 a20 demand 1700000310644 ~ L/s missing
+= applied,rejected:unknown_unit,applied,applied,applied,rejected:unknown_field,correction,applied,applied V26 1700000302089
+now 1700000339800
+ingest 7
+ev45_7 a61 temperature 1700000318244 588.49 K good
+ev46_6 a22 demand 1700000411349 221.7 L/s good
+ev46_5 a44 pressure 1700000320503 412.93 psi bad
+ev31_1 n43 temperature 1700000319629 404.97 degC good
+ev46_3 a22 pressure 1700000329814 377.25 kPa good
+ev46_2 ghost bogus 1700000321154 360.22 L/min uncertain
+ev46_1 a33 demand 1700000324796 ~ L/min missing
+= duplicate,rejected:event_time_in_future,applied,applied,applied,rejected:unknown_asset,applied V27 1700000302089
+now 1700000349190
+ingest 4
+ev47_4 ghost cooling_demand 1700000337151 167.88 L/min good
+ev47_3 a32 demand 1700000331523 848.7 L/min uncertain
+ev47_2 a46 pressure 1700000449710 856.6 kPa good
+ev47_1 a11 bogus 1700000347147 815.59 L/min bad
+= rejected:unknown_asset,applied,rejected:event_time_in_future,rejected:unknown_field V28 1700000302089
+now 1700000353100
+ingest 1
+ev48_1 a0 pressure 1700000010449 784.9 bar good
+= rejected:too_old V28 1700000302089
+now 1700000360502
+ingest 5
+ev49_5 a3 cooling_demand 1700000340420 ~ m3/h missing
+ev49_4 a61 status 1700000347714 281.0 code ~
+ev49_3 a57 pressure 1700000346926 153.88 kPa uncertain
+ev49_2 a53 demand 1700000350570 166.13 L/min uncertain
+ev49_1 a3 pressure 1700000346251 145.11 kPa ~
+= applied,rejected:invalid_status,applied,applied,applied V29 1700000320570
+now 1700000364099
+ingest 1
+ev50_1 a30 demand 1700000343317 426.18 L/min good
+= applied V30 1700000320570
+now 1700000377087
+ingest 9
+ev51_9 a33 cooling_demand 1700000350537 ~ L/min missing
+ev51_8 a7 demand 1700000205112 966.26 L/min missing
+ev51_7 a11 bogus 1700000365322 ~ L/min missing
+ev51_6 a17 demand 1700000369748 27.59 L/min uncertain
+ev51_5 a35 cooling_demand 1700000367936 295.05 L/min uncertain
+ev51_4 a13 pressure 1700000489517 581.1 kPa good
+ev51_3 a59 cooling_demand 1700000360789 348.19 L/min good
+ev51_2 a34 demand 1700000371896 267.25 furlongs good
+ev51_1 a0 temperature 1700000369794 464.56 degC good
+= applied,rejected:value_with_missing_quality,rejected:unknown_field,applied,applied,rejected:event_time_in_future,applied,rejected:unknown_unit,applied V31 1700000339794
+now 1700000377141
+topo 1
+{"op":"remove_asset","id":"a15"}
+= error ASSET_IN_USE
+now 1700000399604
+ingest 9
+ev53_9 n43 temperature 1700000359769 62.82 K good
+ev53_8 a44 demand 1700000371702 965.54 L/min uncertain
+ev53_7 a27 pressure 1700000381715 ~ kPa bad
+ev53_6 n13 status 1700000376066 104.0 code ~
+ev53_5 a48 demand 1700000428172 834.02 L/min good
+ev53_4 a27 demand 1700000431067 902.96 L/min good
+ev53_3 a22 cooling_demand 1700000383953 611.66 L/min uncertain
+ev53_2 a20 demand 1700000386257 ~ L/min missing
+ev53_1 a46 demand 1700000392821 -1872.5 L/min ~
+= applied,applied,applied,applied,applied,applied,applied,applied,rejected:negative_demand V32 1700000369604
+switch random
+= published true
+now 1700000417063
+ingest 9
+ev55_9 a20 demand 1700000392737 901.67 L/min good
+ev55_8 a36 demand 1700000384942 ~ L/min missing
+ev55_7 a26 status 1700000401974 81.0 code good
+ev55_6 a36 pressure 1700000424665 981.83 kPa good
+ev55_5 a60 temperature 1700000437469 574.07 degC ~
+ev55_4 a18 pressure 1700000392303 603.26 bar ~
+ev55_3 a59 demand 1700000401201 527.49 L/min good
+ev55_2 a39 status 1700000394737 83.0 ~ uncertain
+ev55_1 a27 demand 1700000410596 115.15 L/min uncertain
+= applied,applied,applied,applied,applied,applied,applied,applied,superseded V33 1700000387063
+now 1700000427032
+ingest 5
+ev56_5 a26 pressure 1700000154000 82.09 bar ~
+ev56_4 a4 demand 1700000408462 16.52 m3/h good
+ev56_3 a42 status 1700000403672 166.0 ~ good
+ev56_2 a3 bogus 1700000415789 680.07 L/min bad
+ev56_1 a4 demand 1700000419677 906.0 L/min good
+= correction,applied,applied,rejected:unknown_field,applied V34 1700000389677
+now 1700000436226
+ingest 5
+ev57_5 a39 pressure 1700000416434 997.53 bar good
+ev57_4 a59 demand 1700000414895 666.41 L/min good
+ev57_3 a54 pressure 1700000430545 104.77 kPa good
+ev57_2 a60 demand 1700000415079 963.57 L/min bad
+ev57_1 a51 temperature 1700000247217 613.23 degC good
+= applied,applied,applied,applied,correction V35 1700000400545
+now 1700000452171
+ingest 9
+ev58_9 a59 cooling_demand 1700000426528 78.71 L/min ~
+ev58_8 a17 pressure 1700000416496 930.87 kPa bad
+ev58_7 a0 temperature 1700000422875 ~ K missing
+ev58_6 a33 bogus 1700000276956 779.12 L/s ~
+ev58_5 a46 temperature 1700000424845 740.41 degC good
+ev58_4 a53 status 1700000427010 278.0 code bad
+ev58_3 a5 demand 1700000443230 ~ L/min missing
+ev58_2 a8 demand 1700000203501 515.57 L/min good
+ev58_1 a48 bogus 1700000435404 674.28 L/min bad
+= applied,applied,applied,rejected:unknown_field,applied,rejected:invalid_status,applied,correction,rejected:unknown_field V36 1700000413230
+now 1700000467086
+ingest 7
+ev59_7 a40 bogus 1700000448237 164.26 ~ good
+ev59_6 a42 demand 1700000447331 700.9 ~ uncertain
+ev59_5 a28 cooling_demand 1700000455602 931.3 L/min uncertain
+ev59_4 a41 demand 1700000451927 292.79 L/min good
+ev59_3 a10 temperature 1700000453651 306.47 degC uncertain
+ev59_2 a0 pressure 1700000451109 697.12 kPa uncertain
+ev59_1 a4 demand 1700000455194 447.92 L/min ~
+= rejected:unknown_field,rejected:missing_unit,applied,applied,applied,applied,applied V37 1700000425602
+now 1700000470780
+ingest 1
+ev60_1 a33 temperature 1700000465712 879.7 K bad
+= applied V38 1700000435712
+now 1700000482904
+ingest 5
+ev61_5 a8 bogus 1700000464635 154.71 L/min ~
+ev61_4 a0 status 1700000470514 ~ code good
+ev61_3 a35 bogus 1700000469495 220.71 L/min good
+ev61_2 a61 status 1700000473915 204.0 code ~
+ev61_1 a44 demand 1700000468437 520.98 L/min uncertain
+= rejected:unknown_field,rejected:missing_value,rejected:unknown_field,applied,applied V39 1700000443915
+checkpoint
+= ok
+now 1700000484722
+ingest 2
+ev63_2 a22 bogus 1700000466988 475.71 L/min uncertain
+ev63_1 a33 demand 1700000467045 650.23 L/min good
+= rejected:unknown_field,applied V40 1700000443915
+now 1700000485057
+topo 1
+{"op":"set_asset_zone","id":"a37","zone":"z3"}
+= changed T9 V40
+checkpoint
+= ok
+checkpoint
+= ok
+now 1700000484619
+ingest 2
+ev67_2 a2 status 1700000466633 281.0 code uncertain
+ev58_1 a46 status 1700000480464 84.0 code good
+= rejected:invalid_status,applied V41 1700000450464
+switch access_weighted
+= published true
+dump
+= beb1da43d0f5b422e6a89b21ca42d74e570a2d49cf56a6d14489121ba2842710
+now 1700000503781
+ingest 9
+ev70_9 n43 bogus 1700000468752 ~ L/min ~
+ev70_8 a56 demand 1700000482688 428.81 L/min uncertain
+ev70_7 a44 demand 1700000126164 571.05 L/min bad
+ev70_6 a6 pressure 1700000496182 ~ psi missing
+ev70_5 a45 cooling_demand 1700000494586 ~ L/min good
+ev70_4 a54 pressure 1700000481545 340.01 kPa good
+ev70_3 a41 demand 1700000537472 572.16 L/s ~
+ev70_2 a55 demand 1700000494398 ~ L/min uncertain
+ev58_8 a34 demand 1700000496887 622.99 m3/h good
+= rejected:unknown_field,applied,rejected:too_old,applied,rejected:missing_value,applied,applied,rejected:missing_value,duplicate V42 1700000473781
+now 1700000503903
+ingest 1
+ev71_1 a37 bogus 1700000495644 ~ L/min missing
+= rejected:unknown_field V42 1700000473781
+now 1700000522632
+ingest 7
+ev72_7 a5 cooling_demand 1700000503912 709.58 L/min missing
+ev72_6 a50 bogus 1700000500227 583.7 L/min bad
+ev72_5 a30 cooling_demand 1700000451554 388.17 L/min good
+ev72_4 a51 demand 1700000495587 838.51 L/min good
+ev72_3 a19 status 1700000496245 ~ code missing
+ev72_2 a8 cooling_demand 1700000504455 957.95 L/s ~
+ev72_1 a2 pressure 1700000594566 320.31 psi good
+= rejected:value_with_missing_quality,rejected:unknown_field,correction,applied,applied,applied,rejected:event_time_in_future V43 1700000474455
+now 1700000528241
+ingest 2
+ev73_2 a45 status 1700000512367 283.0 ~ good
+ev73_1 a31 cooling_demand 1700000610291 478.96 L/min ~
+= rejected:invalid_status,rejected:event_time_in_future V43 1700000474455
+dump
+= d949c107f90514bc5fdd435100e6e3bec0c1d187353de2fe9296e98a7bc3f36f
+now 1700000541024
+ingest 8
+ev75_8 a23 status 1700000509858 ~ code missing
+ev75_7 a3 demand 1700000516146 ~ L/min missing
+ev75_6 a3 temperature 1700000514009 414.04 degC good
+ev75_5 a47 pressure 1700000518877 653.2 kPa uncertain
+ev75_4 a42 pressure 1700000605756 334.77 kPa good
+ev75_3 a14 demand 1700000532231 146.13 L/min ~
+ev75_2 a59 cooling_demand 1700000535142 ~ m3/h ~
+ev75_1 a11 temperature 1700000522088 161.0 degC bad
+= applied,applied,applied,applied,rejected:event_time_in_future,applied,applied,applied V44 1700000505142
+now 1700000560511
+ingest 8
+ev76_8 a6 temperature 1700000522161 346.88 degC good
+ev75_4 a22 bogus 1700000529466 374.51 L/min ~
+ev76_6 a32 cooling_demand 1700000532590 ~ L/min uncertain
+ev76_5 a22 pressure 1700000536935 679.7 psi ~
+ev76_4 a43 demand 1700000538119 608.73 L/min bad
+ev61_3 a2 temperature 1700000548536 689.99 degC good
+ev76_2 a12 status 1700000370521 249.0 ~ uncertain
+ev76_1 a56 temperature 1700000531223 65.13 degC good
+= applied,rejected:unknown_field,rejected:missing_value,applied,applied,applied,correction,applied V45 1700000518536
+now 1700000579666
+ingest 9
+ev77_9 a41 demand 1700000676332 532.13 L/min uncertain
+ev77_8 a9 demand 1700000550016 ~ L/s missing
+ev77_7 a31 pressure 1700000552316 925.6 bar bad
+ev77_6 a15 cooling_demand 1700000560800 833.18 L/min uncertain
+ev77_5 a23 demand 1700000225584 850.63 L/min bad
+ev58_2 a52 demand 1700000568059 82.63 L/min missing
+ev77_3 a18 bogus 1700000569123 ~ L/min missing
+ev77_2 a37 cooling_demand 1700000566315 -1117.8200000000002 L/min good
+ev77_1 a2 pressure 1700000563319 586.54 bar ~
+= rejected:event_time_in_future,applied,applied,applied,rejected:too_old,rejected:value_with_missing_quality,rejected:unknown_field,rejected:negative_demand,applied V46 1700000533319
+now 1700000597050
+ingest 9
+ev78_9 a43 demand 1700000562266 ~ L/min missing
+ev78_9 a6 demand 1700000623304 905.46 L/min good
+ev78_7 a6 temperature 1700000573351 60.67 degC good
+ev78_6 a38 cooling_demand 1700000575829 422.75 m3/h good
+ev78_5 a18 cooling_demand 1700000587276 779.23 L/min ~
+ev78_4 a51 demand 1700000584780 -1767.68 L/s good
+ev78_3 a47 temperature 1700000317212 849.36 degC uncertain
+ev78_2 a22 demand 1700000583851 707.19 L/min ~
+ev78_1 a15 demand 1700000594769 43.25 m3/h uncertain
+= applied,duplicate,applied,applied,applied,rejected:negative_demand,correction,applied,applied V47 1700000564769
+now 1700000614492
+ingest 6
+ev79_6 a36 status 1700000496547 86.0 ~ uncertain
+ev79_5 a30 cooling_demand 1700000595352 ~ L/min missing
+ev79_4 a37 pressure 1700000599879 7.005E9 kPa bad
+ev79_3 a26 bogus 1700000596663 980.11 L/min missing
+ev61_3 a52 demand 1700000603264 52.06 L/min good
+ev79_1 a50 demand 1700000599853 495.1 L/min missing
+= correction,applied,rejected:out_of_range,rejected:unknown_field,duplicate,rejected:value_with_missing_quality V48 1700000565352
+now 1700000624514
+ingest 4
+ev79_1 a61 status 1700000599256 41.0 ~ ~
+ev80_3 a52 demand 1700000614550 976.91 L/min bad
+ev80_2 a61 demand 1700000605977 854.49 furlongs good
+ev80_1 a43 status 1700000613507 200.0 code ~
+= applied,applied,rejected:unknown_unit,applied V49 1700000584550
+now 1700000630631
+ingest 5
+ev75_1 a49 demand 1700000746242 276.7 m3/h uncertain
+ev81_4 a18 pressure 1700000710025 195.23 kPa uncertain
+ev81_3 n13 cooling_demand 1700000618556 171.67 L/min uncertain
+ev81_2 a39 pressure 1700000622060 ~ bar missing
+ev81_1 ghost cooling_demand 1700000629321 157.7 L/min good
+= rejected:event_time_in_future,rejected:event_time_in_future,applied,applied,rejected:unknown_asset V50 1700000592060
+now 1700000631026
+topo 2
+{"op":"remove_asset","id":"a49"}
+{"op":"add_asset","id":"a49","kind":"equipment","zone":"z3","head":0}
+= changed T10 V50
+now 1700000638189
+ingest 3
+ev83_3 a59 cooling_demand 1700000615962 478.32 L/min bad
+ev83_2 a52 pressure 1700000631131 602.91 bar uncertain
+ev83_1 a52 demand 1700000624246 890.61 L/min good
+= applied,applied,applied V51 1700000601131
+now 1700000638371
+topo 1
+{"op":"set_link_open","id":"t19","open":false}
+= changed T11 V51
+now 1700000652856
+ingest 5
+ev85_5 a54 temperature 1700000637833 ~ degC missing
+ev85_4 a44 bogus 1700000640528 ~ m3/h missing
+ev85_3 a25 demand 1700000627015 696.9 m3/h good
+ev85_2 a52 bogus 1700000432155 93.48 L/min missing
+ev85_1 a56 demand 1700000631692 196.93 L/min good
+= applied,rejected:unknown_field,applied,rejected:unknown_field,applied V52 1700000607833
+now 1700000664211
+ingest 5
+ev86_5 ghost temperature 1700000636570 246.91 degC good
+ev86_4 a2 pressure 1700000645703 422.15 kPa bad
+ev86_3 a25 demand 1700000654307 706.55 L/min ~
+ev86_2 a18 pressure 1700000646410 910.22 bar uncertain
+ev86_1 a1 cooling_demand 1700000661869 390.11 L/min good
+= rejected:unknown_asset,applied,applied,applied,applied V53 1700000631869
+now 1700000682138
+ingest 7
+ev87_7 a17 demand 1700000655716 220.51 L/min uncertain
+ev87_6 n43 status 1700000668361 24.0 code good
+ev87_5 a41 demand 1700000665207 55.18 L/min bad
+ev61_3 a19 status 1700000658309 266.0 ~ bad
+ev87_3 a46 cooling_demand 1700000415937 5.005E9 m3/h missing
+ev87_2 a9 bogus 1700000679105 ~ L/min missing
+ev87_1 a11 bogus 1700000676371 361.95 m3/h bad
+= applied,applied,applied,rejected:invalid_status,rejected:value_with_missing_quality,rejected:unknown_field,rejected:unknown_field V54 1700000638361
+now 1700000691192
+ingest 4
+ev88_4 a9 demand 1700000675700 266.73 L/s good
+ev88_3 a26 temperature 1700000671248 271.92 degC ~
+ev88_2 a44 bogus 1700000673597 751.23 L/min uncertain
+ev88_1 a4 temperature 1700000687625 ~ degC missing
+= applied,applied,rejected:unknown_field,applied V55 1700000657625
+now 1700000709178
+ingest 9
+ev89_9 a9 pressure 1700000663927 775.57 kPa good
+ev89_8 a45 demand 1700000704311 -1939.28 L/min ~
+ev89_7 a61 demand 1700000698861 917.36 L/s bad
+ev89_6 a49 demand 1700000694449 807.71 L/min uncertain
+ev89_5 a6 bogus 1700000738304 ~ L/min missing
+ev89_4 a51 pressure 1700000693812 ~ kPa missing
+ev89_3 a7 bogus 1700000579370 863.7 L/min good
+ev89_2 n43 status 1700000701218 234.0 ~ good
+ev89_1 a0 demand 1700000700592 ~ L/min missing
+= applied,rejected:negative_demand,applied,applied,rejected:unknown_field,applied,rejected:unknown_field,applied,applied V56 1700000671218
+dump
+= 2c34da4404b00f917a251ac44265b2c4f3e03cdec18099485ddba9caba0478ea
+round 16 zone_blocks 76
+now 1700010000000
+topo 140
+{"op":"add_asset","id":"a0","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a1","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t1","from":"a0","to":"a1","directed":false,"open":true,"conductance":45}
+{"op":"add_asset","id":"a2","kind":"equipment","head":0}
+{"op":"add_link","id":"t2","from":"a2","to":"a1","directed":false,"open":true,"conductance":41}
+{"op":"add_asset","id":"a3","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t3","from":"a3","to":"a0","directed":false,"open":true,"conductance":2}
+{"op":"add_asset","id":"a4","kind":"junction","head":0}
+{"op":"add_link","id":"t4","from":"a0","to":"a4","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a5","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t5","from":"a1","to":"a5","directed":true,"open":true,"conductance":25}
+{"op":"add_asset","id":"a6","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t6","from":"a6","to":"a1","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a7","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t7","from":"a7","to":"a3","directed":false,"open":true,"conductance":30}
+{"op":"add_asset","id":"a8","kind":"equipment","head":0}
+{"op":"add_link","id":"t8","from":"a7","to":"a8","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a9","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a10","kind":"supply","zone":"z2","head":380}
+{"op":"add_link","id":"t10","from":"a3","to":"a10","directed":false,"open":true,"conductance":31}
+{"op":"add_asset","id":"a11","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t11","from":"a1","to":"a11","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a12","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t12","from":"a12","to":"a1","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a13","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t13","from":"a9","to":"a13","directed":true,"open":true,"conductance":7}
+{"op":"add_asset","id":"a14","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t14","from":"a7","to":"a14","directed":false,"open":true,"conductance":3}
+{"op":"add_asset","id":"a15","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t15","from":"a15","to":"a13","directed":true,"open":true,"conductance":50}
+{"op":"add_asset","id":"a16","kind":"junction","head":0}
+{"op":"add_link","id":"t16","from":"a16","to":"a6","directed":false,"open":true,"conductance":28}
+{"op":"add_asset","id":"a17","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t17","from":"a17","to":"a14","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a18","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t18","from":"a18","to":"a6","directed":false,"open":true,"conductance":33}
+{"op":"add_asset","id":"a19","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t19","from":"a13","to":"a19","directed":true,"open":true,"conductance":47}
+{"op":"add_asset","id":"a20","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t20","from":"a20","to":"a1","directed":false,"open":false,"conductance":35}
+{"op":"add_asset","id":"a21","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t21","from":"a4","to":"a21","directed":false,"open":true,"conductance":30}
+{"op":"add_asset","id":"a22","kind":"equipment","head":0}
+{"op":"add_link","id":"t22","from":"a22","to":"a11","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a23","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t23","from":"a23","to":"a17","directed":false,"open":true,"conductance":38}
+{"op":"add_asset","id":"a24","kind":"equipment","head":0}
+{"op":"add_asset","id":"a25","kind":"junction","head":0}
+{"op":"add_link","id":"t25","from":"a25","to":"a7","directed":false,"open":true,"conductance":20}
+{"op":"add_asset","id":"a26","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t26","from":"a26","to":"a22","directed":false,"open":true,"conductance":5}
+{"op":"add_asset","id":"a27","kind":"supply","zone":"z0","head":422}
+{"op":"add_link","id":"t27","from":"a8","to":"a27","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a28","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t28","from":"a19","to":"a28","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a29","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t29","from":"a10","to":"a29","directed":false,"open":false,"conductance":38}
+{"op":"add_asset","id":"a30","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t30","from":"a30","to":"a12","directed":true,"open":true,"conductance":23}
+{"op":"add_asset","id":"a31","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t31","from":"a31","to":"a25","directed":false,"open":false,"conductance":1}
+{"op":"add_asset","id":"a32","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t32","from":"a19","to":"a32","directed":false,"open":true,"conductance":20}
+{"op":"add_asset","id":"a33","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t33","from":"a33","to":"a15","directed":false,"open":true,"conductance":35}
+{"op":"add_asset","id":"a34","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t34","from":"a34","to":"a13","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a35","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t35","from":"a27","to":"a35","directed":false,"open":true,"conductance":8}
+{"op":"add_asset","id":"a36","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t36","from":"a36","to":"a17","directed":false,"open":false,"conductance":1}
+{"op":"add_asset","id":"a37","kind":"supply","zone":"z1","head":323}
+{"op":"add_link","id":"t37","from":"a37","to":"a15","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a38","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a39","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a40","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t40","from":"a40","to":"a12","directed":true,"open":true,"conductance":13}
+{"op":"add_asset","id":"a41","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t41","from":"a11","to":"a41","directed":false,"open":true,"conductance":17}
+{"op":"add_asset","id":"a42","kind":"supply","zone":"z3","head":418}
+{"op":"add_link","id":"t42","from":"a11","to":"a42","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a43","kind":"equipment","head":0}
+{"op":"add_link","id":"t43","from":"a43","to":"a12","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a44","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t44","from":"a22","to":"a44","directed":true,"open":false,"conductance":27}
+{"op":"add_asset","id":"a45","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t45","from":"a13","to":"a45","directed":true,"open":true,"conductance":42}
+{"op":"add_asset","id":"a46","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t46","from":"a46","to":"a18","directed":false,"open":false,"conductance":42}
+{"op":"add_asset","id":"a47","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t47","from":"a37","to":"a47","directed":false,"open":true,"conductance":21}
+{"op":"add_asset","id":"a48","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t48","from":"a48","to":"a45","directed":false,"open":true,"conductance":23}
+{"op":"add_asset","id":"a49","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t49","from":"a31","to":"a49","directed":true,"open":true,"conductance":35}
+{"op":"add_asset","id":"a50","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t50","from":"a40","to":"a50","directed":true,"open":true,"conductance":7}
+{"op":"add_asset","id":"a51","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t51","from":"a51","to":"a27","directed":false,"open":true,"conductance":1}
+{"op":"add_asset","id":"a52","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t52","from":"a52","to":"a29","directed":true,"open":true,"conductance":15}
+{"op":"add_asset","id":"a53","kind":"junction","head":0}
+{"op":"add_link","id":"t53","from":"a53","to":"a4","directed":false,"open":false,"conductance":5}
+{"op":"add_asset","id":"a54","kind":"supply","head":412}
+{"op":"add_link","id":"t54","from":"a54","to":"a50","directed":false,"open":true,"conductance":7}
+{"op":"add_asset","id":"a55","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a56","kind":"supply","head":470}
+{"op":"add_link","id":"t56","from":"a6","to":"a56","directed":false,"open":false,"conductance":13}
+{"op":"add_asset","id":"a57","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t57","from":"a57","to":"a29","directed":false,"open":true,"conductance":29}
+{"op":"add_asset","id":"a58","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t58","from":"a58","to":"a2","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a59","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t59","from":"a59","to":"a22","directed":false,"open":true,"conductance":3}
+{"op":"add_asset","id":"a60","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t60","from":"a30","to":"a60","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a61","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a62","kind":"junction","head":0}
+{"op":"add_link","id":"t62","from":"a39","to":"a62","directed":false,"open":true,"conductance":14}
+{"op":"add_link","id":"x0","from":"a55","to":"a12","directed":false,"open":true,"conductance":13}
+{"op":"add_link","id":"x1","from":"a0","to":"a11","directed":false,"open":true,"conductance":29}
+{"op":"add_link","id":"x2","from":"a43","to":"a62","directed":false,"open":true,"conductance":27}
+{"op":"add_link","id":"x3","from":"a0","to":"a57","directed":false,"open":true,"conductance":30}
+{"op":"add_link","id":"x4","from":"a32","to":"a61","directed":false,"open":true,"conductance":1}
+{"op":"add_link","id":"x5","from":"a35","to":"a46","directed":false,"open":true,"conductance":26}
+{"op":"add_link","id":"x6","from":"a4","to":"a13","directed":false,"open":true,"conductance":33}
+{"op":"add_link","id":"x7","from":"a10","to":"a49","directed":false,"open":false,"conductance":6}
+{"op":"add_link","id":"x8","from":"a21","to":"a7","directed":false,"open":true,"conductance":25}
+{"op":"add_link","id":"x9","from":"a27","to":"a22","directed":true,"open":true,"conductance":21}
+{"op":"add_link","id":"x10","from":"a16","to":"a27","directed":false,"open":true,"conductance":32}
+{"op":"add_link","id":"x11","from":"a54","to":"a30","directed":false,"open":true,"conductance":9}
+{"op":"add_link","id":"x12","from":"a46","to":"a56","directed":false,"open":true,"conductance":14}
+{"op":"add_link","id":"x13","from":"a62","to":"a35","directed":false,"open":true,"conductance":16}
+{"op":"add_link","id":"x14","from":"a27","to":"a47","directed":false,"open":true,"conductance":43}
+{"op":"add_link","id":"x15","from":"a6","to":"a2","directed":false,"open":true,"conductance":3}
+{"op":"add_link","id":"x16","from":"a14","to":"a17","directed":true,"open":true,"conductance":22}
+{"op":"add_link","id":"x17","from":"a42","to":"a28","directed":true,"open":true,"conductance":10}
+{"op":"add_link","id":"x18","from":"a10","to":"a32","directed":true,"open":true,"conductance":47}
+{"op":"add_link","id":"x19","from":"a54","to":"a14","directed":true,"open":true,"conductance":44}
+{"op":"add_link","id":"x20","from":"a22","to":"a16","directed":false,"open":true,"conductance":16}
+= changed T1 V0
+now 1700010025749
+ingest 10
+ev0_10 a5 temperature 1700009984400 439.94 K missing
+ev0_9 a17 temperature 1700009990333 ~ K missing
+ev0_8 a12 pressure 1700010005904 826.25 kPa missing
+ev0_7 a27 status 1700010004139 247.0 code uncertain
+ev0_8 a30 pressure 1700009999520 62.72 bar good
+ev0_5 a56 demand 1700009896819 196.24 L/min good
+ev0_4 a19 temperature 1700010011703 988.63 degC ~
+ev0_3 a30 demand 1700010015499 999.51 L/min ~
+ev0_2 a52 temperature 1700009736935 21.48 degC bad
+ev0_1 a27 bogus 1700010018028 437.21 L/s good
+= rejected:value_with_missing_quality,applied,rejected:value_with_missing_quality,applied,applied,correction,applied,applied,correction,rejected:unknown_field V1 1700009985499
+now 1700010025950
+topo 2
+{"op":"add_asset","id":"n1","kind":"equipment","head":0}
+{"op":"add_link","id":"nl1","from":"a2","to":"n1","directed":false,"open":true,"conductance":8}
+= changed T2 V1
+now 1700010026298
+topo 2
+{"op":"add_asset","id":"n2","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"nl2","from":"a49","to":"n2","directed":false,"open":true,"conductance":9}
+= changed T3 V1
+now 1700010028549
+ingest 1
+ev3_1 a55 demand 1700010025089 480.83 m3/h ~
+= applied V2 1700009995089
+now 1700010052408
+ingest 9
+ev4_9 a40 demand 1700010067170 492.59 L/min good
+ev4_8 a36 temperature 1700010017330 151.26 degC good
+ev4_7 a45 cooling_demand 1700010030666 542.62 L/min good
+ev4_6 a26 cooling_demand 1700010026523 ~ L/min missing
+ev4_5 a15 cooling_demand 1700010024879 886.28 m3/h bad
+ev4_4 a37 pressure 1700010043221 ~ kPa missing
+ev4_3 a47 demand 1700010042122 795.78 L/min ~
+ev4_2 a57 status 1700009991900 130.0 ~ good
+ev4_1 a20 bogus 1700010039109 766.91 L/min good
+= applied,correction,applied,applied,applied,applied,applied,correction,rejected:unknown_field V3 1700010022408
+now 1700010058275
+ingest 3
+ev5_3 a0 bogus 1700010043125 624.53 L/min uncertain
+ev5_2 a7 pressure 1700010049680 165.18 bar bad
+ev0_8 a17 demand 1700010042878 953.12 L/min bad
+= rejected:unknown_field,applied,duplicate V4 1700010022408
+now 1700010058625
+topo 1
+{"op":"set_link_open","id":"t6","open":false}
+= changed T4 V4
+now 1700010058750
+topo 1
+{"op":"set_link_open","id":"t20","open":true}
+= changed T5 V4
+now 1700010060579
+ingest 1
+ev8_1 a29 demand 1700010045458 907.51 L/min uncertain
+= applied V5 1700010022408
+now 1700010068030
+ingest 6
+ev9_6 a48 demand 1700010052078 997.88 L/min uncertain
+ev9_5 a56 demand 1700010105046 178.9 L/s missing
+ev9_4 a55 pressure 1700010045601 429.5 psi good
+ev9_3 a24 demand 1700010064337 489.14 L/min bad
+ev9_2 a44 pressure 1700010058598 646.65 kPa bad
+ev9_1 a56 temperature 1700010062263 626.29 degC good
+= applied,rejected:value_with_missing_quality,applied,applied,applied,applied V6 1700010034337
+now 1700010068115
+topo 4
+{"op":"remove_link","id":"t62"}
+{"op":"remove_link","id":"x2"}
+{"op":"remove_link","id":"x13"}
+{"op":"remove_asset","id":"a62"}
+= changed T6 V6
+now 1700010083170
+ingest 8
+ev11_8 a38 cooling_demand 1700009668881 ~ L/s bad
+ev11_7 a55 demand 1700010039270 890.5 furlongs good
+ev11_6 a13 demand 1700010054926 816.21 L/min good
+ev11_5 a35 demand 1700010064836 185.81 L/min good
+ev11_4 a48 cooling_demand 1700009692225 66.0 L/min good
+ev11_3 n1 cooling_demand 1700010060175 505.75 ~ good
+ev11_2 a20 demand 1700010061444 ~ L/min missing
+ev11_1 a35 demand 1700009791537 ~ m3/h missing
+= rejected:too_old,rejected:unknown_unit,applied,applied,rejected:too_old,rejected:missing_unit,applied,superseded V7 1700010034836
+now 1700010085532
+ingest 1
+ev12_1 a18 demand 1700010073142 832.78 ~ uncertain
+= rejected:missing_unit V7 1700010034836
+now 1700010090166
+ingest 4
+ev13_4 a47 demand 1700010084316 623.64 L/min good
+ev13_3 a38 status 1700010082713 282.0 code bad
+ev13_2 a12 cooling_demand 1700010085017 106.0 L/min uncertain
+ev13_1 ghost temperature 1700010073922 ~ degC missing
+= applied,rejected:invalid_status,applied,rejected:unknown_asset V8 1700010055017
+switch dfs
+= published true
+restart 2 dfs
+= ok
+now 1700010108059
+ingest 10
+ev16_10 a25 demand 1700009831037 544.47 ~ uncertain
+ev16_9 a34 bogus 1700010081601 ~ L/min missing
+ev16_8 a25 status 1700010081779 272.0 ~ good
+ev16_7 a29 demand 1700009990923 267.1 L/min ~
+ev4_8 a37 demand 1700010095766 ~ ~ missing
+ev16_5 a39 temperature 1700010086888 845.21 degC ~
+ev0_4 a28 status 1700010251315 ~ ~ missing
+ev16_3 a43 pressure 1700010097400 519.83 kPa good
+ev16_2 a15 bogus 1700010099481 438.01 m3/h bad
+ev16_1 a48 demand 1700010094906 129.95 furlongs uncertain
+= rejected:missing_unit,rejected:unknown_field,rejected:invalid_status,superseded,duplicate,applied,rejected:event_time_in_future,applied,rejected:unknown_field,rejected:unknown_unit V9 1700010067400
+now 1700010114030
+ingest 1
+ev17_1 a27 cooling_demand 1700010105895 641.79 L/min uncertain
+= applied V10 1700010075895
+switch access_weighted
+= published true
+now 1700010114191
+topo 3
+{"op":"remove_link","id":"t60"}
+{"op":"remove_asset","id":"a60"}
+{"op":"add_asset","id":"a60","kind":"equipment","zone":"z2","head":0}
+= changed T7 V10
+now 1700010120838
+ingest 3
+ev20_3 a56 demand 1700010100684 146.22 L/min good
+ev20_2 a47 demand 1700010096727 27.07 m3/h ~
+ev9_3 a26 temperature 1700010100169 774.04 degC good
+= applied,applied,duplicate V11 1700010075895
+switch bfs
+= published true
+now 1700010135196
+ingest 6
+ev22_6 a4 demand 1700010111654 907.88 L/min good
+ev22_5 a54 status 1700010107876 208.0 code good
+ev22_4 a28 pressure 1700010113434 353.79 bar bad
+ev22_3 a45 demand 1700010111509 494.23 L/min ~
+ev0_4 a43 demand 1700009803555 448.47 L/min ~
+ev22_1 a47 bogus 1700010130267 26.78 L/min uncertain
+= applied,applied,applied,applied,rejected:too_old,rejected:unknown_field V12 1700010083434
+switch bfs
+= published true
+now 1700010153875
+ingest 10
+ev24_10 ghost demand 1700010132167 119.2 L/min good
+ev24_9 a48 cooling_demand 1700010121518 152.05 L/min uncertain
+ev24_8 a34 status 1700010240604 18.0 ~ missing
+ev24_7 a48 pressure 1700009837691 66.9 ~ good
+ev5_2 a29 demand 1700010129888 369.91 m3/h good
+ev24_5 a4 demand 1700010132738 525.55 L/min uncertain
+ev24_4 ghost status 1700010224231 65.0 code good
+ev24_3 a44 demand 1700010128812 282.2 L/min uncertain
+ev24_2 a32 demand 1700009844568 ~ L/min missing
+ev24_1 a40 demand 1700010142481 879.08 L/min good
+= rejected:unknown_asset,applied,rejected:event_time_in_future,rejected:missing_unit,duplicate,applied,rejected:unknown_asset,applied,correction,applied V13 1700010112481
+now 1700010154152
+topo 1
+{"op":"set_link_open","id":"t25","open":false}
+= changed T8 V13
+now 1700010156897
+ingest 4
+ev26_4 a30 bogus 1700010209700 998.46 L/min good
+ev26_3 a16 temperature 1700010145907 630.99 K uncertain
+ev12_1 n1 pressure 1700010133691 ~ psi missing
+ev26_1 a2 cooling_demand 1700010154028 830.84 L/min bad
+= rejected:unknown_field,applied,applied,applied V14 1700010124028
+now 1700010160058
+ingest 2
+ev27_2 a6 demand 1700010155826 265.98 L/min bad
+ev27_1 a39 demand 1700010152669 604.87 L/min bad
+= applied,applied V15 1700010125826
+restart 1 bfs
+= ok
+now 1700010160265
+topo 1
+{"op":"set_asset_zone","id":"a40","zone":"z4"}
+= changed T9 V15
+now 1700010162805
+ingest 2
+ev30_2 a30 status 1700010146631 231.0 ~ good
+ev30_1 a35 bogus 1700010148192 533.78 L/min missing
+= applied,rejected:unknown_field V16 1700010125826
+now 1700010170663
+ingest 6
+ev31_6 a49 demand 1700010145819 660.78 L/min good
+ev31_5 a6 demand 1700010155819 6.005E9 L/min good
+ev22_5 a18 demand 1700010150320 772.12 L/min bad
+ev31_3 a6 pressure 1700010147713 200.97 kPa good
+ev31_2 a61 pressure 1700010158855 ~ psi missing
+ev31_6 a36 temperature 1700010161359 ~ degC uncertain
+= applied,rejected:out_of_range,duplicate,applied,applied,rejected:missing_value V17 1700010128855
+checkpoint
+= ok
+now 1700010184692
+ingest 8
+ev33_8 a39 bogus 1700010154746 270.3 L/min good
+ev13_1 ghost demand 1700010162792 658.89 m3/h uncertain
+ev33_8 ghost cooling_demand 1700010200733 1.005E9 L/min good
+ev33_5 a26 demand 1700010171028 300.03 m3/h bad
+ev33_4 n1 pressure 1700010176520 ~ kPa missing
+ev33_3 a60 demand 1700010177843 801.39 L/min good
+ev33_2 a17 pressure 1700010164490 383.64 bar good
+ev33_1 a27 pressure 1700010182298 833.26 bar uncertain
+= rejected:unknown_field,rejected:unknown_asset,rejected:unknown_asset,applied,applied,applied,applied,applied V18 1700010152298
+now 1700010185057
+topo 1
+{"op":"set_link_open","id":"t34","open":false}
+= changed T10 V18
+dump
+= 1dc16022f7879cc79af4c7ecc5ad86aed839aa2c457db4fc9670fce590ed9f6d
+checkpoint
+= ok
+now 1700010198034
+ingest 7
+ev37_7 a37 pressure 1700010179119 ~ psi good
+ev37_6 a7 bogus 1700010182915 79.36 L/min good
+ev11_1 a22 bogus 1700010178272 213.33 m3/h uncertain
+ev37_4 a58 demand 1700010181214 949.24 L/min ~
+ev37_3 a7 status 1700010303302 226.0 code bad
+ev37_2 a29 demand 1700010176729 55.23 m3/h bad
+ev13_2 a4 temperature 1700009874237 131.33 K bad
+= rejected:missing_value,rejected:unknown_field,rejected:unknown_field,applied,rejected:event_time_in_future,applied,rejected:too_old V19 1700010152298
+now 1700010212428
+ingest 8
+ev38_8 a29 demand 1700009854962 31.04 L/min good
+ev38_7 ghost pressure 1700010185839 91.77 bar ~
+ev38_6 a39 cooling_demand 1700010193001 70.79 furlongs good
+ev38_5 a60 cooling_demand 1700010195415 ~ L/min missing
+ev24_5 a37 temperature 1700010204442 529.33 degC bad
+ev38_3 a37 status 1700010207616 ~ ~ missing
+ev38_2 a20 pressure 1700010203269 91.88 ~ missing
+ev38_1 a53 bogus 1700010205687 192.33 furlongs ~
+= rejected:too_old,rejected:unknown_asset,rejected:unknown_unit,applied,duplicate,applied,rejected:value_with_missing_quality,rejected:unknown_field V20 1700010177616
+now 1700010217793
+ingest 2
+ev39_2 a21 demand 1700010199207 389.96 L/min bad
+ev39_1 a49 temperature 1700010209264 327.43 K ~
+= applied,applied V21 1700010179264
+now 1700010229899
+ingest 5
+ev40_5 a52 bogus 1700010210200 119.88 L/min good
+ev40_4 a18 temperature 1700010208693 889.06 degF good
+ev40_3 a48 demand 1700010208000 69.41 ~ ~
+ev40_2 a6 cooling_demand 1700010214418 515.29 L/min uncertain
+ev40_1 a6 cooling_demand 1700010218424 534.36 L/min bad
+= rejected:unknown_field,applied,rejected:missing_unit,applied,applied V22 1700010188424
+now 1700010239605
+ingest 4
+ev41_4 a51 cooling_demand 1700010208613 367.08 L/min good
+ev41_3 a40 bogus 1700010228532 ~ m3/h missing
+ev41_2 a4 demand 1700010225105 322.04 m3/h ~
+ev41_1 a10 demand 1700010232368 483.07 ~ ~
+= applied,rejected:unknown_field,applied,rejected:missing_unit V23 1700010195105
+switch rcm
+= published true
+restart 1 insertion
+= ok
+now 1700010239933
+topo 2
+{"op":"remove_link","id":"nl2"}
+{"op":"remove_asset","id":"n2"}
+= changed T11 V23
+now 1700010253061
+ingest 6
+ev45_6 ghost demand 1700010229705 346.62 m3/h uncertain
+ev24_3 a32 status 1700010237095 100.0 code good
+ev38_5 a34 demand 1700010239400 715.83 L/min good
+ev45_3 a43 demand 1700010243000 990.85 L/min good
+ev45_2 a8 bogus 1700010235208 ~ L/min missing
+ev45_1 a44 cooling_demand 1700010251121 464.34 L/min good
+= rejected:unknown_asset,duplicate,duplicate,applied,rejected:unknown_field,applied V24 1700010221121
+switch insertion
+= published true
+now 1700010264606
+ingest 4
+ev33_2 a13 demand 1700010251377 11.55 L/min bad
+ev38_5 a30 demand 1700010108029 666.26 L/min good
+ev41_4 a30 demand 1700010244478 ~ L/min missing
+ev47_1 a5 pressure 1700010258852 366.17 psi uncertain
+= duplicate,duplicate,duplicate,applied V25 1700010228852
+restart 1 random
+= ok
+switch random
+= published true
+now 1700010264844
+topo 3
+{"op":"remove_link","id":"t59"}
+{"op":"remove_asset","id":"a59"}
+{"op":"add_asset","id":"a59","kind":"equipment","zone":"z1","head":0}
+= changed T12 V25
+now 1700010272021
+ingest 5
+ev51_5 a43 pressure 1700010082736 ~ kPa missing
+ev51_4 a36 temperature 1700010254532 113.11 degC bad
+ev51_3 a23 demand 1700010254132 666.08 L/min bad
+ev51_2 a7 cooling_demand 1700010264164 ~ L/min missing
+ev51_1 a26 bogus 1700009929643 688.29 L/min good
+= superseded,applied,applied,applied,rejected:unknown_field V26 1700010234164
+now 1700010294428
+ingest 9
+ev52_9 a60 demand 1700010271182 347.04 L/min good
+ev52_8 a11 pressure 1700010274539 965.76 bar good
+ev52_7 a9 demand 1700010264583 671.55 L/min good
+ev52_6 a18 temperature 1700010280168 451.2 degC ~
+ev52_5 a55 demand 1700010277237 174.75 L/min uncertain
+ev52_4 ghost pressure 1700010278629 185.17 kPa bad
+ev52_3 a30 pressure 1700010278661 498.82 kPa bad
+ev52_2 a50 temperature 1700010284516 168.19 degC good
+ev41_4 a52 bogus 1700010280146 307.89 L/s good
+= applied,applied,applied,applied,applied,rejected:unknown_asset,applied,applied,rejected:unknown_field V27 1700010254516
+now 1700010306114
+ingest 7
+ev53_7 a41 demand 1700010286459 ~ furlongs missing
+ev51_1 a40 demand 1700010288834 534.17 L/min uncertain
+ev53_5 a57 demand 1700010281269 677.84 ~ good
+ev38_3 a13 status 1700010446380 68.0 code uncertain
+ev53_3 a22 demand 1700010284535 497.39 m3/h good
+ev53_2 a34 cooling_demand 1700010297433 485.22 L/min good
+ev53_1 a17 status 1700010293746 151.0 ~ good
+= applied,applied,rejected:missing_unit,rejected:event_time_in_future,applied,applied,applied V28 1700010267433
+checkpoint
+= ok
+now 1700010320732
+ingest 8
+ev55_8 a9 bogus 1700010302197 ~ L/min missing
+ev55_7 a37 demand 1700010296612 893.58 L/min good
+ev55_6 a15 status 1700009917622 8.0 ~ uncertain
+ev37_6 a17 demand 1700010307646 804.98 L/min bad
+ev45_2 a46 demand 1700010422573 127.18 L/min good
+ev55_3 a59 bogus 1700010310055 188.63 L/min uncertain
+ev55_2 a44 demand 1700009975552 ~ L/min missing
+ev55_1 a54 pressure 1700010314573 796.91 bar ~
+= rejected:unknown_field,applied,rejected:too_old,applied,rejected:event_time_in_future,rejected:unknown_field,rejected:too_old,applied V29 1700010284573
+checkpoint
+= ok
+now 1700010328542
+ingest 3
+ev57_3 a41 pressure 1700010058155 216.64 kPa uncertain
+ev57_2 a29 status 1700010309125 299.0 ~ uncertain
+ev57_1 a16 pressure 1700010325890 ~ kPa missing
+= correction,rejected:invalid_status,applied V30 1700010295890
+now 1700010339291
+ingest 4
+ev58_4 a27 pressure 1700010328402 312.96 kPa ~
+ev58_3 a24 temperature 1700010007232 347.95 K ~
+ev58_2 a6 demand 1700010325054 707.19 L/min ~
+ev58_1 a57 cooling_demand 1700010330597 285.2 L/min bad
+= applied,rejected:too_old,applied,applied V31 1700010300597
+now 1700010339464
+topo 3
+{"op":"remove_link","id":"t18"}
+{"op":"remove_link","id":"t46"}
+{"op":"remove_asset","id":"a18"}
+= changed T13 V31
+now 1700010339598
+topo 3
+{"op":"remove_link","id":"t51"}
+{"op":"remove_asset","id":"a51"}
+{"op":"add_asset","id":"a51","kind":"equipment","zone":"z3","head":0}
+= changed T14 V31
+now 1700010348722
+ingest 5
+ev61_5 a58 demand 1700010333356 35.09 L/min good
+ev61_4 a11 bogus 1700010340040 596.47 ~ good
+ev61_3 a36 pressure 1700010076315 64.71 kPa good
+ev61_2 a39 bogus 1700010343052 318.58 L/min ~
+ev61_1 a23 demand 1700010332248 291.53 m3/h good
+= applied,rejected:unknown_field,correction,rejected:unknown_field,applied V32 1700010303356
+now 1700010359070
+ingest 7
+ev62_7 a39 status 1700010343712 154.0 ~ good
+ev62_6 a25 temperature 1700010330908 386.85 K ~
+ev62_5 a12 demand 1700010485564 57.49 L/min good
+ev62_4 a48 cooling_demand 1700010333207 589.68 L/min good
+ev62_3 a31 bogus 1700010355227 155.62 furlongs uncertain
+ev62_2 a37 bogus 1700010338489 474.39 m3/h uncertain
+ev62_1 a50 bogus 1700010351587 ~ L/min missing
+= applied,applied,rejected:event_time_in_future,applied,rejected:unknown_field,rejected:unknown_field,rejected:unknown_field V33 1700010313712
+now 1700010362192
+ingest 2
+ev63_2 a52 demand 1700010353681 312.8 L/min uncertain
+ev63_1 a22 status 1700010351972 ~ ~ missing
+= applied,applied V34 1700010323681
+now 1700010364515
+ingest 2
+ev64_2 a1 pressure 1700010345240 648.27 bar uncertain
+ev64_1 a29 cooling_demand 1700010352931 431.73 L/min missing
+= applied,rejected:value_with_missing_quality V35 1700010323681
+switch rcm
+= published true
+now 1700010396016
+ingest 9
+ev66_9 a45 status 1700010357125 262.0 code good
+ev66_8 a12 demand 1700010364476 770.94 L/min bad
+ev66_7 a43 bogus 1700010368565 ~ L/min ~
+ev66_6 a43 status 1700010360002 120.0 ~ good
+ev66_5 a10 demand 1700010379051 130.59 L/min good
+ev66_4 a45 status 1700010372263 232.0 ~ good
+ev66_3 a4 cooling_demand 1700010380311 ~ furlongs missing
+ev66_2 a17 demand 1700010387913 357.89 L/min missing
+ev66_1 a8 status 1700010378766 165.0 code ~
+= rejected:invalid_status,applied,rejected:unknown_field,applied,applied,applied,applied,rejected:value_with_missing_quality,applied V36 1700010350311
+switch insertion
+= published true
+switch dfs
+= published true
+checkpoint
+= ok
+now 1700010409742
+ingest 6
+ev55_6 a41 status 1700010015103 29.0 ~ bad
+ev70_5 a32 cooling_demand 1700010393230 ~ L/min missing
+ev70_4 n1 status 1700010494386 ~ ~ missing
+ev66_3 a53 temperature 1700010403652 932.14 degC good
+ev70_2 a61 pressure 1700010397348 ~ kPa missing
+ev70_1 a31 status 1700010406062 216.0 ~ bad
+= rejected:too_old,applied,rejected:event_time_in_future,duplicate,applied,applied V37 1700010376062
+now 1700010410082
+topo 1
+{"op":"remove_asset","id":"a31"}
+= error ASSET_IN_USE
+switch insertion
+= published true
+now 1700010410370
+topo 2
+{"op":"add_asset","id":"n73","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"nl73","from":"a39","to":"n73","directed":false,"open":true,"conductance":8}
+= changed T15 V37
+now 1700010410713
+topo 1
+{"op":"set_link_open","id":"t13","open":false}
+= changed T16 V37
+now 1700010428214
+ingest 7
+ev75_7 a49 pressure 1700010391660 928.35 kPa bad
+ev75_6 a37 cooling_demand 1700010402712 823.71 L/min uncertain
+ev75_5 a20 demand 1700010401773 89.49 L/min bad
+ev75_4 a43 pressure 1700010413412 ~ kPa missing
+ev75_3 a43 demand 1700010418829 ~ L/min good
+ev70_2 a26 demand 1700010409631 419.65 L/min good
+ev75_1 a15 demand 1700010411307 825.06 m3/h good
+= applied,applied,applied,applied,rejected:missing_value,duplicate,applied V38 1700010383412
+now 1700010432192
+ingest 1
+ev76_1 n1 demand 1700010419925 ~ m3/h bad
+= applied V39 1700010389925
+dump
+= 4aaaf23527ad15cb7983e0ae03cc871638b412fcc1863fa11609649d1dbd0631
+now 1700010436890
+ingest 5
+ev78_5 a55 status 1700010428467 187.0 code good
+ev78_4 a2 status 1700010451643 ~ ~ missing
+ev78_3 a24 cooling_demand 1700010228238 ~ L/min missing
+ev78_2 a40 bogus 1700010421442 16.97 m3/h uncertain
+ev78_1 a47 pressure 1700010427019 ~ kPa uncertain
+= applied,applied,correction,rejected:unknown_field,rejected:missing_value V40 1700010406890
+now 1700010450147
+ingest 6
+ev79_6 a35 demand 1700010426509 539.95 m3/h ~
+ev79_5 a35 demand 1700010336572 ~ L/min missing
+ev79_4 a15 demand 1700010428942 ~ L/min missing
+ev79_3 a9 pressure 1700010437886 861.55 kPa bad
+ev58_4 a40 pressure 1700010429226 192.01 kPa uncertain
+ev79_1 a59 demand 1700010438822 689.37 L/min bad
+= applied,superseded,applied,applied,duplicate,applied V41 1700010408822
+now 1700010457206
+ingest 4
+ev80_4 a55 demand 1700010437162 ~ L/min missing
+ev80_3 a46 demand 1700010436471 549.85 L/min good
+ev80_2 a54 demand 1700010440497 429.6 L/min good
+ev80_1 a19 demand 1700010448079 227.91 L/min ~
+= applied,applied,applied,applied V42 1700010418079
+now 1700010457616
+topo 2
+{"op":"add_asset","id":"n81","kind":"equipment","head":0}
+{"op":"add_link","id":"nl81","from":"a43","to":"n81","directed":false,"open":true,"conductance":8}
+= changed T17 V42
+now 1700010474687
+ingest 7
+ev82_7 a61 temperature 1700010444829 668.2 K bad
+ev82_6 a49 bogus 1700010455712 968.29 L/min good
+ev82_5 a33 demand 1700010078519 233.92 L/min good
+ev82_4 a35 demand 1700010454397 406.46 L/min bad
+ev62_6 a40 cooling_demand 1700010450620 537.13 L/min good
+ev82_2 a0 status 1700010284238 190.0 ~ good
+ev82_1 a5 cooling_demand 1700010460643 481.97 ~ good
+= applied,rejected:unknown_field,rejected:too_old,applied,duplicate,correction,rejected:missing_unit V43 1700010424397
+now 1700010479261
+ingest 3
+ev83_3 a8 demand 1700010465515 826.32 L/min good
+ev79_3 a1 temperature 1700010462709 802.17 degC ~
+ev83_1 a42 demand 1700010457944 326.48 L/s good
+= applied,duplicate,applied V44 1700010435515
+now 1700010493229
+ingest 7
+ev84_7 a16 bogus 1700010473137 381.52 L/min bad
+ev84_6 a47 bogus 1700010460950 605.04 L/min good
+ev84_5 a56 bogus 1700010473261 240.0 m3/h bad
+ev84_4 a60 demand 1700010465200 288.37 m3/h good
+ev84_3 a17 demand 1700010584378 322.79 m3/h uncertain
+ev84_2 a26 bogus 1700010479933 460.32 L/min ~
+ev84_1 ghost temperature 1700010486704 ~ degC missing
+= rejected:unknown_field,rejected:unknown_field,rejected:unknown_field,applied,rejected:event_time_in_future,rejected:unknown_field,rejected:unknown_asset V45 1700010435515
+now 1700010493231
+topo 1
+{"op":"set_asset_zone","id":"a44","zone":"z1"}
+= changed T18 V45
+checkpoint
+= ok
+dump
+= 8c3bf8a288286271890b597aee9a07022bffaf00f102695fc6c4d3c3eea4e9d0
+now 1700010503482
+ingest 3
+ev66_3 a14 demand 1700010549367 690.0 L/min good
+ev88_2 a0 demand 1700010549735 949.09 L/min bad
+ev88_1 a50 cooling_demand 1700010485946 861.87 L/min uncertain
+= duplicate,applied,applied V46 1700010473482
+now 1700010503933
+topo 1
+{"op":"set_link_open","id":"x11","open":false}
+= changed T19 V46
+dump
+= 9ce24019a13ca6218db00d9eb7957ed144de20111694a240ed2b17e96c74827e
+round 2 bfs 109
+now 1700020000000
+topo 91
+{"op":"add_asset","id":"a0","kind":"equipment","zone":"z1","head":0}
+{"op":"add_asset","id":"a1","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t1","from":"a0","to":"a1","directed":false,"open":true,"conductance":23}
+{"op":"add_asset","id":"a2","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t2","from":"a2","to":"a1","directed":false,"open":true,"conductance":2}
+{"op":"add_asset","id":"a3","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t3","from":"a3","to":"a1","directed":false,"open":true,"conductance":38}
+{"op":"add_asset","id":"a4","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t4","from":"a4","to":"a1","directed":false,"open":true,"conductance":33}
+{"op":"add_asset","id":"a5","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t5","from":"a3","to":"a5","directed":false,"open":true,"conductance":28}
+{"op":"add_asset","id":"a6","kind":"junction","head":0}
+{"op":"add_asset","id":"a7","kind":"equipment","zone":"z0","head":0}
+{"op":"add_asset","id":"a8","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t8","from":"a8","to":"a5","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a9","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t9","from":"a5","to":"a9","directed":false,"open":true,"conductance":48}
+{"op":"add_asset","id":"a10","kind":"supply","zone":"z2","head":403}
+{"op":"add_link","id":"t10","from":"a10","to":"a1","directed":false,"open":true,"conductance":30}
+{"op":"add_asset","id":"a11","kind":"equipment","head":0}
+{"op":"add_link","id":"t11","from":"a11","to":"a0","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a12","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t12","from":"a4","to":"a12","directed":false,"open":true,"conductance":35}
+{"op":"add_asset","id":"a13","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t13","from":"a5","to":"a13","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a14","kind":"equipment","head":0}
+{"op":"add_asset","id":"a15","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t15","from":"a9","to":"a15","directed":false,"open":true,"conductance":42}
+{"op":"add_asset","id":"a16","kind":"equipment","head":0}
+{"op":"add_link","id":"t16","from":"a9","to":"a16","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a17","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t17","from":"a7","to":"a17","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a18","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t18","from":"a4","to":"a18","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a19","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t19","from":"a7","to":"a19","directed":false,"open":true,"conductance":8}
+{"op":"add_asset","id":"a20","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t20","from":"a2","to":"a20","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a21","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t21","from":"a21","to":"a15","directed":false,"open":true,"conductance":40}
+{"op":"add_asset","id":"a22","kind":"equipment","head":0}
+{"op":"add_link","id":"t22","from":"a21","to":"a22","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a23","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t23","from":"a8","to":"a23","directed":false,"open":true,"conductance":36}
+{"op":"add_asset","id":"a24","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t24","from":"a24","to":"a19","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a25","kind":"equipment","head":0}
+{"op":"add_link","id":"t25","from":"a25","to":"a3","directed":false,"open":true,"conductance":28}
+{"op":"add_asset","id":"a26","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t26","from":"a15","to":"a26","directed":false,"open":true,"conductance":1}
+{"op":"add_asset","id":"a27","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t27","from":"a14","to":"a27","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a28","kind":"equipment","zone":"z1","head":0}
+{"op":"add_asset","id":"a29","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t29","from":"a25","to":"a29","directed":false,"open":true,"conductance":3}
+{"op":"add_asset","id":"a30","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t30","from":"a0","to":"a30","directed":false,"open":true,"conductance":7}
+{"op":"add_asset","id":"a31","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t31","from":"a29","to":"a31","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a32","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t32","from":"a19","to":"a32","directed":false,"open":true,"conductance":20}
+{"op":"add_asset","id":"a33","kind":"equipment","head":0}
+{"op":"add_link","id":"t33","from":"a33","to":"a3","directed":false,"open":true,"conductance":43}
+{"op":"add_asset","id":"a34","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t34","from":"a33","to":"a34","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a35","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t35","from":"a35","to":"a28","directed":false,"open":true,"conductance":23}
+{"op":"add_asset","id":"a36","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t36","from":"a3","to":"a36","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a37","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t37","from":"a3","to":"a37","directed":false,"open":true,"conductance":1}
+{"op":"add_asset","id":"a38","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t38","from":"a31","to":"a38","directed":false,"open":true,"conductance":45}
+{"op":"add_asset","id":"a39","kind":"supply","head":434}
+{"op":"add_link","id":"t39","from":"a39","to":"a32","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a40","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t40","from":"a8","to":"a40","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a41","kind":"junction","head":0}
+{"op":"add_link","id":"t41","from":"a31","to":"a41","directed":false,"open":true,"conductance":24}
+{"op":"add_asset","id":"a42","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t42","from":"a37","to":"a42","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a43","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t43","from":"a26","to":"a43","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a44","kind":"equipment","head":0}
+{"op":"add_link","id":"t44","from":"a24","to":"a44","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a45","kind":"equipment","zone":"z1","head":0}
+{"op":"add_asset","id":"a46","kind":"supply","zone":"z3","head":321}
+{"op":"add_asset","id":"a47","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t47","from":"a47","to":"a30","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a48","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t48","from":"a44","to":"a48","directed":false,"open":true,"conductance":20}
+= changed T1 V0
+now 1700020000369
+topo 2
+{"op":"remove_link","id":"t18"}
+{"op":"remove_asset","id":"a18"}
+= changed T2 V0
+now 1700020014682
+ingest 5
+ev1_5 a27 status 1700019641998 185.0 ~ uncertain
+ev1_4 a32 demand 1700020007237 275.47 L/min good
+ev1_3 a0 bogus 1700019997736 39.64 L/min uncertain
+ev1_2 a10 demand 1700020009971 433.49 L/min bad
+ev1_1 a10 cooling_demand 1700020010403 ~ L/min missing
+= applied,applied,rejected:unknown_field,applied,applied V1 1700019980403
+now 1700020013353
+ingest 1
+ev2_1 a46 status 1700019998611 108.0 code good
+= applied V2 1700019980403
+now 1700020018027
+ingest 1
+ev3_1 a4 temperature 1700019630336 932.54 degC uncertain
+= rejected:too_old V2 1700019980403
+now 1700020023475
+ingest 4
+ev4_4 a43 status 1700020001512 ~ ~ bad
+ev4_3 a37 demand 1700020011721 646.63 L/min bad
+ev4_2 a12 status 1700020132043 209.0 ~ bad
+ev2_1 a40 cooling_demand 1700020009147 341.5 L/min good
+= applied,applied,rejected:event_time_in_future,duplicate V3 1700019981721
+now 1700020046499
+ingest 8
+ev5_8 a16 status 1700020001488 245.0 code missing
+ev5_8 a2 status 1700020016184 246.0 code ~
+ev5_6 a11 bogus 1700020020542 867.03 L/s bad
+ev5_5 ghost status 1700020018412 281.0 ~ good
+ev5_4 a48 demand 1700019649913 454.17 L/min uncertain
+ev5_3 a5 temperature 1700020038074 690.54 degC ~
+ev5_2 a36 pressure 1700020026881 352.03 kPa missing
+ev5_1 a0 cooling_demand 1700020027286 856.67 L/min good
+= rejected:value_with_missing_quality,applied,rejected:unknown_field,rejected:unknown_asset,rejected:too_old,applied,rejected:value_with_missing_quality,applied V4 1700020008074
+now 1700020047854
+ingest 1
+ev6_1 a48 bogus 1700019812849 852.76 L/min good
+= rejected:unknown_field V4 1700020008074
+now 1700020063339
+ingest 10
+ev7_10 a14 demand 1700020035043 713.58 m3/h ~
+ev5_5 a21 bogus 1700020039404 929.09 L/min ~
+ev7_8 a29 pressure 1700020030979 1.5 kPa bad
+ev7_7 a28 demand 1700019665361 ~ L/min missing
+ev7_6 a12 bogus 1700020033121 ~ L/min good
+ev7_5 a35 demand 1700020181825 369.35 L/s good
+ev7_4 a23 cooling_demand 1700020053624 442.65 L/min ~
+ev7_3 a19 temperature 1700020041766 ~ degC missing
+ev7_2 a22 demand 1700020049872 ~ L/min missing
+ev7_1 a33 bogus 1700020054457 ~ furlongs ~
+= applied,rejected:unknown_field,applied,rejected:too_old,rejected:unknown_field,rejected:event_time_in_future,applied,applied,applied,rejected:unknown_field V5 1700020023624
+now 1700020069142
+ingest 4
+ev8_4 a26 bogus 1700020055946 138.46 L/min uncertain
+ev8_3 a32 cooling_demand 1700020064175 752.55 L/min good
+ev8_2 a42 bogus 1700020057716 730.76 L/min good
+ev8_1 a32 demand 1700020051279 752.24 L/min uncertain
+= rejected:unknown_field,applied,rejected:unknown_field,superseded V6 1700020034175
+checkpoint
+= ok
+switch rcm
+= published true
+now 1700020069408
+topo 3
+{"op":"remove_link","id":"t10"}
+{"op":"remove_asset","id":"a10"}
+{"op":"add_asset","id":"a10","kind":"equipment","zone":"z3","head":0}
+= changed T3 V6
+now 1700020069580
+topo 1
+{"op":"set_asset_zone","id":"a42","zone":"z1"}
+= changed T4 V6
+now 1700020071377
+ingest 2
+ev13_2 a32 pressure 1700020066229 ~ kPa missing
+ev5_3 a40 demand 1700020135905 ~ m3/h missing
+= applied,rejected:event_time_in_future V7 1700020036229
+now 1700020080571
+ingest 6
+ev14_6 a20 demand 1700020061916 181.85 L/s ~
+ev14_5 a17 pressure 1700020059202 351.21 psi ~
+ev14_4 a45 demand 1700020075664 916.83 L/min uncertain
+ev14_3 ghost temperature 1700020061565 460.21 degC good
+ev14_2 a34 pressure 1700020064038 -1750.16 bar ~
+ev14_1 a0 status 1700020076344 ~ ~ missing
+= applied,applied,applied,rejected:unknown_asset,applied,applied V8 1700020046344
+now 1700020084238
+ingest 2
+ev15_2 a16 cooling_demand 1700020068356 644.99 furlongs missing
+ev15_1 a32 status 1700020083589 54.0 code good
+= rejected:value_with_missing_quality,applied V9 1700020053589
+checkpoint
+= ok
+now 1700020093302
+ingest 5
+ev17_5 a2 status 1700020067731 179.0 code ~
+ev17_4 a4 demand 1700020202590 ~ L/min ~
+ev17_3 a11 temperature 1700020072823 707.19 degC good
+ev17_2 a43 pressure 1700020079331 524.28 kPa good
+ev17_1 a17 bogus 1700020162899 426.98 L/min good
+= applied,rejected:event_time_in_future,applied,applied,rejected:unknown_field V10 1700020053589
+now 1700020094158
+ingest 1
+ev18_1 a28 temperature 1700020242042 473.23 degC missing
+= rejected:event_time_in_future V10 1700020053589
+now 1700020106963
+ingest 7
+ev19_7 a34 pressure 1700020003944 ~ kPa missing
+ev19_6 a37 pressure 1700020079093 814.37 kPa good
+ev19_5 a9 demand 1700020093598 469.07 L/min good
+ev19_4 a1 demand 1700020098124 ~ L/min missing
+ev19_3 a35 cooling_demand 1700020093563 114.25 m3/h good
+ev19_2 a13 demand 1700019705383 205.7 L/min uncertain
+ev19_1 a12 temperature 1700020096315 833.7 degC bad
+= superseded,applied,applied,applied,applied,rejected:too_old,applied V11 1700020068124
+now 1700020107374
+topo 2
+{"op":"remove_link","id":"t38"}
+{"op":"remove_asset","id":"a38"}
+= changed T5 V11
+now 1700020107698
+topo 1
+{"op":"set_link_open","id":"t26","open":false}
+= changed T6 V11
+dump
+= 1778defd91805a27322982399f273df3bf84996b961b31b1457d30f9ba6d4b76
+switch insertion
+= published true
+now 1700020108078
+ingest 1
+ev24_1 a42 cooling_demand 1700020092059 ~ L/min missing
+= applied V12 1700020068124
+now 1700020124425
+ingest 8
+ev2_1 a11 bogus 1700020105263 842.24 m3/h good
+ev25_7 a35 status 1700020097542 30.0 ~ good
+ev25_6 a1 cooling_demand 1700020096967 519.64 L/min ~
+ev25_5 a46 demand 1700020109171 697.03 L/min good
+ev25_4 a26 cooling_demand 1700020109685 397.7 furlongs uncertain
+ev25_3 a16 status 1700020109801 160.0 ~ good
+ev25_2 a15 demand 1700020113502 871.61 L/min good
+ev25_1 a5 demand 1700020108317 959.43 L/min bad
+= rejected:unknown_field,applied,superseded,applied,rejected:unknown_unit,applied,applied,applied V13 1700020083502
+now 1700020143502
+ingest 9
+ev26_9 a36 demand 1700020112593 885.71 L/min uncertain
+ev26_8 a2 demand 1700020123119 ~ L/min missing
+ev26_7 a1 bogus 1700020112229 492.97 furlongs bad
+ev26_6 a13 demand 1700020119134 502.28 L/min bad
+ev8_3 a29 temperature 1700020127556 35.53 degC bad
+ev26_4 a16 demand 1700020128825 146.27 L/min ~
+ev26_3 a9 status 1700020118829 288.0 ~ good
+ev26_2 a36 demand 1700020141477 415.5 L/min uncertain
+ev26_1 a14 demand 1700020125406 957.35 L/min uncertain
+= applied,applied,rejected:unknown_field,applied,duplicate,applied,rejected:invalid_status,applied,applied V14 1700020111477
+now 1700020155623
+ingest 5
+ev27_5 a41 demand 1700020128741 ~ L/min missing
+ev27_4 a44 temperature 1700020135225 914.44 K uncertain
+ev27_3 a39 status 1700020134634 9.0 code good
+ev27_2 a16 bogus 1700020147908 158.67 L/min good
+ev27_1 a43 pressure 1700020145886 672.59 kPa bad
+= applied,applied,applied,rejected:unknown_field,applied V15 1700020115886
+now 1700020159774
+ingest 3
+ev28_3 a25 temperature 1700020164201 ~ degC missing
+ev28_2 a1 cooling_demand 1700020136802 454.22 L/min good
+ev28_1 a45 demand 1700020168582 546.02 L/min uncertain
+= applied,applied,applied V16 1700020129774
+now 1700020172261
+ingest 9
+ev29_9 a19 status 1700020143786 105.0 code ~
+ev29_8 a29 bogus 1700020142439 ~ L/min missing
+ev29_7 a34 demand 1700020147885 397.81 L/min bad
+ev29_6 a6 demand 1700020295918 316.07 L/min good
+ev29_5 a8 pressure 1700020147845 ~ kPa missing
+ev29_4 a42 pressure 1700020152294 600.54 kPa good
+ev29_3 a3 temperature 1700020164455 ~ degC missing
+ev29_2 a9 pressure 1700020167589 481.47 bar good
+ev29_1 ghost demand 1700020169090 379.36 L/min uncertain
+= applied,rejected:unknown_field,applied,rejected:event_time_in_future,applied,applied,applied,applied,rejected:unknown_asset V17 1700020137589
+now 1700020193438
+ingest 10
+ev30_10 a27 temperature 1700020017836 637.01 degC ~
+ev15_2 a33 temperature 1700020155396 8.005E9 degC bad
+ev30_8 a35 bogus 1700020175543 482.81 L/min bad
+ev30_7 a11 demand 1700020174969 754.59 L/min bad
+ev30_6 a14 demand 1700020163919 922.29 L/min good
+ev30_5 a40 demand 1700020179155 929.25 L/min missing
+ev30_4 a21 bogus 1700020185720 796.51 L/min uncertain
+ev30_3 a2 cooling_demand 1700019912543 594.35 L/min uncertain
+ev30_2 a2 cooling_demand 1700020175170 878.54 m3/h good
+ev30_1 a12 pressure 1700020172414 ~ kPa missing
+= correction,rejected:out_of_range,rejected:unknown_field,applied,applied,rejected:value_with_missing_quality,rejected:unknown_field,superseded,applied,applied V18 1700020145170
+now 1700020199827
+ingest 5
+ev31_5 a39 demand 1700020179431 82.34 L/min good
+ev31_4 a24 demand 1700020191376 357.14 L/min uncertain
+ev31_3 a9 demand 1700020189899 543.97 L/min good
+ev31_2 a39 bogus 1700020188482 ~ L/min missing
+ev26_3 ghost bogus 1700019907542 220.5 L/min uncertain
+= applied,applied,applied,rejected:unknown_field,rejected:unknown_asset V19 1700020161376
+now 1700020212212
+ingest 8
+ev32_8 a0 cooling_demand 1700020198168 363.55 L/min good
+ev32_7 a24 demand 1700020181255 902.88 L/min good
+ev32_6 a13 pressure 1700020184784 975.66 kPa bad
+ev32_5 a39 cooling_demand 1700020191254 540.02 L/min missing
+ev32_4 a27 temperature 1700020199844 800.54 K ~
+ev30_6 a19 demand 1700020193066 444.98 L/min good
+ev32_2 a44 demand 1700020205960 290.92 m3/h uncertain
+ev32_1 a32 cooling_demand 1700020104607 924.02 L/min good
+= applied,superseded,applied,rejected:value_with_missing_quality,applied,duplicate,applied,correction V20 1700020175960
+now 1700020214367
+ingest 1
+ev33_1 a3 demand 1700020203171 992.56 L/min good
+= applied V21 1700020175960
+now 1700020223327
+ingest 4
+ev34_4 ghost temperature 1700020196822 351.7 degC good
+ev34_3 ghost cooling_demand 1700020198629 943.95 L/min ~
+ev34_2 a25 temperature 1700020206349 384.19 degC missing
+ev34_1 a22 demand 1700020285267 ~ L/min uncertain
+= rejected:unknown_asset,rejected:unknown_asset,rejected:value_with_missing_quality,rejected:event_time_in_future V21 1700020175960
+now 1700020225685
+ingest 2
+ev35_2 a8 temperature 1700020203378 ~ K missing
+ev35_1 a36 demand 1700020210693 629.63 L/min bad
+= applied,applied V22 1700020180693
+now 1700020237454
+ingest 4
+ev36_4 a41 demand 1700020215798 757.15 L/s good
+ev36_3 a41 temperature 1700020209983 370.76 degC bad
+ev36_2 a27 bogus 1700020225124 0.95 L/min good
+ev36_1 a28 demand 1700020224927 417.67 L/min bad
+= applied,applied,rejected:unknown_field,applied V23 1700020194927
+checkpoint
+= ok
+switch access_weighted
+= published true
+now 1700020255610
+ingest 10
+ev36_3 a12 demand 1700020232643 250.91 ~ uncertain
+ev39_9 a5 pressure 1700020221371 224.86 kPa bad
+ev39_8 a33 demand 1700020235449 643.93 L/min uncertain
+ev39_7 a17 demand 1700020227900 615.44 L/min good
+ev39_6 a40 pressure 1700020041595 25.22 bar bad
+ev39_5 a35 cooling_demand 1700020247133 115.32 L/min good
+ev39_4 a19 pressure 1700020134101 667.84 kPa uncertain
+ev28_2 a34 status 1700020246699 48.0 code ~
+ev39_2 a31 demand 1700020235612 319.18 m3/h bad
+ev39_1 a23 bogus 1700020237511 643.53 L/min good
+= rejected:missing_unit,applied,applied,applied,correction,applied,correction,duplicate,applied,rejected:unknown_field V24 1700020217133
+now 1700020255700
+topo 1
+{"op":"set_asset_zone","id":"a9","zone":"z3"}
+= unchanged T6 V24
+now 1700020256091
+topo 4
+{"op":"remove_link","id":"t21"}
+{"op":"remove_link","id":"t22"}
+{"op":"remove_asset","id":"a21"}
+{"op":"add_asset","id":"a21","kind":"equipment","zone":"z3","head":0}
+= changed T7 V24
+switch dfs
+= published true
+now 1700020256155
+topo 1
+{"op":"remove_asset","id":"a34"}
+= error ASSET_IN_USE
+now 1700020256604
+topo 2
+{"op":"remove_link","id":"t42"}
+{"op":"remove_asset","id":"a42"}
+= changed T8 V24
+switch random
+= published true
+now 1700020274492
+ingest 8
+ev46_8 a26 pressure 1700020163657 642.25 bar bad
+ev46_7 a15 cooling_demand 1700020257546 100.01 m3/h ~
+ev46_6 a33 temperature 1700020251095 ~ degC missing
+ev46_5 a13 demand 1700020248224 106.16 L/min good
+ev46_4 a6 bogus 1700020255014 905.61 L/min good
+ev36_2 a7 demand 1700020295284 ~ L/min missing
+ev46_2 a22 pressure 1700020264025 165.99 bar good
+ev46_1 a23 demand 1700020265491 288.64 L/min bad
+= correction,applied,applied,applied,rejected:unknown_field,applied,applied,applied V25 1700020244492
+now 1700020274838
+topo 2
+{"op":"remove_asset","id":"a21"}
+{"op":"add_asset","id":"a21","kind":"equipment","zone":"z0","head":0}
+= changed T9 V25
+now 1700020288671
+ingest 8
+ev48_8 a23 status 1700020275341 15.0 code bad
+ev48_7 a1 demand 1700020267515 236.94 L/min bad
+ev35_1 a7 demand 1700020277872 42.95 L/min good
+ev48_5 a21 pressure 1700020271560 281.88 psi bad
+ev48_4 a30 status 1700020276670 80.0 ~ good
+ev48_3 a2 pressure 1700020286206 842.46 kPa ~
+ev30_6 a3 demand 1700020278400 534.04 L/min bad
+ev48_1 a40 temperature 1700020278702 840.61 degF uncertain
+= applied,applied,duplicate,applied,applied,applied,duplicate,applied V26 1700020256206
+now 1700020297814
+ingest 6
+ev49_6 a4 pressure 1700020043165 61.73 kPa good
+ev49_5 a32 status 1700020270551 ~ code missing
+ev49_4 a19 status 1700020285429 ~ ~ missing
+ev32_4 a40 bogus 1700020220016 605.83 L/min good
+ev49_2 a36 demand 1700019926661 ~ L/min missing
+ev49_1 a19 bogus 1700020292993 344.34 L/min ~
+= correction,applied,applied,rejected:unknown_field,rejected:too_old,rejected:unknown_field V27 1700020256206
+now 1700020308792
+ingest 4
+ev50_4 a30 temperature 1700020289600 326.97 degC good
+ev49_4 a37 status 1700020289519 ~ ~ missing
+ev50_2 a28 pressure 1700020302004 746.61 kPa uncertain
+ev50_1 a16 cooling_demand 1700020288075 689.28 L/s bad
+= applied,duplicate,applied,applied V28 1700020272004
+now 1700020317686
+ingest 6
+ev51_6 a30 demand 1700020306047 334.43 L/min good
+ev51_5 a43 bogus 1700020299843 ~ L/min uncertain
+ev51_4 a7 demand 1700020308017 594.95 L/min good
+ev51_3 a32 demand 1700020306749 372.59 m3/h ~
+ev51_2 a40 demand 1700020309728 57.32 L/min good
+ev51_1 a19 demand 1700020303061 -1866.91 L/s ~
+= applied,rejected:unknown_field,applied,applied,applied,rejected:negative_demand V29 1700020279728
+now 1700020338855
+ingest 8
+ev52_8 a5 demand 1700020311678 109.75 L/min uncertain
+ev52_7 a16 status 1700020318330 8.0 ~ ~
+ev52_6 a12 demand 1700020308960 946.96 L/s bad
+ev52_5 a26 demand 1700020315553 908.88 L/s ~
+ev52_4 a17 bogus 1700020323803 629.19 L/min bad
+ev52_3 a4 demand 1700020449299 862.22 L/min good
+ev52_2 a15 temperature 1700020318763 35.55 degC good
+ev49_4 a40 temperature 1700020324084 877.27 degC good
+= applied,applied,applied,applied,rejected:unknown_field,rejected:event_time_in_future,applied,duplicate V30 1700020288763
+now 1700020339045
+topo 2
+{"op":"remove_link","id":"t12"}
+{"op":"remove_asset","id":"a12"}
+= changed T10 V30
+now 1700020357677
+ingest 10
+ev49_5 a2 demand 1700020332566 729.55 L/min bad
+ev54_9 a17 pressure 1700020336317 53.56 kPa bad
+ev54_8 a23 demand 1700020332336 396.91 L/min good
+ev54_7 a28 demand 1700020323937 ~ L/min missing
+ev54_6 a8 cooling_demand 1700020332428 132.37 L/min good
+ev54_5 a33 demand 1700020458879 ~ L/min missing
+ev54_4 a44 demand 1700020339452 ~ L/min missing
+ev28_2 ghost pressure 1700020336727 148.9 psi uncertain
+ev54_2 a6 demand 1700020339053 561.16 L/min uncertain
+ev54_1 a14 bogus 1700020349115 593.82 L/min uncertain
+= duplicate,applied,applied,applied,applied,rejected:event_time_in_future,applied,rejected:unknown_asset,applied,rejected:unknown_field V31 1700020309452
+now 1700020379704
+ingest 8
+ev55_8 a15 bogus 1700020335243 913.54 L/min good
+ev55_7 a37 temperature 1700020352390 737.29 degC good
+ev48_7 a10 demand 1700020355919 544.35 ~ good
+ev55_5 a6 demand 1700020354883 598.92 L/min missing
+ev55_4 a9 demand 1700020362864 139.78 L/min bad
+ev39_4 a23 demand 1700020362635 ~ furlongs missing
+ev52_5 a26 pressure 1700020356090 79.34 kPa ~
+ev55_1 a44 demand 1700020361252 442.2 L/min missing
+= rejected:unknown_field,applied,rejected:missing_unit,rejected:value_with_missing_quality,applied,duplicate,duplicate,rejected:value_with_missing_quality V32 1700020332864
+checkpoint
+= ok
+now 1700020392956
+ingest 5
+ev57_5 a33 bogus 1700020364612 554.39 m3/h uncertain
+ev57_4 a1 temperature 1700020131068 347.61 degC ~
+ev57_3 a24 pressure 1700020375186 ~ kPa uncertain
+ev57_2 a48 bogus 1700020369947 236.8 L/s ~
+ev57_1 a46 status 1700020381462 272.0 code good
+= rejected:unknown_field,correction,rejected:missing_value,rejected:unknown_field,rejected:invalid_status V33 1700020332864
+now 1700020393223
+topo 1
+{"op":"set_link_open","id":"t48","open":false}
+= changed T11 V33
+now 1700020396346
+ingest 2
+ev59_2 a19 temperature 1700020391032 ~ degC missing
+ev59_1 a40 demand 1700020393956 ~ L/min bad
+= applied,applied V34 1700020363956
+now 1700020408138
+ingest 7
+ev60_7 a20 pressure 1700020393267 626.85 bar good
+ev60_6 a5 status 1700020476255 159.0 ~ bad
+ev60_5 ghost demand 1700020379382 489.8 L/min uncertain
+ev60_4 a40 demand 1700020383238 118.64 L/min uncertain
+ev60_3 a47 demand 1700020386861 48.01 L/min good
+ev60_2 a0 demand 1700020404528 657.24 L/min uncertain
+ev60_1 a22 cooling_demand 1700020401525 481.33 L/min bad
+= applied,rejected:event_time_in_future,rejected:unknown_asset,superseded,applied,applied,applied V35 1700020374528
+now 1700020429285
+ingest 8
+ev61_8 a20 demand 1700020392500 645.95 L/min bad
+ev61_7 a34 cooling_demand 1700020395416 361.97 L/min missing
+ev61_6 a26 demand 1700020412540 641.83 L/min good
+ev61_5 a37 demand 1700020420312 720.56 L/s good
+ev61_4 a23 cooling_demand 1700020420423 378.18 L/min ~
+ev61_3 a33 bogus 1700020404392 166.19 L/min ~
+ev61_2 a20 bogus 1700020415069 376.95 L/min good
+ev61_1 a40 cooling_demand 1700020425638 955.85 L/min good
+= applied,rejected:value_with_missing_quality,applied,applied,applied,rejected:unknown_field,rejected:unknown_field,applied V36 1700020395638
+now 1700020433767
+ingest 1
+ev62_1 a5 temperature 1700020411410 813.3 degC ~
+= applied V37 1700020395638
+now 1700020449450
+ingest 6
+ev63_6 a26 demand 1700020423994 778.32 L/min uncertain
+ev61_2 a36 demand 1700020428878 ~ L/s missing
+ev63_4 a0 demand 1700020423955 474.4 L/min missing
+ev63_3 a11 status 1700020428728 68.0 code good
+ev63_2 a44 pressure 1700020433101 517.01 kPa missing
+ev54_7 a27 bogus 1700020447971 561.37 L/min uncertain
+= applied,applied,rejected:value_with_missing_quality,applied,rejected:value_with_missing_quality,rejected:unknown_field V38 1700020398878
+now 1700020461497
+ingest 6
+ev64_6 a25 bogus 1700020475807 593.74 L/min uncertain
+ev64_5 a9 cooling_demand 1700020437631 ~ L/min missing
+ev64_4 a32 demand 1700020445704 200.37 L/s ~
+ev64_3 a33 pressure 1700020451547 788.97 kPa good
+ev64_2 a13 demand 1700020457060 ~ L/min missing
+ev54_8 a13 status 1700020445928 ~ ~ good
+= rejected:unknown_field,applied,applied,applied,applied,rejected:missing_value V39 1700020427060
+now 1700020461551
+topo 2
+{"op":"remove_link","id":"t43"}
+{"op":"remove_asset","id":"a43"}
+= changed T12 V39
+now 1700020461737
+topo 1
+{"op":"set_asset_zone","id":"a48","zone":"z2"}
+= changed T13 V39
+now 1700020480668
+ingest 9
+ev67_9 ghost demand 1700020448821 497.18 L/min good
+ev67_8 a7 status 1700020444068 279.0 ~ good
+ev67_7 a27 demand 1700020443245 668.92 m3/h good
+ev67_6 a40 bogus 1700020462621 212.79 L/min uncertain
+ev67_5 a26 pressure 1700020157819 451.98 kPa bad
+ev67_4 a35 temperature 1700020435025 ~ K missing
+ev67_3 a7 bogus 1700020472504 0.87 L/min bad
+ev67_2 a3 bogus 1700020468213 ~ L/min missing
+ev67_1 a39 demand 1700020469131 938.93 L/min good
+= rejected:unknown_asset,rejected:invalid_status,applied,rejected:unknown_field,superseded,applied,rejected:unknown_field,rejected:unknown_field,applied V40 1700020439131
+now 1700020493060
+ingest 8
+ev68_8 a25 bogus 1700020468449 ~ L/min missing
+ev68_7 a21 pressure 1700020464059 392.0 kPa uncertain
+ev68_6 a29 demand 1700020477848 12.69 L/min good
+ev68_5 a33 status 1700020482346 51.0 code good
+ev68_4 a34 cooling_demand 1700020477411 ~ m3/h ~
+ev68_3 a37 pressure 1700020479485 ~ kPa missing
+ev68_2 a10 pressure 1700020489441 172.51 kPa bad
+ev68_1 a2 bogus 1700020474293 835.91 L/min bad
+= rejected:unknown_field,applied,applied,applied,applied,applied,applied,rejected:unknown_field V41 1700020459441
+switch bfs
+= published true
+now 1700020493153
+topo 1
+{"op":"set_link_open","id":"t32","open":false}
+= changed T14 V41
+now 1700020498327
+ingest 3
+ev71_3 a46 bogus 1700020169509 ~ L/min missing
+ev71_2 a4 status 1700020492237 250.0 ~ ~
+ev71_1 a48 temperature 1700020488563 1.005E9 degC uncertain
+= rejected:unknown_field,applied,rejected:out_of_range V42 1700020462237
+now 1700020502890
+ingest 1
+ev72_1 a37 demand 1700020596461 989.93 m3/h good
+= rejected:event_time_in_future V42 1700020462237
+now 1700020515572
+ingest 7
+ev67_5 a41 demand 1700020485338 248.08 L/min ~
+ev73_6 a11 demand 1700020495682 ~ L/min missing
+ev73_5 a45 demand 1700020490173 ~ L/s missing
+ev73_4 a4 demand 1700020500952 ~ L/s missing
+ev73_3 a28 temperature 1700020235993 547.24 degC ~
+ev73_2 a11 cooling_demand 1700020509219 ~ L/min missing
+ev73_1 a39 demand 1700020513374 ~ L/min missing
+= duplicate,applied,applied,applied,correction,applied,applied V43 1700020483374
+now 1700020531271
+ingest 7
+ev61_8 a37 demand 1700020510722 541.44 L/min good
+ev68_1 a22 pressure 1700020504721 834.92 kPa good
+ev74_5 a23 demand 1700020513517 -1654.96 L/min good
+ev74_4 a44 demand 1700020520344 580.29 L/min good
+ev74_3 a47 demand 1700020522071 629.47 L/min good
+ev74_2 ghost demand 1700020509486 420.6 L/min good
+ev74_1 a22 temperature 1700020516981 529.12 degC bad
+= duplicate,applied,rejected:negative_demand,applied,applied,rejected:unknown_asset,applied V44 1700020492071
+now 1700020541417
+ingest 4
+ev75_4 a13 status 1700020522295 254.0 ~ uncertain
+ev75_3 a15 cooling_demand 1700020528155 551.72 L/min good
+ev75_2 a9 demand 1700020530760 ~ L/min good
+ev75_1 a0 bogus 1700020537741 403.51 L/min ~
+= applied,applied,rejected:missing_value,rejected:unknown_field V45 1700020498155
+now 1700020541566
+topo 1
+{"op":"set_asset_zone","id":"a37","zone":"z1"}
+= changed T15 V45
+now 1700020564728
+ingest 10
+ev77_10 a39 status 1700020531955 174.0 ~ uncertain
+ev77_9 a2 temperature 1700020421117 792.22 ~ missing
+ev74_5 a39 cooling_demand 1700020525574 ~ L/min missing
+ev77_7 a23 pressure 1700020533922 691.53 kPa missing
+ev77_6 a41 cooling_demand 1700020537256 676.51 L/min bad
+ev67_2 a13 cooling_demand 1700020545130 692.38 L/min uncertain
+ev63_2 a39 status 1700020543771 82.0 code bad
+ev68_3 a47 demand 1700020539480 422.48 L/min good
+ev77_2 a22 cooling_demand 1700020552967 ~ furlongs missing
+ev77_1 a39 temperature 1700020554559 22.25 degC good
+= applied,rejected:value_with_missing_quality,applied,rejected:value_with_missing_quality,applied,applied,applied,duplicate,applied,applied V46 1700020524559
+now 1700020566020
+ingest 1
+ev78_1 a28 temperature 1700020550425 958.15 K good
+= applied V47 1700020524559
+now 1700020566463
+topo 2
+{"op":"remove_link","id":"t47"}
+{"op":"remove_asset","id":"a47"}
+= changed T16 V47
+switch bfs
+= published true
+now 1700020582503
+ingest 7
+ev81_7 a27 status 1700020568054 211.0 ~ good
+ev81_6 a9 cooling_demand 1700020607464 974.09 ~ ~
+ev81_5 a45 pressure 1700020554404 -1346.0900000000001 kPa ~
+ev81_4 a24 demand 1700020575805 160.58 m3/h good
+ev81_3 a19 temperature 1700020571455 -1862.26 ~ good
+ev81_2 a37 demand 1700020568514 576.81 L/min uncertain
+ev81_1 a40 temperature 1700020567211 390.73 degC good
+= applied,rejected:missing_unit,applied,applied,rejected:missing_unit,applied,applied V48 1700020545805
+now 1700020582683
+topo 1
+{"op":"remove_asset","id":"a40"}
+= error ASSET_IN_USE
+now 1700020582786
+topo 3
+{"op":"remove_link","id":"t34"}
+{"op":"remove_asset","id":"a34"}
+{"op":"add_asset","id":"a34","kind":"equipment","zone":"z3","head":0}
+= changed T17 V48
+now 1700020583212
+ingest 1
+ev84_1 a44 cooling_demand 1700020579948 ~ L/min missing
+= applied V49 1700020549948
+now 1700020584348
+ingest 1
+ev85_1 a44 status 1700020565516 85.0 code bad
+= applied V50 1700020549948
+now 1700020595543
+ingest 8
+ev86_8 a1 status 1700020577847 90.0 ~ bad
+ev86_7 a48 demand 1700020581278 127.28 L/min good
+ev86_6 a20 cooling_demand 1700020567784 289.69 L/min uncertain
+ev86_5 a33 status 1700020589806 157.0 code good
+ev86_4 a26 demand 1700020576368 426.43 L/min good
+ev86_3 a23 status 1700020592215 ~ ~ missing
+ev86_2 a23 demand 1700020577273 469.6 L/min uncertain
+ev86_1 a44 demand 1700020586598 563.39 L/min uncertain
+= applied,applied,applied,applied,applied,applied,applied,applied V51 1700020562215
+switch rcm
+= published true
+now 1700020595921
+topo 4
+{"op":"remove_link","id":"t15"}
+{"op":"remove_link","id":"t26"}
+{"op":"remove_asset","id":"a15"}
+{"op":"add_asset","id":"a15","kind":"equipment","zone":"z3","head":0}
+= changed T18 V51
+now 1700020600604
+ingest 2
+ev89_2 a33 temperature 1700020583313 611.21 degC uncertain
+ev89_1 a10 status 1700020511956 10.0 code good
+= applied,correction V52 1700020562215
+dump
+= bf729f8dd130aed336460b4504b2f743e4dcffbffd0c42144017fab8b8a6a123
+round 1 zone_blocks 121
+now 1700030000000
+topo 123
+{"op":"add_asset","id":"a0","kind":"equipment","zone":"z2","head":0}
+{"op":"add_asset","id":"a1","kind":"supply","zone":"z2","head":476}
+{"op":"add_link","id":"t1","from":"a0","to":"a1","directed":false,"open":true,"conductance":49}
+{"op":"add_asset","id":"a2","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t2","from":"a1","to":"a2","directed":true,"open":true,"conductance":42}
+{"op":"add_asset","id":"a3","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t3","from":"a3","to":"a0","directed":false,"open":true,"conductance":16}
+{"op":"add_asset","id":"a4","kind":"equipment","head":0}
+{"op":"add_link","id":"t4","from":"a4","to":"a0","directed":false,"open":false,"conductance":36}
+{"op":"add_asset","id":"a5","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t5","from":"a1","to":"a5","directed":false,"open":true,"conductance":17}
+{"op":"add_asset","id":"a6","kind":"equipment","head":0}
+{"op":"add_link","id":"t6","from":"a6","to":"a3","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a7","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t7","from":"a7","to":"a5","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a8","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t8","from":"a8","to":"a3","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a9","kind":"equipment","zone":"z1","head":0}
+{"op":"add_asset","id":"a10","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t10","from":"a4","to":"a10","directed":false,"open":true,"conductance":22}
+{"op":"add_asset","id":"a11","kind":"equipment","head":0}
+{"op":"add_link","id":"t11","from":"a2","to":"a11","directed":false,"open":true,"conductance":15}
+{"op":"add_asset","id":"a12","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t12","from":"a12","to":"a2","directed":false,"open":true,"conductance":12}
+{"op":"add_asset","id":"a13","kind":"equipment","head":0}
+{"op":"add_link","id":"t13","from":"a8","to":"a13","directed":false,"open":true,"conductance":39}
+{"op":"add_asset","id":"a14","kind":"junction","head":0}
+{"op":"add_link","id":"t14","from":"a14","to":"a10","directed":false,"open":false,"conductance":47}
+{"op":"add_asset","id":"a15","kind":"supply","zone":"z0","head":443}
+{"op":"add_link","id":"t15","from":"a2","to":"a15","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a16","kind":"supply","head":320}
+{"op":"add_link","id":"t16","from":"a12","to":"a16","directed":false,"open":true,"conductance":2}
+{"op":"add_asset","id":"a17","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t17","from":"a17","to":"a3","directed":false,"open":true,"conductance":14}
+{"op":"add_asset","id":"a18","kind":"supply","zone":"z0","head":302}
+{"op":"add_link","id":"t18","from":"a15","to":"a18","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a19","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t19","from":"a19","to":"a16","directed":true,"open":true,"conductance":48}
+{"op":"add_asset","id":"a20","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t20","from":"a13","to":"a20","directed":false,"open":true,"conductance":36}
+{"op":"add_asset","id":"a21","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t21","from":"a21","to":"a0","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a22","kind":"supply","zone":"z0","head":392}
+{"op":"add_link","id":"t22","from":"a15","to":"a22","directed":true,"open":false,"conductance":31}
+{"op":"add_asset","id":"a23","kind":"junction","head":0}
+{"op":"add_link","id":"t23","from":"a23","to":"a20","directed":false,"open":true,"conductance":27}
+{"op":"add_asset","id":"a24","kind":"supply","head":309}
+{"op":"add_link","id":"t24","from":"a18","to":"a24","directed":true,"open":true,"conductance":2}
+{"op":"add_asset","id":"a25","kind":"supply","zone":"z3","head":412}
+{"op":"add_asset","id":"a26","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t26","from":"a26","to":"a21","directed":false,"open":true,"conductance":42}
+{"op":"add_asset","id":"a27","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t27","from":"a27","to":"a19","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a28","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t28","from":"a28","to":"a3","directed":true,"open":true,"conductance":21}
+{"op":"add_asset","id":"a29","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t29","from":"a29","to":"a26","directed":false,"open":true,"conductance":15}
+{"op":"add_asset","id":"a30","kind":"equipment","head":0}
+{"op":"add_link","id":"t30","from":"a30","to":"a29","directed":false,"open":false,"conductance":1}
+{"op":"add_asset","id":"a31","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t31","from":"a10","to":"a31","directed":false,"open":true,"conductance":17}
+{"op":"add_asset","id":"a32","kind":"supply","zone":"z1","head":318}
+{"op":"add_link","id":"t32","from":"a32","to":"a25","directed":false,"open":true,"conductance":9}
+{"op":"add_asset","id":"a33","kind":"supply","head":454}
+{"op":"add_link","id":"t33","from":"a33","to":"a24","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a34","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t34","from":"a34","to":"a8","directed":false,"open":true,"conductance":6}
+{"op":"add_asset","id":"a35","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t35","from":"a22","to":"a35","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a36","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t36","from":"a36","to":"a6","directed":true,"open":true,"conductance":37}
+{"op":"add_asset","id":"a37","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t37","from":"a2","to":"a37","directed":false,"open":false,"conductance":44}
+{"op":"add_asset","id":"a38","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t38","from":"a38","to":"a18","directed":true,"open":true,"conductance":44}
+{"op":"add_asset","id":"a39","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t39","from":"a35","to":"a39","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a40","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t40","from":"a36","to":"a40","directed":false,"open":true,"conductance":49}
+{"op":"add_asset","id":"a41","kind":"supply","head":476}
+{"op":"add_link","id":"t41","from":"a26","to":"a41","directed":false,"open":true,"conductance":16}
+{"op":"add_asset","id":"a42","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t42","from":"a42","to":"a19","directed":false,"open":true,"conductance":2}
+{"op":"add_asset","id":"a43","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t43","from":"a43","to":"a25","directed":true,"open":true,"conductance":12}
+{"op":"add_asset","id":"a44","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t44","from":"a44","to":"a7","directed":false,"open":false,"conductance":17}
+{"op":"add_asset","id":"a45","kind":"supply","zone":"z1","head":349}
+{"op":"add_link","id":"t45","from":"a45","to":"a42","directed":true,"open":true,"conductance":13}
+{"op":"add_asset","id":"a46","kind":"supply","zone":"z1","head":494}
+{"op":"add_link","id":"t46","from":"a46","to":"a17","directed":false,"open":true,"conductance":6}
+{"op":"add_asset","id":"a47","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t47","from":"a31","to":"a47","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a48","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t48","from":"a48","to":"a33","directed":false,"open":true,"conductance":42}
+{"op":"add_asset","id":"a49","kind":"supply","zone":"z3","head":380}
+{"op":"add_link","id":"t49","from":"a40","to":"a49","directed":false,"open":true,"conductance":40}
+{"op":"add_asset","id":"a50","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t50","from":"a49","to":"a50","directed":false,"open":true,"conductance":30}
+{"op":"add_asset","id":"a51","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t51","from":"a46","to":"a51","directed":false,"open":true,"conductance":31}
+{"op":"add_asset","id":"a52","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t52","from":"a52","to":"a29","directed":false,"open":true,"conductance":37}
+{"op":"add_asset","id":"a53","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t53","from":"a53","to":"a45","directed":false,"open":true,"conductance":5}
+{"op":"add_link","id":"x0","from":"a30","to":"a31","directed":false,"open":true,"conductance":9}
+{"op":"add_link","id":"x1","from":"a12","to":"a16","directed":false,"open":false,"conductance":8}
+{"op":"add_link","id":"x2","from":"a49","to":"a2","directed":false,"open":true,"conductance":18}
+{"op":"add_link","id":"x3","from":"a1","to":"a46","directed":false,"open":true,"conductance":44}
+{"op":"add_link","id":"x4","from":"a36","to":"a12","directed":false,"open":true,"conductance":15}
+{"op":"add_link","id":"x5","from":"a4","to":"a36","directed":false,"open":true,"conductance":41}
+{"op":"add_link","id":"x6","from":"a7","to":"a30","directed":false,"open":true,"conductance":11}
+{"op":"add_link","id":"x7","from":"a50","to":"a48","directed":false,"open":true,"conductance":35}
+{"op":"add_link","id":"x8","from":"a51","to":"a52","directed":true,"open":false,"conductance":50}
+{"op":"add_link","id":"x9","from":"a31","to":"a48","directed":false,"open":true,"conductance":10}
+{"op":"add_link","id":"x10","from":"a25","to":"a14","directed":false,"open":true,"conductance":22}
+{"op":"add_link","id":"x11","from":"a50","to":"a9","directed":false,"open":true,"conductance":48}
+{"op":"add_link","id":"x12","from":"a39","to":"a21","directed":true,"open":true,"conductance":43}
+{"op":"add_link","id":"x13","from":"a53","to":"a28","directed":true,"open":true,"conductance":20}
+{"op":"add_link","id":"x14","from":"a19","to":"a53","directed":false,"open":false,"conductance":37}
+{"op":"add_link","id":"x15","from":"a13","to":"a31","directed":false,"open":true,"conductance":5}
+{"op":"add_link","id":"x16","from":"a31","to":"a42","directed":false,"open":true,"conductance":39}
+{"op":"add_link","id":"x17","from":"a11","to":"a5","directed":false,"open":true,"conductance":37}
+= changed T1 V0
+now 1700030000371
+topo 5
+{"op":"remove_link","id":"t30"}
+{"op":"remove_link","id":"x0"}
+{"op":"remove_link","id":"x6"}
+{"op":"remove_asset","id":"a30"}
+{"op":"add_asset","id":"a30","kind":"equipment","zone":"z1","head":0}
+= changed T2 V0
+now 1700030023103
+ingest 9
+ev1_9 a8 temperature 1700029990880 0.34 degC ~
+ev1_8 a10 temperature 1700029995380 911.21 degC bad
+ev1_7 a25 demand 1700029994410 109.07 L/min bad
+ev1_6 a45 status 1700030003788 ~ ~ missing
+ev1_5 ghost demand 1700030007273 859.65 L/min good
+ev1_4 a32 demand 1700030007625 880.34 L/min uncertain
+ev1_3 a50 status 1700029754028 ~ code missing
+ev1_2 a9 pressure 1700030005008 950.02 kPa ~
+ev1_3 a8 bogus 1700030013462 256.48 L/min uncertain
+= applied,applied,applied,applied,rejected:unknown_asset,applied,correction,applied,rejected:unknown_field V1 1700029977625
+now 1700030022512
+ingest 1
+ev1_4 a12 demand 1700030010422 965.98 m3/h bad
+= duplicate V1 1700029977625
+now 1700030038919
+ingest 8
+ev3_8 a17 temperature 1700030005805 ~ degC missing
+ev3_7 a14 bogus 1700030014667 ~ L/min ~
+ev3_6 a36 demand 1700030016595 99.02 L/min missing
+ev3_5 a50 demand 1700030020339 462.64 L/min good
+ev3_4 a35 demand 1700030026105 995.26 furlongs good
+ev3_3 a39 demand 1700030021730 18.13 L/min bad
+ev3_2 a39 pressure 1700030021511 859.3 kPa ~
+ev3_1 a41 demand 1700030185125 933.96 L/min ~
+= applied,rejected:unknown_field,rejected:value_with_missing_quality,applied,rejected:unknown_unit,applied,applied,rejected:event_time_in_future V2 1700029991730
+now 1700030039171
+topo 1
+{"op":"set_asset_zone","id":"a52"}
+= changed T3 V2
+now 1700030052324
+ingest 10
+ev5_10 a22 pressure 1700030026765 414.18 kPa good
+ev5_9 a23 cooling_demand 1700030025332 172.15 L/min good
+ev5_8 a11 demand 1700030033041 45.99 L/min good
+ev1_3 a17 bogus 1700030028779 214.59 L/min good
+ev3_4 a13 cooling_demand 1700030038568 716.23 L/min uncertain
+ev5_5 a22 demand 1700030136579 646.06 L/min good
+ev5_4 a8 demand 1700030038929 262.14 L/min ~
+ev5_3 a39 status 1700030080650 15.0 code missing
+ev5_2 a34 cooling_demand 1700030043292 783.91 L/min good
+ev5_1 a9 status 1700030037062 ~ ~ good
+= applied,applied,applied,rejected:unknown_field,applied,rejected:event_time_in_future,applied,rejected:value_with_missing_quality,applied,rejected:missing_value V3 1700030013292
+now 1700030058206
+ingest 2
+ev6_2 a49 status 1700030038916 271.0 ~ good
+ev6_1 a48 demand 1700030036508 253.42 L/min uncertain
+= rejected:invalid_status,applied V4 1700030013292
+now 1700030061571
+ingest 3
+ev7_3 a6 demand 1700030045963 ~ m3/h missing
+ev7_2 a30 bogus 1700030039610 ~ L/min missing
+ev7_1 a2 status 1700030048407 47.0 ~ good
+= applied,rejected:unknown_field,applied V5 1700030018407
+checkpoint
+= ok
+now 1700030061682
+topo 3
+{"op":"remove_link","id":"t11"}
+{"op":"remove_link","id":"x17"}
+{"op":"remove_asset","id":"a11"}
+= changed T4 V5
+now 1700030071163
+ingest 5
+ev7_2 a2 demand 1700030050873 563.63 L/min good
+ev10_4 a6 cooling_demand 1700030051132 148.54 L/min good
+ev10_3 a22 demand 1700030057955 286.82 L/min good
+ev6_2 a41 demand 1700030141226 680.53 m3/h uncertain
+ev6_1 a10 cooling_demand 1700030066044 994.32 L/min ~
+= applied,applied,applied,rejected:event_time_in_future,duplicate V6 1700030027955
+now 1700030080090
+ingest 4
+ev11_4 a2 demand 1700029795821 -1624.04 L/min bad
+ev7_2 a40 cooling_demand 1700030048062 225.19 m3/h ~
+ev11_2 a1 status 1700030062840 245.0 ~ ~
+ev11_1 a53 demand 1700030062581 721.09 L/min good
+= rejected:negative_demand,duplicate,applied,applied V7 1700030032840
+now 1700030094744
+ingest 5
+ev12_5 a12 bogus 1700030075657 843.39 m3/h bad
+ev12_4 a34 pressure 1700030065239 283.57 kPa good
+ev12_3 a8 bogus 1700030078921 886.27 L/min uncertain
+ev12_2 a51 temperature 1700030074140 447.57 K good
+ev12_1 a14 demand 1700030079453 ~ L/s missing
+= rejected:unknown_field,applied,rejected:unknown_field,applied,applied V8 1700030049453
+now 1700030109935
+ingest 6
+ev13_6 a18 demand 1700030090784 958.47 L/s bad
+ev1_2 a12 status 1700030095692 ~ ~ missing
+ev13_4 a33 status 1700030088085 248.0 ~ uncertain
+ev13_3 a14 pressure 1700030099999 768.19 bar uncertain
+ev13_2 a40 demand 1700030089378 557.04 m3/h good
+ev13_1 a47 demand 1700029925656 875.54 L/min good
+= applied,duplicate,applied,applied,applied,correction V9 1700030069999
+now 1700030117162
+ingest 4
+ev14_4 a18 demand 1700030094612 279.49 L/min missing
+ev14_3 a39 demand 1700029858620 111.44 L/s good
+ev14_2 a0 demand 1700030151570 869.05 L/s good
+ev14_1 a44 demand 1700030105087 70.5 L/min uncertain
+= rejected:value_with_missing_quality,superseded,applied,applied V10 1700030087162
+restart 1 access_weighted
+= ok
+now 1700030135342
+ingest 10
+ev16_10 a14 status 1700030101879 76.0 ~ bad
+ev16_9 a23 cooling_demand 1700030112788 86.06 L/min good
+ev1_5 ghost temperature 1700030114106 413.93 degC good
+ev16_7 a14 bogus 1700030107581 129.49 L/min uncertain
+ev16_6 a18 status 1700030108531 233.0 ~ good
+ev16_5 a46 demand 1700030119540 121.47 L/min good
+ev16_4 a6 status 1700030109107 235.0 ~ bad
+ev16_3 a17 pressure 1700030114506 ~ bar missing
+ev12_2 a3 cooling_demand 1700030223696 906.25 L/s ~
+ev16_1 a3 status 1700030125384 133.0 ~ ~
+= applied,applied,rejected:unknown_asset,rejected:unknown_field,applied,applied,applied,applied,rejected:event_time_in_future,applied V11 1700030095384
+now 1700030135432
+topo 5
+{"op":"remove_link","id":"t53"}
+{"op":"remove_link","id":"x13"}
+{"op":"remove_link","id":"x14"}
+{"op":"remove_asset","id":"a53"}
+{"op":"add_asset","id":"a53","kind":"equipment","zone":"z2","head":0}
+= changed T5 V11
+now 1700030135869
+topo 4
+{"op":"remove_link","id":"t50"}
+{"op":"remove_link","id":"x7"}
+{"op":"remove_link","id":"x11"}
+{"op":"remove_asset","id":"a50"}
+= changed T6 V11
+now 1700030140162
+ingest 2
+ev19_2 a25 demand 1700030120006 ~ m3/h missing
+ev19_1 ghost bogus 1700030004657 765.13 L/min ~
+= applied,rejected:unknown_asset V12 1700030095384
+dump
+= 3e2061169234e17ef5bb96121ddc78784cf431b30aa95545f97ae68e3d34591b
+now 1700030153787
+ingest 8
+ev21_8 a21 bogus 1700030121008 -1321.4299999999998 L/min uncertain
+ev21_7 a21 cooling_demand 1700030133139 152.36 L/s ~
+ev21_6 a8 bogus 1700030142114 703.21 L/min good
+ev21_5 a36 status 1700030134958 259.0 ~ good
+ev21_4 a33 cooling_demand 1700030129440 983.53 L/min bad
+ev3_1 a26 pressure 1700030146369 602.17 kPa good
+ev16_7 a24 demand 1700030085573 89.3 L/min uncertain
+ev21_1 a5 temperature 1700030150536 ~ degC missing
+= rejected:unknown_field,applied,rejected:unknown_field,rejected:invalid_status,applied,applied,correction,applied V13 1700030120536
+now 1700030174828
+ingest 8
+ev22_8 a44 bogus 1700030145879 227.42 L/min ~
+ev22_7 a45 status 1700030147422 232.0 ~ good
+ev22_6 a5 bogus 1700030208058 ~ L/s missing
+ev22_5 a33 bogus 1700030143483 -1494.8 L/min bad
+ev22_4 a22 bogus 1700030147197 ~ L/min missing
+ev22_3 a12 demand 1700030183894 590.29 L/s ~
+ev5_3 a44 status 1700030162460 ~ code missing
+ev22_1 a41 demand 1700030169513 688.2 L/min uncertain
+= rejected:unknown_field,applied,rejected:unknown_field,rejected:unknown_field,rejected:unknown_field,applied,applied,applied V14 1700030144828
+now 1700030174884
+topo 5
+{"op":"remove_link","id":"t15"}
+{"op":"remove_link","id":"t18"}
+{"op":"remove_link","id":"t22"}
+{"op":"remove_asset","id":"a15"}
+{"op":"add_asset","id":"a15","kind":"equipment","zone":"z2","head":0}
+= changed T7 V14
+now 1700030186944
+ingest 5
+ev24_5 a32 bogus 1700030168615 851.73 furlongs ~
+ev24_4 a10 demand 1700030175221 191.29 L/min good
+ev24_3 a9 demand 1700030174767 120.98 L/min uncertain
+ev24_2 a15 bogus 1700030129987 663.86 L/s uncertain
+ev1_5 a28 demand 1700030176114 935.14 L/min bad
+= rejected:unknown_field,applied,applied,rejected:unknown_field,applied V15 1700030146114
+now 1700030205783
+ingest 10
+ev25_10 a21 bogus 1700030165960 765.67 L/min uncertain
+ev25_9 ghost cooling_demand 1700030169165 971.03 furlongs ~
+ev25_8 ghost status 1700030187132 14.0 code uncertain
+ev25_7 a45 cooling_demand 1700030179482 ~ L/min missing
+ev25_6 a51 demand 1700030113920 298.88 L/min uncertain
+ev25_5 a12 demand 1700030182798 759.21 L/min good
+ev25_4 a19 bogus 1700030190050 218.74 L/min ~
+ev25_3 a5 temperature 1700030192803 891.83 degC bad
+ev25_2 a3 demand 1700030195807 684.33 L/min bad
+ev25_1 a5 cooling_demand 1700030187465 71.4 L/min uncertain
+= rejected:unknown_field,rejected:unknown_asset,rejected:unknown_asset,applied,correction,superseded,rejected:unknown_field,applied,applied,applied V16 1700030165807
+now 1700030214986
+ingest 6
+ev26_6 a44 demand 1700030201608 330.63 furlongs good
+ev26_5 a39 demand 1700030030076 ~ L/min good
+ev26_4 a19 cooling_demand 1700030190900 554.56 L/min bad
+ev26_3 a17 bogus 1700030195625 299.66 L/min uncertain
+ev26_2 a53 demand 1700030193198 188.08 L/min bad
+ev26_1 a4 cooling_demand 1700030208621 412.82 L/min good
+= rejected:unknown_unit,rejected:missing_value,applied,rejected:unknown_field,applied,applied V17 1700030178621
+now 1700030215305
+topo 1
+{"op":"remove_asset","id":"a41"}
+= error ASSET_IN_USE
+now 1700030233210
+ingest 10
+ev28_10 a4 demand 1700030208689 ~ L/min missing
+ev28_9 a9 status 1700030206104 142.0 code bad
+ev28_8 a23 bogus 1700030213640 633.69 L/min bad
+ev28_7 a12 cooling_demand 1700030208973 334.97 m3/h uncertain
+ev28_6 a33 temperature 1700030224748 393.19 degC bad
+ev28_5 a33 demand 1700030223338 ~ m3/h missing
+ev28_4 a38 bogus 1700030222235 476.73 L/min good
+ev28_3 a18 bogus 1700030229868 784.98 L/min good
+ev28_2 a25 demand 1700030229018 ~ L/s missing
+ev16_7 a9 demand 1700030228443 ~ L/min missing
+= applied,applied,rejected:unknown_field,applied,applied,applied,rejected:unknown_field,rejected:unknown_field,applied,duplicate V18 1700030199018
+checkpoint
+= ok
+now 1700030233234
+topo 3
+{"op":"remove_link","id":"t24"}
+{"op":"remove_link","id":"t38"}
+{"op":"remove_asset","id":"a18"}
+= changed T8 V18
+now 1700030244340
+ingest 7
+ev31_7 a23 cooling_demand 1700030233914 362.71 L/min good
+ev31_6 ghost demand 1700030234914 545.39 L/min ~
+ev22_1 a33 status 1700030224668 ~ ~ missing
+ev31_4 a23 demand 1700030222001 773.8 m3/h uncertain
+ev31_3 a20 cooling_demand 1700030231707 781.43 L/min ~
+ev31_2 a5 bogus 1700030225555 681.05 L/min uncertain
+ev5_3 a3 cooling_demand 1700030234203 828.51 m3/h good
+= applied,rejected:unknown_asset,duplicate,superseded,applied,rejected:unknown_field,duplicate V19 1700030203914
+now 1700030248656
+ingest 1
+ev32_1 a7 temperature 1700030044587 844.38 degF uncertain
+= correction V20 1700030203914
+switch bfs
+= published true
+now 1700030252390
+ingest 3
+ev34_3 a20 demand 1700030244490 775.21 L/min good
+ev34_2 a5 demand 1700030394098 624.43 L/min bad
+ev34_1 a37 status 1700030248113 291.0 code ~
+= applied,rejected:event_time_in_future,rejected:invalid_status V21 1700030214490
+switch bfs
+= published true
+now 1700030257040
+ingest 3
+ev26_6 a27 demand 1700030246109 969.13 L/min bad
+ev36_2 a1 demand 1700030241506 506.88 L/s good
+ev36_1 a15 pressure 1700030381412 384.32 kPa good
+= applied,applied,rejected:event_time_in_future V22 1700030216109
+now 1700030257433
+topo 1
+{"op":"set_asset_zone","id":"a38","zone":"z0"}
+= unchanged T8 V22
+now 1700030257773
+topo 1
+{"op":"remove_asset","id":"a24"}
+= error ASSET_IN_USE
+now 1700030262525
+ingest 2
+ev39_2 a8 demand 1700030248587 802.77 furlongs good
+ev39_1 a10 demand 1700030257792 613.12 L/min uncertain
+= rejected:unknown_unit,applied V23 1700030227792
+restart 8 dfs
+= ok
+now 1700030262785
+ingest 1
+ev41_1 a21 bogus 1700030254203 954.6 m3/h bad
+= rejected:unknown_field V23 1700030227792
+now 1700030276018
+ingest 6
+ev42_6 a22 demand 1700030254553 ~ L/min ~
+ev31_7 a13 temperature 1700029987327 229.25 degC bad
+ev42_4 a30 demand 1700030248560 881.95 m3/h uncertain
+ev28_7 a43 status 1700030269002 195.0 code bad
+ev42_2 a27 demand 1700030271464 761.73 furlongs uncertain
+ev42_1 a39 cooling_demand 1700030271120 803.92 L/s good
+= applied,duplicate,applied,duplicate,rejected:unknown_unit,applied V24 1700030241120
+now 1700030276158
+topo 1
+{"op":"set_asset_zone","id":"a44","zone":"z0"}
+= changed T9 V24
+restart 2 zone_blocks
+= ok
+checkpoint
+= ok
+now 1700030295687
+ingest 8
+ev16_7 a9 demand 1700030261214 -1903.81 L/min uncertain
+ev46_7 a52 status 1700030272476 245.0 code ~
+ev46_6 a40 status 1700030267611 168.0 ~ good
+ev46_5 a7 pressure 1700030272568 841.63 kPa bad
+ev46_4 a32 demand 1700030288437 183.44 L/min good
+ev46_3 a24 demand 1700030289238 ~ L/min missing
+ev31_7 a43 pressure 1700030276809 453.0 kPa ~
+ev46_1 a5 temperature 1700030293266 901.38 K good
+= rejected:negative_demand,applied,applied,applied,applied,applied,duplicate,applied V25 1700030263266
+now 1700030309935
+ingest 8
+ev47_8 a53 status 1700030293652 ~ code missing
+ev47_7 a12 demand 1700030298014 526.86 L/min bad
+ev47_6 a17 status 1700030280993 105.0 ~ good
+ev47_5 a48 bogus 1700030289476 1.005E9 L/min bad
+ev34_2 a7 demand 1700030295832 ~ m3/h ~
+ev47_3 a41 cooling_demand 1700030283737 198.89 L/min ~
+ev47_2 a9 temperature 1700030301210 653.61 degC ~
+ev47_1 a19 pressure 1700030293211 189.11 kPa bad
+= applied,applied,applied,rejected:unknown_field,applied,applied,applied,applied V26 1700030271210
+now 1700030319074
+ingest 9
+ev48_9 ghost cooling_demand 1700030307438 861.19 L/min ~
+ev48_8 a51 status 1700030399721 199.0 ~ good
+ev48_7 a48 demand 1700030303881 328.63 L/min missing
+ev48_6 a51 cooling_demand 1700030297972 ~ m3/h missing
+ev48_5 a53 demand 1700030312247 ~ L/min missing
+ev48_4 ghost temperature 1700030461445 794.42 K good
+ev48_3 a15 status 1700030305981 183.0 code uncertain
+ev48_2 a39 status 1700030308288 ~ ~ missing
+ev48_1 a5 pressure 1700030299730 -1284.15 psi bad
+= rejected:unknown_asset,rejected:event_time_in_future,rejected:value_with_missing_quality,applied,applied,rejected:unknown_asset,applied,applied,applied V27 1700030282247
+dump
+= 913270ffeead347f58ba7c384c205b20c0f7391bd1802b1febd920b9db540b5e
+now 1700030341888
+ingest 10
+ev50_10 a13 demand 1700030298965 ~ L/min good
+ev50_9 a27 pressure 1700030316458 ~ kPa good
+ev50_8 a53 pressure 1700030310757 ~ kPa ~
+ev50_7 a46 demand 1700029952480 601.27 L/min ~
+ev50_6 a38 status 1700030320217 74.0 ~ good
+ev50_5 a19 demand 1700030323739 226.31 L/min uncertain
+ev50_4 a3 demand 1700030333880 5.005E9 L/min good
+ev50_3 a39 pressure 1700030329975 ~ kPa missing
+ev50_2 a5 bogus 1700030268382 481.21 L/min missing
+ev50_1 a33 temperature 1700030334878 410.94 degC bad
+= rejected:missing_value,rejected:missing_value,applied,rejected:too_old,applied,applied,rejected:out_of_range,applied,rejected:unknown_field,applied V28 1700030304878
+now 1700030348099
+ingest 3
+ev51_3 a23 pressure 1700030374751 ~ kPa uncertain
+ev51_2 a24 demand 1700030330711 418.81 L/min bad
+ev51_1 a33 temperature 1700030330601 ~ degC missing
+= rejected:missing_value,applied,superseded V29 1700030304878
+now 1700030363892
+ingest 8
+ev52_8 a34 status 1700030336860 ~ code good
+ev31_7 ghost demand 1700030343311 603.69 L/s good
+ev52_6 a1 demand 1700030342780 540.62 L/min uncertain
+ev52_5 a49 cooling_demand 1700030339510 505.53 L/min good
+ev52_4 a16 pressure 1700030353767 ~ kPa missing
+ev52_3 a0 temperature 1700030343207 18.83 degC good
+ev31_7 a32 status 1700030350425 0.0 code uncertain
+ev52_1 a44 demand 1700030344052 ~ L/min missing
+= rejected:missing_value,rejected:unknown_asset,applied,applied,applied,applied,duplicate,applied V30 1700030323767
+now 1700030370760
+ingest 3
+ev53_3 a47 demand 1700030358623 754.21 m3/h good
+ev53_2 a3 demand 1700030128097 907.89 L/s good
+ev53_1 a37 demand 1700030362767 772.0 L/min uncertain
+= applied,superseded,applied V31 1700030332767
+now 1700030383253
+ingest 8
+ev54_8 a20 status 1700030370528 202.0 ~ good
+ev54_7 a42 demand 1700030376278 514.04 L/min good
+ev54_6 a22 status 1700030374023 ~ code missing
+ev54_5 a48 temperature 1700030371174 416.14 degC ~
+ev54_4 a5 demand 1700030359522 ~ L/min good
+ev54_3 a2 cooling_demand 1700030365906 844.58 L/min ~
+ev54_2 a3 cooling_demand 1700030371737 889.0 L/min good
+ev54_1 a32 demand 1700030141522 748.56 L/min good
+= applied,applied,applied,applied,rejected:missing_value,applied,applied,superseded V32 1700030346278
+switch bfs
+= published true
+now 1700030406196
+ingest 9
+ev56_9 a51 status 1700030370947 ~ code missing
+ev56_8 a16 demand 1700030482757 812.39 furlongs good
+ev47_5 a8 demand 1700030378077 332.54 m3/h ~
+ev56_6 a12 demand 1700030386478 661.38 L/min good
+ev53_3 a29 demand 1700030375257 ~ ~ missing
+ev56_4 a32 demand 1700030382003 ~ m3/h missing
+ev56_3 a32 bogus 1700030392352 ~ m3/h ~
+ev56_2 a19 bogus 1700030399668 ~ L/min missing
+ev56_1 a53 temperature 1700030388014 130.89 degF good
+= applied,rejected:event_time_in_future,applied,applied,duplicate,applied,rejected:unknown_field,rejected:unknown_field,applied V33 1700030358014
+now 1700030406381
+topo 1
+{"op":"set_link_open","id":"t4","open":true}
+= changed T10 V33
+now 1700030425666
+ingest 8
+ev58_8 a32 pressure 1700030406303 180.39 bar good
+ev58_7 a17 temperature 1700030396896 455.15 K bad
+ev50_9 a16 temperature 1700030402236 260.89 degC ~
+ev58_5 a32 cooling_demand 1700030413404 105.41 L/min ~
+ev58_4 a28 bogus 1700030417091 63.87 L/min uncertain
+ev58_3 a19 temperature 1700030148285 562.54 degC good
+ev58_2 a43 status 1700030413761 86.0 ~ uncertain
+ev58_1 a23 pressure 1700030407341 ~ kPa missing
+= applied,applied,applied,applied,rejected:unknown_field,correction,applied,applied V34 1700030383761
+now 1700030441281
+ingest 6
+ev54_6 a33 demand 1700030410551 398.22 L/min bad
+ev59_5 a12 demand 1700030500809 993.02 L/min good
+ev59_4 a35 demand 1700030415473 476.29 L/min bad
+ev58_4 a34 demand 1700030429891 995.72 L/min bad
+ev59_2 a23 bogus 1700030427934 ~ L/s missing
+ev59_1 a42 bogus 1700030438731 618.74 L/min bad
+= duplicate,applied,applied,applied,rejected:unknown_field,rejected:unknown_field V35 1700030411281
+now 1700030444962
+ingest 3
+ev56_4 a42 cooling_demand 1700030430260 ~ L/min missing
+ev58_2 a46 temperature 1700030211350 745.74 degC ~
+ev60_1 a36 demand 1700030433732 -1654.56 L/s ~
+= duplicate,duplicate,rejected:negative_demand V35 1700030411281
+now 1700030454489
+ingest 5
+ev61_5 a40 pressure 1700030432210 363.47 kPa good
+ev61_4 a22 cooling_demand 1700030440123 537.42 L/min good
+ev61_3 a31 status 1700030434760 91.0 code ~
+ev61_2 a53 status 1700030502827 218.0 code bad
+ev53_3 a37 pressure 1700030381074 12.41 kPa uncertain
+= applied,applied,applied,applied,duplicate V36 1700030424489
+now 1700030475994
+ingest 10
+ev62_10 a5 bogus 1700030408203 1.005E9 L/min bad
+ev62_9 a45 bogus 1700030453642 381.53 L/min bad
+ev62_8 a51 temperature 1700030161212 263.63 degC good
+ev62_7 a12 demand 1700030445377 90.42 m3/h good
+ev62_6 a41 pressure 1700030479656 405.98 psi ~
+ev53_1 a2 temperature 1700030210272 923.89 degC good
+ev62_4 a25 temperature 1700030457398 11.85 degC good
+ev62_3 a47 cooling_demand 1700030452046 367.67 m3/h uncertain
+ev62_2 a51 bogus 1700030470338 78.88 L/min bad
+ev62_1 a29 demand 1700030101026 435.6 L/min missing
+= rejected:unknown_field,rejected:unknown_field,correction,superseded,applied,duplicate,applied,applied,rejected:unknown_field,rejected:too_old V37 1700030445994
+now 1700030476301
+topo 1
+{"op":"set_link_open","id":"x15","open":false}
+= changed T11 V37
+restart 16 insertion
+= ok
+restart 8 rcm
+= ok
+now 1700030476706
+topo 1
+{"op":"remove_asset","id":"a29"}
+= error ASSET_IN_USE
+now 1700030486280
+ingest 4
+ev67_4 a0 bogus 1700030463292 627.59 L/min good
+ev67_3 a48 demand 1700030463341 834.92 L/min bad
+ev47_5 a17 demand 1700030478343 111.77 L/min bad
+ev67_1 a37 demand 1700030468169 796.42 L/min ~
+= rejected:unknown_field,applied,duplicate,applied V38 1700030445994
+now 1700030510193
+ingest 10
+ev68_10 a25 bogus 1700030520363 ~ L/min missing
+ev68_9 a43 demand 1700030472942 96.88 L/s ~
+ev58_7 a32 demand 1700030474663 89.87 L/min good
+ev68_7 a6 cooling_demand 1700030474422 999.76 ~ bad
+ev68_6 a21 demand 1700030492068 541.36 L/min ~
+ev68_5 a12 pressure 1700030494573 793.32 kPa bad
+ev68_4 a53 demand 1700030511572 315.21 L/min uncertain
+ev68_3 a17 cooling_demand 1700030493491 35.58 L/min uncertain
+ev61_5 ghost status 1700030491428 ~ ~ missing
+ev68_1 a6 demand 1700030506646 805.27 L/s bad
+= rejected:unknown_field,applied,duplicate,rejected:missing_unit,applied,applied,applied,applied,rejected:unknown_asset,applied V39 1700030480193
+now 1700030522216
+ingest 5
+ev69_5 a44 bogus 1700030497475 ~ L/min missing
+ev69_4 a36 pressure 1700030496465 518.73 kPa good
+ev69_3 a20 temperature 1700030635301 -1596.79 degC uncertain
+ev59_4 a53 demand 1700030505332 515.47 L/s uncertain
+ev69_1 a46 demand 1700030517685 68.96 L/min missing
+= rejected:unknown_field,applied,rejected:event_time_in_future,duplicate,rejected:value_with_missing_quality V40 1700030480193
+now 1700030522511
+topo 1
+{"op":"remove_asset","id":"a31"}
+= error ASSET_IN_USE
+now 1700030522483
+ingest 1
+ev71_1 a21 cooling_demand 1700030503918 ~ L/min missing
+= applied V41 1700030480193
+now 1700030539791
+ingest 8
+ev72_8 a46 demand 1700030509972 ~ L/min missing
+ev72_7 a47 demand 1700030525423 999.01 L/min good
+ev72_6 a3 temperature 1700030527914 562.89 K ~
+ev72_5 a20 bogus 1700030518208 223.58 L/min bad
+ev72_4 a6 demand 1700030243038 653.46 L/min good
+ev72_3 a21 cooling_demand 1700030521725 481.6 L/s good
+ev72_2 a0 demand 1700030533983 ~ L/s bad
+ev72_1 a27 pressure 1700030519495 823.17 kPa good
+= applied,applied,applied,rejected:unknown_field,superseded,applied,applied,applied V42 1700030503983
+now 1700030541145
+ingest 2
+ev73_2 a26 temperature 1700030632082 142.12 degC missing
+ev73_1 a4 bogus 1700030637226 ~ L/min missing
+= rejected:event_time_in_future,rejected:unknown_field V42 1700030503983
+switch bfs
+= published true
+now 1700030541193
+topo 1
+{"op":"set_link_open","id":"t17","open":false}
+= changed T12 V42
+now 1700030541622
+topo 1
+{"op":"set_link_open","id":"t34","open":false}
+= changed T13 V42
+switch bfs
+= published true
+now 1700030547731
+ingest 3
+ev78_3 a46 bogus 1700030288439 944.21 m3/h good
+ev78_2 a4 pressure 1700030534390 937.32 kPa uncertain
+ev78_1 a2 temperature 1700030545347 ~ degC missing
+= rejected:unknown_field,applied,applied V43 1700030515347
+now 1700030548734
+ingest 1
+ev79_1 a13 bogus 1700030528384 ~ L/min missing
+= rejected:unknown_field V43 1700030515347
+now 1700030559749
+ingest 4
+ev80_4 a37 pressure 1700030538460 777.27 kPa uncertain
+ev80_3 a31 demand 1700030542740 ~ L/min missing
+ev53_3 a23 demand 1700030544203 342.29 L/min good
+ev80_1 a6 pressure 1700030547068 ~ bar missing
+= applied,applied,duplicate,applied V44 1700030517068
+now 1700030570696
+ingest 6
+ev81_6 a29 cooling_demand 1700030556513 900.76 L/min good
+ev81_5 a8 status 1700030547237 157.0 ~ good
+ev81_4 a21 status 1700030560575 184.0 code uncertain
+ev81_3 a53 temperature 1700030557194 662.06 degC bad
+ev81_2 ghost temperature 1700030456506 213.98 K uncertain
+ev72_6 a9 pressure 1700030679250 720.48 kPa bad
+= applied,applied,applied,applied,rejected:unknown_asset,rejected:event_time_in_future V45 1700030530575
+checkpoint
+= ok
+checkpoint
+= ok
+now 1700030570739
+topo 4
+{"op":"remove_link","id":"t29"}
+{"op":"remove_link","id":"t52"}
+{"op":"remove_asset","id":"a29"}
+{"op":"add_asset","id":"a29","kind":"equipment","zone":"z0","head":0}
+= changed T14 V45
+dump
+= b6e32e0215f0f75fba221aaef856fda8f16934861217bc1c865f5ccbbdba572e
+now 1700030586159
+ingest 10
+ev86_10 a47 demand 1700030563975 771.49 L/min bad
+ev86_9 a21 status 1700030552547 78.0 code good
+ev86_8 a22 temperature 1700030551650 525.7 degC uncertain
+ev86_7 a8 bogus 1700030299124 440.41 L/min uncertain
+ev86_6 a28 status 1700030638586 19.0 code uncertain
+ev86_5 a5 demand 1700030567346 148.98 m3/h missing
+ev86_4 a6 bogus 1700030564595 ~ L/min uncertain
+ev86_3 a9 pressure 1700030567180 667.32 kPa uncertain
+ev86_2 a19 bogus 1700030639406 902.33 L/min bad
+ev86_1 a48 demand 1700030573715 215.65 L/min bad
+= applied,superseded,applied,rejected:unknown_field,applied,rejected:value_with_missing_quality,rejected:unknown_field,applied,rejected:unknown_field,applied V46 1700030556159
+restart 1 zone_blocks
+= ok
+now 1700030591043
+ingest 4
+ev88_4 a45 pressure 1700030576817 ~ kPa missing
+ev88_3 a5 demand 1700030681449 ~ L/s missing
+ev88_2 a35 cooling_demand 1700030584612 215.28 L/min uncertain
+ev88_1 a32 demand 1700030584696 748.02 ~ ~
+= applied,rejected:event_time_in_future,applied,rejected:missing_unit V47 1700030556159
+switch access_weighted
+= published true
+dump
+= 99d1b361fc4559f0264f59779506d4a1fac2a5bd27de35282ecda876acca4d15
+round 1 rcm 145
+now 1700040000000
+topo 110
+{"op":"add_asset","id":"a0","kind":"junction","zone":"z0","head":0}
+{"op":"add_asset","id":"a1","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t1","from":"a1","to":"a0","directed":false,"open":true,"conductance":29}
+{"op":"add_asset","id":"a2","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t2","from":"a2","to":"a1","directed":false,"open":true,"conductance":3}
+{"op":"add_asset","id":"a3","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t3","from":"a3","to":"a1","directed":false,"open":true,"conductance":37}
+{"op":"add_asset","id":"a4","kind":"equipment","head":0}
+{"op":"add_link","id":"t4","from":"a3","to":"a4","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a5","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t5","from":"a5","to":"a0","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a6","kind":"equipment","zone":"z3","head":0}
+{"op":"add_asset","id":"a7","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t7","from":"a7","to":"a6","directed":false,"open":true,"conductance":14}
+{"op":"add_asset","id":"a8","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t8","from":"a7","to":"a8","directed":false,"open":true,"conductance":43}
+{"op":"add_asset","id":"a9","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t9","from":"a6","to":"a9","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a10","kind":"supply","zone":"z3","head":461}
+{"op":"add_link","id":"t10","from":"a10","to":"a8","directed":false,"open":true,"conductance":44}
+{"op":"add_asset","id":"a11","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t11","from":"a11","to":"a5","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a12","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t12","from":"a4","to":"a12","directed":false,"open":true,"conductance":28}
+{"op":"add_asset","id":"a13","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t13","from":"a13","to":"a3","directed":false,"open":true,"conductance":40}
+{"op":"add_asset","id":"a14","kind":"junction","head":0}
+{"op":"add_link","id":"t14","from":"a6","to":"a14","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a15","kind":"equipment","head":0}
+{"op":"add_link","id":"t15","from":"a15","to":"a8","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a16","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t16","from":"a2","to":"a16","directed":false,"open":true,"conductance":4}
+{"op":"add_asset","id":"a17","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t17","from":"a17","to":"a3","directed":false,"open":true,"conductance":33}
+{"op":"add_asset","id":"a18","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t18","from":"a13","to":"a18","directed":false,"open":true,"conductance":9}
+{"op":"add_asset","id":"a19","kind":"equipment","head":0}
+{"op":"add_link","id":"t19","from":"a6","to":"a19","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a20","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t20","from":"a17","to":"a20","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a21","kind":"junction","head":0}
+{"op":"add_link","id":"t21","from":"a12","to":"a21","directed":false,"open":true,"conductance":45}
+{"op":"add_asset","id":"a22","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t22","from":"a22","to":"a20","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a23","kind":"supply","zone":"z1","head":404}
+{"op":"add_link","id":"t23","from":"a4","to":"a23","directed":false,"open":true,"conductance":41}
+{"op":"add_asset","id":"a24","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t24","from":"a16","to":"a24","directed":false,"open":true,"conductance":38}
+{"op":"add_asset","id":"a25","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t25","from":"a25","to":"a14","directed":false,"open":true,"conductance":7}
+{"op":"add_asset","id":"a26","kind":"equipment","head":0}
+{"op":"add_link","id":"t26","from":"a0","to":"a26","directed":false,"open":true,"conductance":25}
+{"op":"add_asset","id":"a27","kind":"supply","zone":"z3","head":444}
+{"op":"add_asset","id":"a28","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t28","from":"a28","to":"a21","directed":false,"open":true,"conductance":35}
+{"op":"add_asset","id":"a29","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t29","from":"a27","to":"a29","directed":false,"open":true,"conductance":5}
+{"op":"add_asset","id":"a30","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t30","from":"a17","to":"a30","directed":false,"open":true,"conductance":18}
+{"op":"add_asset","id":"a31","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t31","from":"a8","to":"a31","directed":false,"open":true,"conductance":49}
+{"op":"add_asset","id":"a32","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t32","from":"a30","to":"a32","directed":false,"open":true,"conductance":50}
+{"op":"add_asset","id":"a33","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"t33","from":"a13","to":"a33","directed":false,"open":true,"conductance":20}
+{"op":"add_asset","id":"a34","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t34","from":"a34","to":"a2","directed":false,"open":true,"conductance":27}
+{"op":"add_asset","id":"a35","kind":"junction","zone":"z3","head":0}
+{"op":"add_asset","id":"a36","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t36","from":"a36","to":"a32","directed":false,"open":true,"conductance":21}
+{"op":"add_asset","id":"a37","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t37","from":"a37","to":"a20","directed":false,"open":true,"conductance":24}
+{"op":"add_asset","id":"a38","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t38","from":"a37","to":"a38","directed":false,"open":true,"conductance":7}
+{"op":"add_asset","id":"a39","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t39","from":"a20","to":"a39","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a40","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t40","from":"a40","to":"a37","directed":false,"open":true,"conductance":8}
+{"op":"add_asset","id":"a41","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"t41","from":"a24","to":"a41","directed":false,"open":true,"conductance":34}
+{"op":"add_asset","id":"a42","kind":"junction","zone":"z2","head":0}
+{"op":"add_link","id":"t42","from":"a28","to":"a42","directed":false,"open":true,"conductance":37}
+{"op":"add_asset","id":"a43","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t43","from":"a14","to":"a43","directed":false,"open":true,"conductance":23}
+{"op":"add_asset","id":"a44","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t44","from":"a24","to":"a44","directed":false,"open":true,"conductance":46}
+{"op":"add_asset","id":"a45","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t45","from":"a45","to":"a34","directed":false,"open":true,"conductance":41}
+{"op":"add_asset","id":"a46","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t46","from":"a46","to":"a31","directed":false,"open":true,"conductance":19}
+{"op":"add_asset","id":"a47","kind":"junction","zone":"z3","head":0}
+{"op":"add_link","id":"t47","from":"a34","to":"a47","directed":false,"open":true,"conductance":49}
+{"op":"add_asset","id":"a48","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t48","from":"a4","to":"a48","directed":false,"open":true,"conductance":11}
+{"op":"add_asset","id":"a49","kind":"junction","zone":"z0","head":0}
+{"op":"add_link","id":"t49","from":"a49","to":"a9","directed":false,"open":true,"conductance":26}
+{"op":"add_asset","id":"a50","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t50","from":"a50","to":"a2","directed":false,"open":true,"conductance":41}
+{"op":"add_asset","id":"a51","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t51","from":"a51","to":"a44","directed":false,"open":true,"conductance":32}
+{"op":"add_asset","id":"a52","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t52","from":"a38","to":"a52","directed":false,"open":true,"conductance":1}
+{"op":"add_asset","id":"a53","kind":"equipment","zone":"z3","head":0}
+{"op":"add_link","id":"t53","from":"a31","to":"a53","directed":false,"open":true,"conductance":13}
+{"op":"add_asset","id":"a54","kind":"junction","zone":"z1","head":0}
+{"op":"add_link","id":"t54","from":"a54","to":"a40","directed":false,"open":true,"conductance":3}
+{"op":"add_asset","id":"a55","kind":"equipment","head":0}
+{"op":"add_link","id":"t55","from":"a44","to":"a55","directed":false,"open":true,"conductance":47}
+{"op":"add_asset","id":"a56","kind":"equipment","zone":"z1","head":0}
+{"op":"add_link","id":"t56","from":"a56","to":"a23","directed":false,"open":true,"conductance":18}
+= changed T1 V0
+now 1700040010604
+ingest 5
+ev0_5 a17 demand 1700039985378 313.21 L/min ~
+ev0_4 a18 demand 1700039990623 318.76 L/min bad
+ev0_4 a28 pressure 1700040022213 ~ kPa missing
+ev0_2 a9 demand 1700039986699 698.14 L/min bad
+ev0_1 a16 pressure 1700040000869 933.66 kPa ~
+= applied,applied,duplicate,applied,applied V1 1700039970869
+now 1700040017772
+ingest 3
+ev1_3 a14 demand 1700040001744 ~ L/min missing
+ev0_4 a53 temperature 1700040000933 35.78 degC bad
+ev1_1 a44 demand 1700040009156 759.17 L/min ~
+= applied,duplicate,applied V2 1700039979156
+switch random
+= published true
+now 1700040033188
+ingest 5
+ev3_5 a34 cooling_demand 1700040017871 829.33 L/min good
+ev3_4 a26 temperature 1700040021568 ~ degC good
+ev3_3 a11 pressure 1700040009260 169.38 kPa bad
+ev3_2 a25 temperature 1700040009670 ~ degC missing
+ev3_1 a34 demand 1700039996293 -1906.82 L/min missing
+= applied,rejected:missing_value,applied,applied,rejected:value_with_missing_quality V3 1700039987871
+now 1700040033539
+topo 1
+{"op":"set_link_open","id":"t48","open":false}
+= changed T2 V3
+now 1700040033904
+topo 2
+{"op":"add_asset","id":"n5","kind":"equipment","zone":"z0","head":0}
+{"op":"add_link","id":"nl5","from":"a3","to":"n5","directed":false,"open":true,"conductance":2}
+= changed T3 V3
+now 1700040046555
+ingest 7
+ev6_7 a1 pressure 1700040030204 ~ kPa missing
+ev6_6 n5 temperature 1700040026574 ~ degC missing
+ev6_5 a33 bogus 1700040019733 489.06 m3/h uncertain
+ev6_4 a51 status 1700039874180 ~ ~ missing
+ev6_3 a2 demand 1700040032669 ~ L/s missing
+ev6_2 a20 temperature 1700040037259 888.58 degF bad
+ev6_1 a13 temperature 1700039878802 344.94 degC ~
+= applied,applied,rejected:unknown_field,correction,applied,applied,correction V4 1700040007259
+now 1700040049602
+ingest 1
+ev7_1 a16 status 1700040163627 34.0 ~ uncertain
+= rejected:event_time_in_future V4 1700040007259
+now 1700040065459
+ingest 9
+ev8_9 a15 status 1700040035602 153.0 ~ good
+ev8_8 a16 pressure 1700040048035 936.63 kPa good
+ev8_7 a27 status 1700040045148 298.0 ~ uncertain
+ev8_6 a41 demand 1700040046307 772.93 L/min good
+ev6_1 a47 pressure 1700040042567 858.13 psi ~
+ev8_4 a45 status 1700040053275 40.0 ~ good
+ev8_3 a31 status 1700039826976 268.0 ~ uncertain
+ev8_2 a26 demand 1700040046889 435.34 L/min missing
+ev8_1 a16 demand 1700040054651 ~ L/min missing
+= applied,applied,rejected:invalid_status,applied,duplicate,applied,rejected:invalid_status,rejected:value_with_missing_quality,applied V5 1700040024651
+now 1700040080578
+ingest 7
+ev9_7 a9 status 1700040053817 260.0 code good
+ev9_6 a16 demand 1700040062518 305.61 L/min good
+ev9_5 a54 temperature 1700040067142 186.59 degC good
+ev9_4 a9 demand 1700040052529 818.75 L/min bad
+ev9_3 a50 demand 1700040062192 739.6 L/min uncertain
+ev9_2 a2 demand 1700040072554 702.34 L/min bad
+ev9_1 a47 bogus 1700040067820 327.05 L/min ~
+= rejected:invalid_status,applied,applied,applied,applied,applied,rejected:unknown_field V6 1700040042554
+now 1700040102538
+ingest 10
+ev10_10 a4 demand 1700040064523 822.78 L/min bad
+ev10_9 a52 cooling_demand 1700040070841 179.87 L/min ~
+ev10_8 a45 pressure 1700040070428 854.84 kPa good
+ev10_7 a56 demand 1700040075177 213.87 L/min good
+ev10_6 a2 cooling_demand 1700040082093 427.98 L/min uncertain
+ev10_5 a43 temperature 1700040084184 56.27 degC uncertain
+ev10_4 a48 demand 1700040079267 168.34 L/min good
+ev10_3 a52 demand 1700040018594 ~ L/min missing
+ev10_2 a24 pressure 1700040087946 818.42 kPa bad
+ev10_1 a25 pressure 1700039869400 643.07 kPa good
+= applied,applied,applied,applied,applied,applied,applied,superseded,applied,correction V7 1700040057946
+now 1700040118010
+ingest 7
+ev11_7 a29 bogus 1700040091510 396.95 L/min good
+ev11_6 a45 demand 1700040093136 209.02 L/min uncertain
+ev11_5 a1 pressure 1700040152085 239.48 kPa ~
+ev0_5 a8 status 1700040102020 67.0 ~ bad
+ev11_3 a26 status 1700040101767 3.0 ~ good
+ev11_2 a16 cooling_demand 1700040113652 291.05 m3/h bad
+ev11_1 a21 demand 1700040103302 320.08 L/min ~
+= rejected:unknown_field,applied,applied,duplicate,applied,applied,applied V8 1700040088010
+now 1700040133090
+ingest 10
+ev12_10 a25 pressure 1700039984436 715.06 kPa bad
+ev12_9 a35 bogus 1700040107103 625.66 L/min uncertain
+ev12_8 a22 pressure 1700040106091 ~ kPa missing
+ev12_7 a26 cooling_demand 1700040118795 724.71 L/min good
+ev12_6 a12 demand 1700040109697 63.58 L/min good
+ev0_5 a2 demand 1700040146892 767.87 ~ good
+ev12_4 a21 bogus 1700040123510 864.34 L/min bad
+ev12_3 a14 cooling_demand 1700040118361 438.22 ~ good
+ev12_2 a45 demand 1700040114510 70.71 L/min good
+ev12_1 a47 status 1700040114829 194.0 ~ uncertain
+= correction,rejected:unknown_field,applied,applied,applied,rejected:missing_unit,rejected:unknown_field,rejected:missing_unit,applied,applied V9 1700040088795
+now 1700040157466
+ingest 9
+ev12_7 a34 temperature 1700040122797 21.97 K good
+ev13_8 a37 temperature 1700040131492 498.17 degC good
+ev8_8 a11 temperature 1700040125507 95.23 degC ~
+ev13_6 a14 pressure 1700040131473 582.5 kPa good
+ev13_5 a14 demand 1700040143554 9.19 L/min good
+ev13_4 a38 temperature 1700040134068 728.89 degF bad
+ev13_3 a22 temperature 1700040133590 -1952.78 degC good
+ev13_2 a43 demand 1700040175765 5000000.0 L/min good
+ev13_1 a31 pressure 1700040147930 645.13 psi bad
+= duplicate,applied,duplicate,applied,applied,applied,applied,rejected:out_of_range,applied V10 1700040117930
+now 1700040161513
+ingest 3
+ev14_3 a24 demand 1700040152780 732.7 m3/h good
+ev14_2 a47 bogus 1700040157651 ~ L/min missing
+ev14_1 a50 demand 1700039974974 590.28 L/min good
+= applied,rejected:unknown_field,superseded V11 1700040122780
+now 1700040161924
+topo 1
+{"op":"set_asset_zone","id":"a27","zone":"z3"}
+= unchanged T3 V11
+now 1700040171959
+ingest 4
+ev16_4 a36 demand 1700040151198 -1160.05 L/min bad
+ev16_3 a18 demand 1700040157245 289.18 L/min bad
+ev16_2 a23 demand 1700040296137 942.08 L/min ~
+ev16_1 a49 status 1700040163539 236.0 ~ uncertain
+= rejected:negative_demand,applied,rejected:event_time_in_future,applied V12 1700040133539
+now 1700040174949
+ingest 1
+ev17_1 a54 demand 1700040154982 -1266.53 L/min good
+= rejected:negative_demand V12 1700040133539
+now 1700040175128
+topo 1
+{"op":"set_link_open","id":"t18","open":false}
+= changed T4 V12
+now 1700040175413
+topo 1
+{"op":"set_asset_zone","id":"a44","zone":"z4"}
+= changed T5 V12
+now 1700040201552
+ingest 10
+ev10_8 a39 demand 1700040174343 1.005E9 L/min uncertain
+ev20_9 a21 bogus 1700040163148 ~ L/min missing
+ev20_8 a20 demand 1700040181355 ~ L/min uncertain
+ev20_7 a31 cooling_demand 1700040177570 542.42 L/min ~
+ev20_6 ghost demand 1700039922106 625.55 L/min good
+ev20_5 a4 demand 1700040182203 355.86 L/min missing
+ev11_7 a25 cooling_demand 1700040190093 ~ L/min missing
+ev20_3 a28 bogus 1700040181160 651.26 L/s good
+ev11_3 a29 cooling_demand 1700040192092 285.13 L/s uncertain
+ev20_1 a40 demand 1700039958623 458.86 L/min bad
+= rejected:out_of_range,rejected:unknown_field,rejected:missing_value,applied,rejected:unknown_asset,rejected:value_with_missing_quality,applied,rejected:unknown_field,duplicate,correction V13 1700040160093
+switch dfs
+= published true
+now 1700040201583
+topo 2
+{"op":"add_asset","id":"n22","kind":"equipment","zone":"z2","head":0}
+{"op":"add_link","id":"nl22","from":"a37","to":"n22","directed":false,"open":true,"conductance":7}
+= changed T6 V13
+dump
+= ff4d93e909456b81642e627b3b6ec3975dd866989468f3530d1fb1ecad1d00d2
+now 1700040201799
+topo 2
+{"op":"remove_link","id":"t26"}
+{"op":"remove_asset","id":"a26"}
+= changed T7 V13
+now 1700040204053
+ingest 2
+ev25_2 a39 status 1700040195026 169.0 code bad
+ev25_1 a4 demand 1700040233236 ~ L/min missing
+= applied,applied V14 1700040174053
+checkpoint
+= ok
+switch zone_blocks
+= published true
+now 1700040204328
+topo 1
+{"op":"set_asset_zone","id":"a50","zone":"z1"}
+= unchanged T7 V14
+now 1700040219514
+ingest 8
+ev29_8 a11 demand 1700040014156 42.58 L/s good
+ev29_7 a34 bogus 1700040193600 336.07 L/min ~
+ev12_1 a27 pressure 1700040192562 432.42 kPa good
+ev29_5 n5 demand 1700040208545 ~ L/min missing
+ev29_4 a37 cooling_demand 1700040204294 888.0 L/min bad
+ev29_3 a13 cooling_demand 1700040206342 4.005E9 L/min ~
+ev16_1 a28 cooling_demand 1700040212699 -1487.96 L/min ~
+ev29_1 a9 bogus 1700040208006 98.91 L/s uncertain
+= correction,rejected:unknown_field,duplicate,applied,applied,rejected:out_of_range,rejected:negative_demand,rejected:unknown_field V15 1700040178545
+now 1700040243104
+ingest 8
+ev30_8 a37 demand 1700040200090 ~ L/min missing
+ev30_7 a13 status 1700040219098 ~ code missing
+ev30_6 a7 demand 1700040207074 497.05 m3/h good
+ev30_5 a4 pressure 1700040213398 501.95 kPa uncertain
+ev12_1 a41 status 1700040226725 79.0 code ~
+ev30_3 a20 bogus 1700040229783 266.67 L/min ~
+ev30_2 a30 bogus 1700040347130 -1275.3899999999999 L/min ~
+ev12_6 a6 pressure 1700040312690 ~ kPa missing
+= superseded,applied,applied,applied,duplicate,rejected:unknown_field,rejected:unknown_field,rejected:event_time_in_future V16 1700040189098
+now 1700040256981
+ingest 9
+ev31_9 ghost demand 1700040225143 401.02 L/min bad
+ev0_5 a28 cooling_demand 1700040235705 158.97 L/min good
+ev31_7 a30 bogus 1700040192641 369.81 L/min good
+ev30_7 a22 status 1700040241996 56.0 ~ good
+ev31_5 a2 demand 1700040238698 787.23 L/min uncertain
+ev31_4 a5 status 1700040234319 219.0 code bad
+ev31_3 a17 temperature 1700040245751 935.38 degC ~
+ev31_2 ghost demand 1700040246419 368.88 L/min bad
+ev31_1 a20 status 1700040243349 25.0 code good
+= rejected:unknown_asset,duplicate,rejected:unknown_field,duplicate,applied,applied,applied,rejected:unknown_asset,applied V17 1700040215751
+now 1700040273867
+ingest 10
+ev32_10 a34 status 1700040249214 134.0 code ~
+ev32_9 a15 status 1700040249236 245.0 ~ good
+ev32_8 a20 demand 1700040255651 ~ L/min missing
+ev32_7 a31 status 1700040257878 204.0 ~ good
+ev32_6 a43 demand 1700040241186 542.77 L/min bad
+ev32_5 a1 demand 1700040393759 ~ L/min missing
+ev32_4 a47 bogus 1700040247183 ~ L/min missing
+ev32_3 a27 demand 1700040268121 243.09 L/min bad
+ev32_2 a2 bogus 1700040251308 225.69 L/min ~
+ev32_1 a44 demand 1700040248720 108.59 L/s good
+= applied,applied,applied,applied,applied,rejected:event_time_in_future,rejected:unknown_field,applied,rejected:unknown_field,applied V18 1700040238121
+now 1700040291993
+ingest 8
+ev33_8 a13 demand 1700040259984 292.62 L/min good
+ev33_7 a13 status 1700040263247 ~ ~ missing
+ev33_6 a13 temperature 1700040176952 532.61 degC good
+ev33_5 a43 status 1700040273176 207.0 code ~
+ev33_4 a12 status 1700040268112 ~ ~ missing
+ev16_1 a0 demand 1700040271139 274.9 ~ good
+ev33_2 a33 demand 1700040340817 ~ m3/h missing
+ev33_1 a33 bogus 1700040154920 ~ L/min missing
+= applied,applied,correction,applied,applied,rejected:missing_unit,applied,rejected:unknown_field V19 1700040261993
+now 1700040304328
+ingest 10
+ev34_10 a28 temperature 1700040271652 510.75 degC uncertain
+ev34_9 a14 bogus 1700040422668 149.34 L/min good
+ev34_8 a9 demand 1700040289659 24.27 L/min ~
+ev12_1 a47 status 1700040291992 161.0 ~ bad
+ev34_6 a14 pressure 1700040277694 257.34 bar good
+ev34_5 a2 pressure 1700040424480 925.02 kPa good
+ev34_4 a33 temperature 1700040294693 ~ degC bad
+ev34_3 a17 demand 1700039949312 460.59 L/min good
+ev34_2 a29 demand 1700040301001 209.72 L/min bad
+ev34_1 a45 demand 1700040288801 798.36 L/min uncertain
+= applied,rejected:unknown_field,applied,duplicate,applied,rejected:event_time_in_future,applied,rejected:too_old,applied,applied V20 1700040271001
+now 1700040304409
+topo 1
+{"op":"remove_asset","id":"a35"}
+= changed T8 V20
+now 1700040318475
+ingest 8
+ev36_8 a6 demand 1700040349422 277.21 L/min uncertain
+ev36_7 a25 status 1700040110425 ~ ~ missing
+ev31_7 a32 pressure 1700040294373 852.11 kPa ~
+ev36_5 a54 cooling_demand 1700039931366 565.62 L/min good
+ev36_4 a1 demand 1700040008633 52.05 m3/h good
+ev36_3 a39 temperature 1700040201883 ~ K missing
+ev36_2 a54 status 1700040067957 116.0 ~ bad
+ev33_7 a31 demand 1700040307607 451.49 L/min bad
+= applied,correction,applied,rejected:too_old,correction,correction,correction,duplicate V21 1700040288475
+now 1700040330134
+ingest 6
+ev37_6 a31 demand 1700040302993 129.78 L/min good
+ev37_5 a7 pressure 1700040319387 842.03 kPa good
+ev37_4 a9 demand 1700040319283 131.05 m3/h bad
+ev37_3 a7 demand 1700040310565 96.2 L/min ~
+ev30_8 a3 temperature 1700040374668 349.29 degC ~
+ev37_1 a37 demand 1700040148305 499.43 L/s ~
+= applied,applied,applied,applied,duplicate,superseded V22 1700040289387
+now 1700040353643
+ingest 8
+ev38_8 a25 temperature 1700040328166 755.06 degC bad
+ev34_3 a37 cooling_demand 1700040151000 662.26 L/min ~
+ev38_6 a7 cooling_demand 1700040327674 497.88 L/min bad
+ev38_5 a46 cooling_demand 1700040120362 858.76 L/min missing
+ev38_4 n5 demand 1700040335447 -1907.23 m3/h ~
+ev38_3 a18 demand 1700040341375 226.99 L/min good
+ev38_2 a34 temperature 1700040344607 861.96 degC good
+ev38_1 a46 pressure 1700040459671 351.62 kPa ~
+= applied,superseded,applied,rejected:value_with_missing_quality,rejected:negative_demand,applied,applied,rejected:event_time_in_future V23 1700040314607
+now 1700040366327
+ingest 6
+ev39_6 a7 bogus 1700040337563 73.55 L/min uncertain
+ev39_5 a17 demand 1700040408004 363.46 L/min uncertain
+ev39_4 a21 demand 1700040350283 101.0 m3/h good
+ev31_7 a46 demand 1700040302387 741.69 L/min ~
+ev39_2 n5 demand 1700040345928 ~ L/min missing
+ev36_3 a14 cooling_demand 1700040248787 511.27 ~ good
+= rejected:unknown_field,applied,applied,duplicate,applied,rejected:missing_unit V24 1700040336327
+now 1700040380708
+ingest 8
+ev40_8 a21 demand 1700040349320 ~ L/min missing
+ev40_7 a46 bogus 1700040349943 207.96 L/min ~
+ev40_6 a7 demand 1700040354915 185.2 L/min ~
+ev40_5 a30 temperature 1700040363609 ~ degC missing
+ev36_4 a34 temperature 1700040361775 735.74 ~ good
+ev40_3 n22 demand 1700040370923 742.31 L/s bad
+ev40_2 a44 demand 1700040373150 899.62 L/min ~
+ev40_1 a25 cooling_demand 1700040377899 ~ L/min missing
+= superseded,rejected:unknown_field,applied,applied,rejected:missing_unit,applied,applied,applied V25 1700040347899
+now 1700040396070
+ingest 7
+ev41_7 a36 cooling_demand 1700040373932 358.63 L/s good
+ev41_6 a52 demand 1700040378615 704.06 L/min good
+ev34_6 a13 demand 1700040374754 583.86 L/min good
+ev41_4 a28 pressure 1700040372339 790.81 kPa good
+ev41_3 a27 demand 1700040376464 ~ L/min bad
+ev41_2 a27 bogus 1700040379427 169.19 L/min ~
+ev41_1 n5 temperature 1700040380435 204.96 K ~
+= applied,applied,duplicate,applied,applied,rejected:unknown_field,applied V26 1700040350435
+now 1700040407598
+ingest 5
+ev37_6 a10 pressure 1700040025842 5.005E9 psi good
+ev42_4 a53 cooling_demand 1700040394279 95.02 L/s ~
+ev42_3 a15 bogus 1700040394464 822.62 L/min ~
+ev42_2 a27 pressure 1700040383863 573.75 bar good
+ev42_1 a27 demand 1700040398474 816.34 L/min good
+= rejected:too_old,applied,rejected:unknown_field,applied,applied V27 1700040368474
+now 1700040407844
+topo 1
+{"op":"set_link_open","id":"t19","open":false}
+= changed T9 V27
+now 1700040418271
+ingest 8
+ev44_8 a33 demand 1700040388402 707.83 L/min ~
+ev39_5 a11 bogus 1700040390603 118.97 L/min ~
+ev44_6 a40 demand 1700040423051 249.4 L/min ~
+ev44_5 n22 cooling_demand 1700040113471 431.26 m3/h good
+ev44_4 a7 bogus 1700040399847 508.44 L/min good
+ev44_3 a29 temperature 1700040273649 ~ degC missing
+ev44_2 a9 demand 1700040416346 ~ L/s missing
+ev44_1 ghost bogus 1700040401354 258.47 furlongs ~
+= applied,rejected:unknown_field,applied,superseded,rejected:unknown_field,correction,applied,rejected:unknown_asset V28 1700040388271
+now 1700040426868
+ingest 7
+ev45_7 a7 demand 1700040086170 870.74 L/min good
+ev45_6 a32 demand 1700040409560 974.46 L/min good
+ev34_1 a31 temperature 1700040409816 664.86 K good
+ev45_4 a43 demand 1700040489457 ~ L/min missing
+ev45_3 a41 bogus 1700040411601 ~ L/s missing
+ev45_2 a39 status 1700040414279 149.0 code good
+ev45_1 a10 temperature 1700040409444 ~ degC missing
+= rejected:too_old,applied,duplicate,rejected:event_time_in_future,rejected:unknown_field,applied,applied V29 1700040388271
+switch access_weighted
+= published true
+now 1700040430200
+ingest 2
+ev40_3 a48 temperature 1700040413705 585.95 degC good
+ev47_1 a20 bogus 1700040420630 87.13 L/min bad
+= duplicate,rejected:unknown_field V29 1700040388271
+now 1700040440472
+ingest 3
+ev48_3 a39 demand 1700040418472 827.98 L/min ~
+ev44_1 a31 bogus 1700040424412 731.36 L/min ~
+ev48_1 a44 demand 1700040423999 48.25 L/min uncertain
+= applied,rejected:unknown_field,applied V30 1700040393999
+now 1700040443475
+ingest 3
+ev49_3 a14 temperature 1700040428541 92.43 degC good
+ev49_2 a16 pressure 1700040434272 444.46 ~ uncertain
+ev49_1 a9 demand 1700040443024 ~ L/s missing
+= applied,rejected:missing_unit,applied V31 1700040413024
+now 1700040462949
+ingest 9
+ev50_9 a45 pressure 1700040427819 ~ kPa good
+ev50_8 a4 status 1700040437356 94.0 code good
+ev50_7 a44 cooling_demand 1700040443986 190.97 L/min ~
+ev50_6 a22 demand 1700040448146 608.76 L/min good
+ev50_5 ghost pressure 1700040447386 ~ psi uncertain
+ev50_4 a30 demand 1700040438094 ~ L/min missing
+ev50_3 a38 demand 1700040446016 671.49 L/min good
+ev50_2 a13 demand 1700040336655 871.31 L/min uncertain
+ev50_1 a22 temperature 1700040451240 398.35 degC uncertain
+= rejected:missing_value,applied,applied,applied,rejected:unknown_asset,applied,applied,correction,applied V32 1700040421240
+now 1700040477358
+ingest 6
+ev51_6 a8 cooling_demand 1700040454099 516.33 L/min good
+ev51_5 a51 temperature 1700040448540 ~ degC uncertain
+ev51_4 a41 demand 1700040459800 338.9 furlongs good
+ev51_3 a15 bogus 1700040452465 855.94 L/min ~
+ev51_2 ghost temperature 1700040460577 42.11 ~ good
+ev51_1 a44 demand 1700040403136 671.53 L/min uncertain
+= applied,rejected:missing_value,rejected:unknown_unit,rejected:unknown_field,rejected:unknown_asset,superseded V33 1700040424099
+now 1700040493539
+ingest 8
+ev52_8 a38 status 1700040478028 74.0 code bad
+ev52_7 a43 demand 1700040462765 248.73 m3/h ~
+ev52_6 a43 status 1700040476951 198.0 ~ good
+ev52_5 a48 bogus 1700040479852 523.11 L/s bad
+ev51_5 a32 demand 1700040479091 623.48 L/min good
+ev52_3 a15 bogus 1700040195531 ~ L/min missing
+ev52_2 a42 bogus 1700040481703 945.79 L/min good
+ev52_1 a46 demand 1700040479541 682.94 L/min ~
+= applied,applied,applied,rejected:unknown_field,applied,rejected:unknown_field,rejected:unknown_field,applied V34 1700040449541
+now 1700040500517
+ingest 3
+ev53_3 a53 demand 1700040493408 233.65 L/min good
+ev53_2 n22 demand 1700040485927 839.35 m3/h ~
+ev47_1 a50 temperature 1700040487460 555.49 ~ good
+= applied,applied,rejected:missing_unit V35 1700040463408
+now 1700040503190
+ingest 4
+ev54_4 a23 demand 1700040492950 215.16 L/min good
+ev54_3 a4 pressure 1700040497689 583.76 kPa good
+ev54_2 a44 cooling_demand 1700040625211 863.22 L/s ~
+ev54_1 a20 status 1700040483880 126.0 ~ bad
+= applied,applied,rejected:event_time_in_future,applied V36 1700040467689
+now 1700040513648
+ingest 3
+ev55_3 a2 status 1700040494523 ~ ~ missing
+ev55_2 a45 bogus 1700040490020 4.1 L/min bad
+ev55_1 a34 pressure 1700040507520 824.32 kPa ~
+= applied,rejected:unknown_field,applied V37 1700040477520
+switch access_weighted
+= published true
+dump
+= f81b80b0303a873511f9deb57d24a77ef706ec2d3e25e3ff0f8b13d0703fac39
+now 1700040530314
+ingest 7
+ev58_7 a45 bogus 1700040510887 846.18 L/min bad
+ev58_6 a42 bogus 1700040497892 783.42 L/s ~
+ev58_5 a33 temperature 1700040499731 374.03 degC good
+ev58_4 a50 status 1700040512787 284.0 ~ bad
+ev58_3 a21 demand 1700040515805 ~ L/min missing
+ev52_6 a51 demand 1700040520294 ~ L/min missing
+ev58_1 a29 pressure 1700040508518 890.74 kPa uncertain
+= rejected:unknown_field,rejected:unknown_field,applied,rejected:invalid_status,applied,duplicate,applied V38 1700040485805
+now 1700040542345
+ingest 7
+ev59_7 a46 bogus 1700040515526 706.01 m3/h bad
+ev54_4 a17 demand 1700040525852 216.82 L/min bad
+ev59_5 a49 bogus 1700040521322 660.39 m3/h good
+ev59_4 a42 temperature 1700040513982 503.71 K ~
+ev59_3 a33 demand 1700040531282 ~ L/s good
+ev59_2 a56 pressure 1700040527514 ~ kPa missing
+ev51_4 a41 temperature 1700040525406 79.61 degC uncertain
+= rejected:unknown_field,duplicate,rejected:unknown_field,applied,rejected:missing_value,applied,applied V39 1700040497514
+now 1700040542542
+topo 1
+{"op":"set_asset_zone","id":"a55","zone":"z4"}
+= changed T10 V39
+switch zone_blocks
+= published true
+now 1700040551282
+ingest 4
+ev62_4 a30 demand 1700040536097 417.04 L/min ~
+ev62_3 a45 cooling_demand 1700040543195 61.24 L/min good
+ev51_4 a52 cooling_demand 1700040545867 79.28 L/min uncertain
+ev62_1 a19 demand 1700040549374 156.92 L/min uncertain
+= applied,applied,duplicate,applied V40 1700040519374
+now 1700040564742
+ingest 5
+ev58_5 a49 bogus 1700040565903 533.67 m3/h good
+ev63_4 a44 temperature 1700040544564 753.44 degC good
+ev63_3 a0 demand 1700040559437 282.8 L/min ~
+ev63_2 ghost demand 1700040548586 ~ L/min missing
+ev63_1 a8 temperature 1700040557379 275.56 degF ~
+= rejected:unknown_field,applied,applied,rejected:unknown_asset,applied V41 1700040529437
+now 1700040578156
+ingest 5
+ev64_5 a41 pressure 1700040552458 662.61 psi uncertain
+ev64_4 a28 demand 1700040561374 445.02 L/min bad
+ev64_3 a32 temperature 1700040552356 ~ degC missing
+ev64_2 a10 pressure 1700040567439 196.89 kPa uncertain
+ev64_1 a10 bogus 1700040576545 936.87 ~ bad
+= applied,applied,applied,applied,rejected:unknown_field V42 1700040537439
+now 1700040598300
+ingest 9
+ev65_9 a12 demand 1700040574607 259.21 L/min ~
+ev65_8 a31 demand 1700040578594 638.4 m3/h bad
+ev65_7 a14 temperature 1700040572553 610.35 K ~
+ev65_6 a13 status 1700040566176 169.0 code good
+ev65_5 n22 demand 1700040575278 981.45 L/min uncertain
+ev65_4 a1 demand 1700040590950 705.71 L/min bad
+ev65_3 a7 pressure 1700040585051 330.0 kPa ~
+ev65_2 a19 temperature 1700040584595 ~ degC missing
+ev65_1 a31 demand 1700040581176 967.74 L/min good
+= applied,applied,applied,applied,applied,applied,applied,applied,applied V43 1700040560950
+switch rcm
+= published true
+dump
+= ae0abecb8a120799f8316c63e7c25b3f1a6b7effde3e7202da22565b982c053f
+now 1700040602568
+ingest 1
+ev68_1 a25 pressure 1700040301738 597.74 kPa uncertain
+= correction V44 1700040560950
+now 1700040609406
+ingest 4
+ev69_4 a2 demand 1700040592376 615.44 L/s missing
+ev69_3 a45 demand 1700040584435 728.59 L/s ~
+ev51_1 a0 demand 1700040629204 634.4 L/min good
+ev69_1 a48 cooling_demand 1700040590060 205.66 L/min good
+= rejected:value_with_missing_quality,applied,duplicate,applied V45 1700040560950
+now 1700040623970
+ingest 6
+ev70_6 a15 demand 1700040600650 21.04 m3/h good
+ev70_5 a12 pressure 1700040601272 852.87 kPa good
+ev70_4 a54 demand 1700040607380 533.72 L/min uncertain
+ev70_3 a10 bogus 1700040608644 329.37 L/min uncertain
+ev70_2 a10 status 1700040607223 104.0 ~ bad
+ev70_1 a48 bogus 1700040611109 700.83 L/min bad
+= applied,applied,applied,rejected:unknown_field,applied,rejected:unknown_field V46 1700040577380
+now 1700040639873
+ingest 8
+ev47_1 a3 demand 1700040610976 2.3 m3/h bad
+ev71_7 a9 pressure 1700040624900 ~ kPa missing
+ev71_6 a52 demand 1700040627980 918.8 L/min bad
+ev71_5 a3 demand 1700040614197 542.1 L/min good
+ev71_4 a9 bogus 1700040619989 489.75 L/min ~
+ev71_3 a22 temperature 1700040620368 ~ degF missing
+ev71_2 a46 pressure 1700040388959 910.74 kPa good
+ev71_1 a32 pressure 1700040728723 616.28 kPa good
+= applied,applied,applied,applied,rejected:unknown_field,applied,correction,rejected:event_time_in_future V47 1700040597980
+switch bfs
+= published true
+now 1700040654176
+ingest 7
+ev73_7 a15 status 1700040631813 273.0 code good
+ev73_6 a3 demand 1700040629029 584.12 L/min good
+ev73_5 a54 demand 1700040630343 ~ L/min missing
+ev63_1 a42 bogus 1700040626430 649.31 L/min ~
+ev73_3 a54 demand 1700040722111 974.51 L/s good
+ev73_2 a37 demand 1700040629655 ~ m3/h missing
+ev73_1 a50 pressure 1700040638790 ~ kPa missing
+= rejected:invalid_status,applied,applied,rejected:unknown_field,rejected:event_time_in_future,applied,applied V48 1700040608790
+switch bfs
+= published true
+now 1700040658005
+ingest 1
+ev75_1 a32 bogus 1700040639173 638.82 L/min uncertain
+= rejected:unknown_field V48 1700040608790
+now 1700040659110
+ingest 2
+ev71_5 a16 cooling_demand 1700040637370 762.61 L/min bad
+ev76_1 a41 demand 1700040655076 865.15 L/min uncertain
+= duplicate,applied V49 1700040625076
+now 1700040665688
+ingest 3
+ev77_3 a21 pressure 1700040674223 44.05 bar missing
+ev77_2 a52 demand 1700040644575 ~ L/min good
+ev77_1 a15 demand 1700040742910 199.12 L/min ~
+= rejected:value_with_missing_quality,rejected:missing_value,rejected:event_time_in_future V49 1700040625076
+now 1700040683983
+ingest 9
+ev78_9 a41 pressure 1700040655807 313.82 kPa uncertain
+ev78_8 a14 bogus 1700040660686 109.14 L/min good
+ev78_7 a10 status 1700040660645 238.0 ~ good
+ev78_6 a41 demand 1700040668179 394.42 L/min ~
+ev78_5 a0 demand 1700040668767 113.7 L/min good
+ev78_4 a54 demand 1700040364007 456.51 m3/h missing
+ev78_3 a36 temperature 1700040661719 983.2 degC good
+ev78_2 a10 demand 1700040663361 126.88 L/min ~
+ev78_1 a50 demand 1700040751082 ~ L/min missing
+= applied,rejected:unknown_field,applied,applied,applied,rejected:value_with_missing_quality,applied,applied,rejected:event_time_in_future V50 1700040638767
+switch zone_blocks
+= published true
+now 1700040703289
+ingest 10
+ev80_10 a38 demand 1700040676320 ~ m3/h ~
+ev80_9 a43 status 1700040666541 267.0 code good
+ev80_8 a9 demand 1700040582964 41.09 L/min good
+ev80_7 a29 status 1700040802576 201.0 code good
+ev80_6 a7 status 1700040686817 263.0 ~ uncertain
+ev80_5 a16 demand 1700040313652 248.56 L/min ~
+ev80_4 a49 pressure 1700040681320 ~ psi missing
+ev80_3 a41 demand 1700040780773 242.53 L/min bad
+ev80_2 a43 bogus 1700040693027 ~ L/min missing
+ev80_1 a20 cooling_demand 1700040688307 928.26 m3/h good
+= applied,rejected:invalid_status,correction,rejected:event_time_in_future,rejected:invalid_status,rejected:too_old,applied,rejected:event_time_in_future,rejected:unknown_field,applied V51 1700040658307
+now 1700040722585
+ingest 10
+ev81_10 a20 bogus 1700040698484 411.64 L/min uncertain
+ev81_9 a54 demand 1700040691983 75.77 m3/h missing
+ev81_8 a30 bogus 1700040704789 ~ L/s missing
+ev81_7 a16 status 1700040700636 252.0 ~ uncertain
+ev65_3 a14 pressure 1700040534584 287.1 kPa good
+ev81_5 a30 bogus 1700040708090 464.39 L/min good
+ev81_4 a45 demand 1700040714773 ~ L/min missing
+ev81_3 ghost cooling_demand 1700040539231 816.32 m3/h bad
+ev81_2 a17 bogus 1700040766561 444.74 L/min ~
+ev81_1 a1 temperature 1700040701898 430.77 degC bad
+= rejected:unknown_field,rejected:value_with_missing_quality,rejected:unknown_field,applied,duplicate,rejected:unknown_field,applied,rejected:unknown_asset,rejected:unknown_field,applied V52 1700040684773
+now 1700040736947
+ingest 10
+ev82_10 a43 demand 1700040707373 706.9 furlongs bad
+ev82_9 a30 bogus 1700040711831 854.8 L/min good
+ev82_8 a50 demand 1700040716313 961.92 L/min uncertain
+ev82_7 a12 demand 1700040781640 816.71 L/min good
+ev82_6 a46 demand 1700040727765 530.41 L/min bad
+ev82_5 a22 pressure 1700040504865 877.04 ~ good
+ev82_4 a50 status 1700040426722 ~ ~ missing
+ev82_3 a10 cooling_demand 1700040731435 43.57 L/min good
+ev82_2 a33 cooling_demand 1700040844654 ~ m3/h missing
+ev82_1 a10 cooling_demand 1700040736153 753.4 furlongs good
+= rejected:unknown_unit,rejected:unknown_field,applied,applied,applied,rejected:missing_unit,correction,applied,rejected:event_time_in_future,rejected:unknown_unit V53 1700040706947
+restart 8 zone_blocks
+= ok
+switch dfs
+= published true
+now 1700040740380
+ingest 3
+ev85_3 ghost demand 1700040736801 185.06 L/min ~
+ev85_2 a33 demand 1700040793678 489.99 m3/h good
+ev85_1 a27 temperature 1700040725101 101.52 degC uncertain
+= rejected:unknown_asset,applied,applied V54 1700040710380
+now 1700040761314
+ingest 9
+ev86_9 a21 demand 1700040733743 32.37 L/min good
+ev86_8 ghost cooling_demand 1700040724244 2.005E9 L/min good
+ev78_2 a45 pressure 1700040737852 345.05 kPa good
+ev86_6 a6 pressure 1700040742513 220.01 kPa bad
+ev86_5 ghost demand 1700040737606 ~ L/min ~
+ev86_4 a40 temperature 1700040409805 456.09 degC bad
+ev86_3 a44 bogus 1700040737052 -1989.12 L/min uncertain
+ev86_2 a21 demand 1700040752113 895.6 L/min good
+ev81_1 a32 demand 1700040754492 22.52 L/min bad
+= applied,rejected:unknown_asset,duplicate,applied,rejected:unknown_asset,rejected:too_old,rejected:unknown_field,applied,duplicate V55 1700040722113
+now 1700040775226
+ingest 8
+ev73_3 a52 temperature 1700040743119 524.1 degC good
+ev87_7 a17 status 1700040700445 67.0 code good
+ev87_6 a22 bogus 1700040764701 ~ L/min missing
+ev87_5 a12 demand 1700040892478 162.13 L/min ~
+ev87_4 a45 demand 1700040753826 778.78 L/min uncertain
+ev86_5 a47 demand 1700040768353 83.51 L/min good
+ev87_2 a53 temperature 1700040767349 24.31 degC bad
+ev87_1 a27 temperature 1700040760073 171.55 degC good
+= applied,correction,rejected:unknown_field,rejected:event_time_in_future,applied,applied,applied,applied V56 1700040738353
+switch random
+= published true
+now 1700040784505
+ingest 3
+ev89_3 a7 cooling_demand 1700040766782 167.18 L/min ~
+ev89_2 a30 demand 1700040778244 518.78 L/min uncertain
+ev73_3 a48 status 1700040431657 79.0 code good
+= applied,applied,rejected:too_old V57 1700040748244
+dump
+= f48708920f1cc796a09e412adfc266951ef5b4c06935cb1e0d0de4c4cd3c8525
